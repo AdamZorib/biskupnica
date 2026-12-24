@@ -232,6 +232,8 @@ Jedni z pierwszych przyjechali Sabatowscy z Będźmirowic koło Czerska. Dom, 
 
 Wkrótce przyjechał towarowy wagon z Bojanowa w ówczesnym województwie warszawskim. Było w nim 27 osób z całym dobytkiem. Prowadził ich dotychczasowy sołtys Bojanowa, Kądziela. Zastali we wsi cztery polskie rodziny: Wojtkiewiczów, Sabatowskich, Brunona Pestkę i jego brata. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946) Resztę tej historii opowiadamy przy nazwisku jego żony.
 
+We wrześniu 1947 roku w Biskupnicy było już 95 rodzin polskich i 18 ukraińskich. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [78](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 ### Stolica gminy Łoża
 
 Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina [Łoża](https://adamzorib.github.io/loza/), ale jej urząd był w Biskupnicy. W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [53](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
@@ -354,6 +356,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 II 1945** — Wieś zajmuje 19. armia radziecka. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
+**14 IX 1947** — 95 rodzin polskich i 18 ukraińskich. [78](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 **1 VII 1948** — Wykaz wojewody: Biskupnica jest siedzibą gminy Łoża. [53](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 **28 VI 1953** — Poświęcenie kościoła Podwyższenia Krzyża Świętego. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
@@ -459,7 +463,7 @@ W niemieckich wykazach szukaj zestawu *Bischofswalde, Kreis Schlochau*. Miejsco
 
 Biskupnica miała własny urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ewangelicy należeli kolejno do parafii w Bińczu i w Olszanowie. Około 1893 roku tworzono też parafię w Barkowie, więc warto zajrzeć i tam. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Katolicy należeli najpierw do Człuchowa, a od końca dziewiętnastego wieku do Chrząstowa. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W spisach przy nazwisku może stać nazwa osady: Dunkershof, Rehhof albo Hasselriege.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -786,7 +790,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 77. [Sprawozdanie szkoły w Tczewie (Dirschau) za rok szkolny 1901/1902](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556) · DE  
    Wspomnienie o nauczycielu Gustavie Jankem z Bischofswalde. — Tekst rozpoznany maszynowo · XII 2026
 
-78. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+78. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Biskupnica: 95 rodzin polskich i 18 ukraińskich. — Odczyt ze skanu · XII 2026
+
+79. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

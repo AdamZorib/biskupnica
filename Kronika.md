@@ -84,7 +84,7 @@ Na rysunku wiszą trzy dzwony. Gminny spis zabytków zna dwa gotyckie, jeden z 
 
 ## 1772–1871 · Żołnierze, nauczyciel i licytacje
 
-W 1772 roku wieś przeszła pod rządy Prus. W lutym 1773 roku urzędnicy naliczyli w niej 193 mieszkańców. Dwie trzecie było luteranami, jedna trzecia katolikami. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Sto lat później ludzi było cztery razy więcej. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+W 1772 roku wieś przeszła pod rządy Prus. W lutym 1773 roku urzędnicy naliczyli w niej 193 mieszkańców. Dwie trzecie było luteranami, jedna trzecia katolikami. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Sto lat później ludzi było cztery razy więcej. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
 ### Na skraju lasów
 
@@ -124,7 +124,7 @@ Trzecie nazwisko należy do właściciela majątku. W 1874 roku Rohrbeck był 
 
 „Zabity. Udo zgruchotane, strzał przez szyję”. Gazeta rządowa z 16 lipca 1866 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19)
 
-Dwa lata później urzędowa książka opisała całą wieś: 95 domów i 763 mieszkańców, w tym 583 ewangelików i 166 katolików. Listy szły przez Barkowo. Dzieci miały szkołę na miejscu. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) Była to szkoła ewangelicka, ale według spisu z 1866 roku chodziło do niej 41 dzieci katolickich. [24](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=116)
+W grudniu 1867 roku wieś miała 824 mieszkańców, a cztery lata później 834. W 1871 roku stało tu 105 domów. Żyło w nich 643 ewangelików, 168 katolików i 23 Żydów. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Listy szły przez Barkowo. Dzieci miały szkołę na miejscu. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) Była to szkoła ewangelicka, ale według spisu z 1866 roku chodziło do niej 41 dzieci katolickich. [24](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=116)
 
 ## 1871–1918 · Pociąg zatrzymuje się w Biskupnicy
 
@@ -154,7 +154,7 @@ Nr 7: 2711 hektarów, 112 domów, 944 mieszkańców. [26](https://www.digitale-s
 
 Dziesięć lat później jest o sto jeden osób mniej: 843 mieszkańców. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-W 1892 roku badacz Kaszub Stefan Ramułt zaliczył do Kaszubów dziesięcioro mieszkańców. [32](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1905 roku po polsku mówiło siedmioro katolików, w 1910 roku dwie osoby. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Spis z 1905 roku wymienia też osady należące do wsi. Przy stacji stał jeden dom z pięcioma osobami. W Dunkershofie w trzech domach mieszkało 28 osób. Dalej, w stronę Krępska, leżał samotny dom Hasselriege. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+W 1892 roku badacz Kaszub Stefan Ramułt zaliczył do Kaszubów dziesięcioro mieszkańców. [32](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1905 roku po polsku mówiło siedmioro katolików, w 1910 roku dwie osoby. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Spis z 1905 roku wymienia też osady należące do wsi. Przy stacji stał jeden dom z pięcioma osobami. W Dunkershofie w trzech domach mieszkało 28 osób. Dalej, w stronę [Krępska](https://adamzorib.github.io/krepsk/), leżał samotny dom Hasselriege. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 ![Spis z 1905 roku](assets/g1905.webp)
 
@@ -324,7 +324,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1868** — Sąd wystawia na sprzedaż gospodarstwo Friedricha Holtza. [22](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584)
 
-**1868** — 95 domów i 763 mieszkańców. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+**1871** — 105 domów i 834 mieszkańców. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
 **15 IX 1878** — Pierwsze bilety z przystanku Bischofswalde. [25](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
 
@@ -394,7 +394,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 193 | Pruski kataster podatkowy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) |
 | 1818 | 282 | 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) |
-| 1868 | 763 | 95 domów. Data wydania książki, liczby są trochę starsze. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
+| przed 1867 | 763 | 95 domów. Druk z 1868 roku. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
+| 1867 | 824 | Spis powszechny. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 834 | 105 domów. 643 ewangelików, 168 katolików, 23 Żydów. [79](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 944 | 112 domów. Najwięcej w znanych nam spisach. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 843 | 114 domów. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 788 | 120 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
@@ -463,7 +465,7 @@ W niemieckich wykazach szukaj zestawu *Bischofswalde, Kreis Schlochau*. Miejsco
 
 Biskupnica miała własny urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ewangelicy należeli kolejno do parafii w Bińczu i w Olszanowie. Około 1893 roku tworzono też parafię w Barkowie, więc warto zajrzeć i tam. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Katolicy należeli najpierw do Człuchowa, a od końca dziewiętnastego wieku do Chrząstowa. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W spisach przy nazwisku może stać nazwa osady: Dunkershof, Rehhof albo Hasselriege.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -499,7 +501,7 @@ Siedziba parafii, do której należy kościół w Biskupnicy. [73](https://bibl
 
 ### Barkowo (Barkenfelde)
 
-W 1868 roku stąd przynoszono pocztę. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+W latach sześćdziesiątych XIX wieku stąd przynoszono pocztę. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
 ### Olszanowo (Elsenau)
 
@@ -509,7 +511,7 @@ W spisach z lat 1885–1905 siedziba parafii ewangelickiej, do której należa
 
 Nadleśnictwo w lasach za wsią. W 1889 roku badacz roślin chodził tam z Biskupnicy. [30](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Słupia](https://adamzorib.github.io/slupia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
@@ -793,7 +795,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 78. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Biskupnica: 95 rodzin polskich i 18 ukraińskich. — Odczyt ze skanu · XII 2026
 
-79. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+79. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   S. 482–483, nr 8 „Bischofswalde”: 834 osoby, 105 domów, 500 urodzonych na miejscu; w 1867 roku 824 osoby. — Odczyt ze skanu · XII 2026
+
+80. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

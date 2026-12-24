@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Las, który dostał arcybiskup
 
-Biskupnica leży między Bińczem a Człuchowem. Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](https://igrek.amzp.pl/TK25_2369)
+Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a Człuchowem. Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](https://igrek.amzp.pl/TK25_2369)
 
 ### Gambarzow, sto włók na polu i w lesie
 
@@ -58,7 +58,7 @@ W przywileju z 1357 roku włók było sto. Dlaczego rejestr zna tylko sześć
 
 ### Zasadzka z 1612 roku
 
-Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, Barkowa, Chrząstowa, Uniechowa, Strzeczony i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
+Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, [Barkowa](https://adamzorib.github.io/barkowo/), [Chrząstowa](https://adamzorib.github.io/chrzastowo/), [Uniechowa](https://adamzorib.github.io/uniechow/), [Strzeczony](https://adamzorib.github.io/strzeczona/) i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
 
 ### Bardzo niewielu katolików
 
@@ -184,6 +184,10 @@ W 1891 roku Gustav Horst i inni mieszkańcy wysłali do Berlina petycję. Ż�
 
 We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [44](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
 
+### Nauczyciel wraca do domu
+
+Gustav Janke urodził się w Biskupnicy 3 marca 1863 roku. Skończył seminarium w Debrznie, a potem uczył najmłodsze klasy w szkole w Tczewie. Zmarł na serce 27 lipca 1901 roku w rodzinnej wsi. Na pogrzeb przyjechał dyrektor szkoły z kilkoma nauczycielami. [75](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
+
 ## 1918–1945 · Wspólna szkoła i mur przy torach
 
 Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami, niedaleko od wsi.
@@ -228,7 +232,7 @@ Wkrótce przyjechał towarowy wagon z Bojanowa w ówczesnym województwie wars
 
 ### Stolica gminy Łoża
 
-Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina Łoża, ale jej urząd był w Biskupnicy. W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [51](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
+Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina [Łoża](https://adamzorib.github.io/loza/), ale jej urząd był w Biskupnicy. W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [51](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
 
 We wsi działała agencja pocztowa. [52](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) Wiosną 1948 roku szukano wykonawcy remontu gorzelni w państwowym majątku. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) W 1949 roku istniała szkoła przysposobienia rolniczego. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) W spisie z 1954 roku Biskupnica ma własną centralę i siedem numerów telefonu. Jedynka należała do prezydium gminnej rady. [55](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) W tym samym roku gminy zlikwidowano.
 
@@ -331,6 +335,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 XII 1895** — Spis: 843 mieszkańców. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **19 II 1896** — Pożar wielkiej stodoły. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
+
+**27 VII 1901** — Umiera Gustav Janke, nauczyciel z Tczewa. [75](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
 
 **1 XII 1905** — Spis: 788 mieszkańców. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
@@ -447,7 +453,7 @@ W niemieckich wykazach szukaj zestawu *Bischofswalde, Kreis Schlochau*. Miejsco
 
 Biskupnica miała własny urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ewangelicy należeli kolejno do parafii w Bińczu i w Olszanowie, a katolicy najpierw do Człuchowa, a od końca dziewiętnastego wieku do Chrząstowa. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W spisach przy nazwisku może stać nazwa osady: Dunkershof, Rehhof albo Hasselriege.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -493,7 +499,7 @@ W spisach z lat 1885–1905 siedziba parafii ewangelickiej, do której należa
 
 Nadleśnictwo w lasach za wsią. W 1889 roku badacz roślin chodził tam z Biskupnicy. [28](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
@@ -765,7 +771,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 74. [Zdjęcie kościoła w Biskupnicy, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Holy_Cross_church_in_Biskupnica,_Poland.jpg) · PL  
    Autor podpisuje się Gdaniec, 20 VII 2007 roku. Licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
 
-75. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+75. [Sprawozdanie szkoły w Tczewie (Dirschau) za rok szkolny 1901/1902](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556) · DE  
+   Wspomnienie o nauczycielu Gustavie Jankem z Bischofswalde. — Tekst rozpoznany maszynowo · XII 2026
+
+76. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

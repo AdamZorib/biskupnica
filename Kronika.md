@@ -528,7 +528,7 @@ W spisach z lat 1885–1905 siedziba parafii ewangelickiej, do której należa
 
 Nadleśnictwo w lasach za wsią. W 1889 roku badacz roślin chodził tam z Biskupnicy. [30](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 

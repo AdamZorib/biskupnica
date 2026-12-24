@@ -58,7 +58,7 @@ W przywileju z 1357 roku włók było sto. Dlaczego rejestr zna tylko sześć
 
 ### Zasadzka z 1612 roku
 
-Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, [Barkowa](https://adamzorib.github.io/barkowo/), [Chrząstowa](https://adamzorib.github.io/chrzastowo/), [Uniechowa](https://adamzorib.github.io/uniechow/), [Strzeczony](https://adamzorib.github.io/strzeczona/) i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
+Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, [Barkowa](https://adamzorib.github.io/barkowo/), [Chrząstowa](https://adamzorib.github.io/chrzastowo/), [Uniechowa](https://adamzorib.github.io/uniechow/), Strzeczony i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
 
 ### Bardzo niewielu katolików
 
@@ -112,7 +112,7 @@ Zimą 1813 roku, po klęsce Napoleona w Rosji, przez wieś szło pruskie wojsk
 
 W 1818 roku wieś miała 282 mieszkańców i 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Latem 1844 roku władze zamknęły ją na miesiąc, bo owce chorowały na świerzb. 29 lipca zakaz zniesiono. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
 
-W połowie wieku uczył tu nauczyciel Kaun. Jego nazwisko odlano na dwóch żeliwnych dzwonach, które ewangelicy kupili w Berlinie w 1850 roku. Ważyły 250 i 350 kilogramów. Poświęcono je 11 kwietnia 1851 roku. Obok Kauna był na nich pastor Wilde. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) W 1856 roku egzamin na nauczyciela zdał Gustav Julius Kaun z Biskupnicy, najpewniej syn. [18](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=319) W sierpniu 1864 roku król odznaczył starego nauczyciela. [19](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517) Własnego kościoła ewangelicy jeszcze nie zbudowali. Mieli dom modlitwy, w którym pastor odprawiał nabożeństwa. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Dzwony wisiały najpewniej przy nim.
+W połowie wieku uczył tu nauczyciel Kaun. Jego nazwisko odlano na dwóch żeliwnych dzwonach, które ewangelicy kupili w Berlinie w 1850 roku. Ważyły 250 i 350 kilogramów. Poświęcono je 11 kwietnia 1851 roku. Obok Kauna był na nich pastor Wilde. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) W 1856 roku egzamin na nauczyciela zdał Gustav Julius Kaun z Biskupnicy, najpewniej syn. [18](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=319) Trzydzieści jeden lat później Gustav Kaun, który skończył seminarium w Malborku w 1856 roku, uczył w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) To najpewniej ten sam człowiek. W sierpniu 1864 roku król odznaczył starego nauczyciela. [19](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517) Własnego kościoła ewangelicy jeszcze nie zbudowali. Mieli dom modlitwy, w którym pastor odprawiał nabożeństwa. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Dzwony wisiały najpewniej przy nim.
 
 ### Dunker, Holtz i Rohrbeck
 
@@ -155,6 +155,8 @@ Mapa sztabowa. Pod nazwą wsi skrót H. St., czyli przystanek. Niżej Dunkershof
 ### Najwięcej ludzi w 1885 roku
 
 Spis z 1885 roku zapisał 944 mieszkańców. Żaden inny spis, który znamy, nie podaje więcej. Kobiet było o 46 więcej niż mężczyzn. We wsi żyło 731 ewangelików, 203 katolików i 10 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Dziesięć lat później ubyło sto jeden osób. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Najpewniej wyjechały do miast i na zachód Niemiec, za pracą.
+
+W 1887 roku do szkoły chodziło 240 dzieci, a nauczycieli było dwóch: ewangelik Albert Nikolaus i katolik Joseph Zybarth. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) Wypadało po sto dwadzieścioro na każdego.
 
 ![Spis z 1885 roku](assets/g1885.webp)
 
@@ -413,9 +415,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 843 | 114 domów. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 788 | 120 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 809 | 116 domów. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 745 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 814 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 799 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 745 | Spis powszechny. Cała gmina. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 814 | Spis powszechny. Cała gmina. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 799 | Spis powszechny. Cała gmina. [82](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2000 | 354 | Według gazety, sołectwo. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) |
 | 2002 | 343 | Spis powszechny. [75](https://www.polskawliczbach.pl/wies_Biskupnica) |
 | 2021 | 308 | Spis powszechny, sama wieś. [75](https://www.polskawliczbach.pl/wies_Biskupnica) |
@@ -480,7 +482,7 @@ W niemieckich wykazach szukaj zestawu *Bischofswalde, Kreis Schlochau*. Miejsco
 
 Biskupnica miała własny urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ewangelicy należeli kolejno do parafii w Bińczu i w Olszanowie. Około 1893 roku tworzono też parafię w Barkowie, więc warto zajrzeć i tam. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Katolicy należeli najpierw do Człuchowa, a od końca dziewiętnastego wieku do Chrząstowa. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W spisach przy nazwisku może stać nazwa osady: Dunkershof, Rehhof albo Hasselriege.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -526,7 +528,7 @@ W spisach z lat 1885–1905 siedziba parafii ewangelickiej, do której należa
 
 Nadleśnictwo w lasach za wsią. W 1889 roku badacz roślin chodził tam z Biskupnicy. [30](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Słupia](https://adamzorib.github.io/slupia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
@@ -816,10 +818,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 158 (obraz 176): „Wieś Biskupnica”, cały opis. — Odczyt ze skanu · XII 2026
 
-81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+81. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) · DE  
+   S. 123, nr 3: szkoła wspólna dla wyznań, 3 klasy, 2 nauczycieli, 240 uczniów; Albert Nikolaus i Joseph Zybarth. Gustav Kaun: s. 84, nr 41, Strzeczona. — Odczyt ze skanu · XII 2026
+
+82. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Bischofswalde: 1925: 745, 1933: 814, 1939: 799. — Sprawdzono ze źródłem · XII 2026
 
-82. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+83. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

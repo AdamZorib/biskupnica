@@ -413,6 +413,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 843 | 114 domów. [38](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 788 | 120 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 809 | 116 domów. [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 745 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 814 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 799 | Spis powszechny. Cała gmina. [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2000 | 354 | Według gazety, sołectwo. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) |
 | 2002 | 343 | Spis powszechny. [75](https://www.polskawliczbach.pl/wies_Biskupnica) |
 | 2021 | 308 | Spis powszechny, sama wieś. [75](https://www.polskawliczbach.pl/wies_Biskupnica) |
@@ -477,7 +480,7 @@ W niemieckich wykazach szukaj zestawu *Bischofswalde, Kreis Schlochau*. Miejsco
 
 Biskupnica miała własny urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ewangelicy należeli kolejno do parafii w Bińczu i w Olszanowie. Około 1893 roku tworzono też parafię w Barkowie, więc warto zajrzeć i tam. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Katolicy należeli najpierw do Człuchowa, a od końca dziewiętnastego wieku do Chrząstowa. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W spisach przy nazwisku może stać nazwa osady: Dunkershof, Rehhof albo Hasselriege.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [82](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -813,7 +816,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 158 (obraz 176): „Wieś Biskupnica”, cały opis. — Odczyt ze skanu · XII 2026
 
-81. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+81. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Bischofswalde: 1925: 745, 1933: 814, 1939: 799. — Sprawdzono ze źródłem · XII 2026
+
+82. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

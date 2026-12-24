@@ -64,6 +64,16 @@ Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. 
 
 Najpewniej w szesnastym wieku większość mieszkańców przeszła na luteranizm. Kościół został jednak przy katolikach albo do nich wrócił. Wizytacja z lat 1652–1653 połączyła pod jednym proboszczem kościoły w Chrząstowie, Barkowie i Biskupnicy. Zapisano w niej, że we wsi mieszka bardzo niewielu katolików. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Później Biskupnica należała do parafii w Człuchowie. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) W 1873 roku Chrząstowo znów dostało własnego duszpasterza i dziś kościół w Biskupnicy jest filią tamtejszej parafii. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
 
+### Bednarz robi beczki dla zamku
+
+W 1664 roku, cztery lata po wojnie ze Szwedami, królewscy urzędnicy zapisali: „Gburow bywało 21. Teraz jest ich 6”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był bogatszy chłop. „Insze gburstwa pusto leżą”. Łąki pozarastały. Każdy z sześciu miał dawać zamkowi gęś, pięć kur i trzydzieści jaj. Oddali połowę gęsi, po trzy kury i po piętnaście jaj. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![Sześciu gburów i bednarz](assets/wies1664.webp)
+
+Opis Biskupnicy po wojnie ze Szwedami, druk z 1938 roku. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Wieś jednak żyła. Dwaj karczmarze szynkowali zamkowe piwo i płacili za puste włóki. Kowal był „przychodzień”, czyli przyszedł skądinąd. Bednarz płacił złotego od chałupy i miał z zamkiem umowę. Robił dla niego „statki”, czyli naczynia. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 ### Kościół, który narysował konserwator
 
 Stary kościół katolicki miał ściany z belek wypełnionych gliną i drewnianą wieżę. Mówiono na niego „kaszubski”. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Najdokładniej opisał go w 1906 roku Bernhard Schmid, konserwator zabytków prowincji Prusy Zachodnie. Zmierzył go i narysował. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
@@ -304,6 +314,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1652–1653** — Wizytacja łączy kościoły w Chrząstowie, Barkowie i Biskupnicy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
+**1664** — Z dwudziestu jeden gburów zostało sześciu. [80](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 **1751** — Data na krzyżu ołtarzowym. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
 **23 II 1773** — Pruski kataster: 193 mieszkańców. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
@@ -465,7 +477,7 @@ W niemieckich wykazach szukaj zestawu *Bischofswalde, Kreis Schlochau*. Miejsco
 
 Biskupnica miała własny urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ewangelicy należeli kolejno do parafii w Bińczu i w Olszanowie. Około 1893 roku tworzono też parafię w Barkowie, więc warto zajrzeć i tam. [34](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Katolicy należeli najpierw do Człuchowa, a od końca dziewiętnastego wieku do Chrząstowa. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W spisach przy nazwisku może stać nazwa osady: Dunkershof, Rehhof albo Hasselriege.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [81](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -798,7 +810,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 79. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    S. 482–483, nr 8 „Bischofswalde”: 834 osoby, 105 domów, 500 urodzonych na miejscu; w 1867 roku 824 osoby. — Odczyt ze skanu · XII 2026
 
-80. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+80. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 158 (obraz 176): „Wieś Biskupnica”, cały opis. — Odczyt ze skanu · XII 2026
+
+81. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

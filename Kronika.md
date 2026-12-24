@@ -1,0 +1,773 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1466 · Las, który dostał arcybiskup
+
+Biskupnica leży między Bińczem a Człuchowem. Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](https://igrek.amzp.pl/TK25_2369)
+
+### Gambarzow, sto włók na polu i w lesie
+
+Historia nazwy zaczyna się od sporu o pieniądze. Na Pomorzu Gdańskim, które zajęli Krzyżacy, arcybiskup gnieźnieński miał prawo do dziesięciny. 29 października 1344 roku obie strony ugodziły się. Przy okazji zamieniły się ziemią. Arcybiskup Jarosław oddał zakonowi Chojniczki, a sam dostał [sto włók](https://adamzorib.github.io/czarne/slownik.html#wloka) „na polu i w lesie, zwanych pospolicie Gambarzow”, w okręgu człuchowskim. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) To najstarszy znany nam zapis o wsi.
+
+Nazwa Gambarzow jest więc starsza niż Biskupnica. Wydawca dokumentów Paul Panske zauważył, że nową nazwę wieś dostała po zmianie właściciela. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Dziś Gębarzewo to osobna, mała osada w tym samym sołectwie. Nazwano tak po wojnie majątek Dunkershof, który z najstarszym Gambarzowem łączy tylko miejsce na mapie. [5](https://archive.org/details/nazwymiejscowepo00rymu) [4](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_II/539)
+
+### Miasto, którego nie było
+
+7 czerwca 1349 roku arcybiskup wydał dokument dla „dziedzictwa Gambarzovo, inaczej Bissoffalth”. Osadę mieli urządzić dwaj rodzeni bracia, Bernard i Jan. Wśród dochodów wymieniono ławy szewskie, chlebowe i mięsne, czyli stragany rzemieślników. Takie ławy stały na miejskich rynkach. Panske uznał, że arcybiskup myślał o założeniu miasta. „Nie doszło jednak do tego”, dodał od razu. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Dlaczego się nie udało, źródła nie mówią. Wiemy tylko, że siedem lat później arcybiskup już się z tych stron wycofywał. 23 października 1356 roku wyznaczył pełnomocnika do nowej zamiany. 4 grudnia wielki mistrz potwierdził, że doszła do skutku. Arcybiskup oddał Biskupnicę i Brudzewo pod Puckiem, a wziął Dąbrówkę. W dokumencie zapisano obie nazwy: „Byschoffwalt po niemiecku, a po polsku Gambarzow”. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Nowy przywilej w dzień Piotra i Pawła
+
+Wieś należała do arcybiskupa tylko dwanaście lat. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) 29 czerwca 1357 roku komtur człuchowski Henryk von Thaba nadał jej nowy [przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej). Zgodę wydał wielki mistrz Winrich von Kniprode. Sto włók mieli zasiedlić sołtysi Jakub Nueman i Bernard. Panske przypuszczał, że ten Bernard to jeden z braci z 1349 roku. Drugiego brata zastąpił „nowy człowiek”, bo to właśnie znaczy nazwisko Nueman. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Sto włók „in Bischofswalde”](assets/przywilej.webp)
+
+Początek przywileju w wydaniu Paula Panskego z 1921 roku, s. 80. Rozstrzelonym drukiem wydawca wyróżnił imiona sołtysów i nazwę wsi. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Cztery włóki dostał pleban. Co dziesiąta włóka z reszty należała do sołtysów, razem z trzecią częścią dochodów z karczem i z kar sądowych. Karczmom przydzielono dwanaście mórg. Sołtysi mogli też łowić ryby „małymi narzędziami” na własny stół. W zamian musieli służyć w wyprawach wojennych i pomagać przy budowie umocnień. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Zwykli gospodarze dostali sześć lat wolnych od opłat. Potem mieli co roku na świętego Marcina oddawać z każdej włóki siedemnaście [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec) i dwie kury. Nie płacili za to „biskupiego feniga”, bo tę sprawę załatwiła zamiana z arcybiskupem. Komtur dopilnował jeszcze jednego. We wsi miał być tylko jeden sołtys. Nueman i Bernard nie mogli podzielić się urzędem, jeden musiał spłacić drugiego. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Który został, nie wiemy.
+
+Słowa o plebanie nie dowodzą jeszcze, że kościół już stał. Panske długo to rozważał i napisał ostrożnie, że „chciałby wierzyć” w kościół w Biskupnicy przed 1357 rokiem. Arcybiskup postawiłby go przecież w swojej wsi od razu. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Raki i dzwon
+
+Kościół był tu na pewno pół wieku później. W księdze wydatków wielkiego mistrza są dwa krótkie wpisy o Biskupnicy. W 1408 roku chłopiec, który przyniósł raki, dostał dwa skojce. Na początku 1409 roku skarbnik zapisał jedną grzywnę „na dzwon do Bisschoffswalde”. Obok stoją drobne sumy dla uczniów w Człuchowie i dla biednego kaleki w Czarnem. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551)
+
+![„item 1 m. zu eyner glocken”](assets/tress1409.webp)
+
+Księga wydatków wielkiego mistrza w druku z 1896 roku. Po polsku: także jedna grzywna na dzwon do Biskupnicy. Obok dwa skojce dla uczniów w Człuchowie i dwa dla biednego kaleki w Czarnem. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551)
+
+Mistrzem był wtedy Ulryk von Jungingen. Rok później zginął pod Grunwaldem. Zapis z 1409 roku warto zapamiętać, bo opowieść o dzwonie od Krzyżaków wróci na końcu tej kroniki.
+
+## 1466–1772 · Wieś królewska i jej stary kościół
+
+Po wojnie trzynastoletniej ziemia człuchowska przypadła Polsce. Biskupnica należała odtąd do króla, a zarządzał nią starosta w Człuchowie. Kościół z tamtego czasu przetrwał we wsi do końca dwudziestego wieku.
+
+### Czterdzieści włók obsadzonych, czternaście pustych
+
+W 1570 roku podatek za „Biszkupniczę” zapłacił podstarości Andrzej Obieszierski. Poborca zapisał kościół i sześćdziesiąt włók. Cztery trzymał pleban, dwie należały do kościoła, a czternaście stało pustych. Z czterdziestu obsadzonych płacono po dwadzieścia groszy. We wsi żyli też jeden rzemieślnik, dwóch zagrodników i dwóch karczmarzy z dziedzicznymi karczmami. Razem wyszło trzydzieści florenów, osiem groszy i dwanaście denarów. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
+
+![Biszkupnicza w rejestrze podatkowym](assets/pobor1570.webp)
+
+Po łacinie: wieś, w której jest kościół, ma sześćdziesiąt włók. Czternaście jest pustych, czterdzieści obsadzonych. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
+
+W przywileju z 1357 roku włók było sto. Dlaczego rejestr zna tylko sześćdziesiąt, nie wiemy. Może reszty nigdy nie zagospodarowano, a może poborca liczył tylko część gruntów.
+
+### Zasadzka z 1612 roku
+
+Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, Barkowa, Chrząstowa, Uniechowa, Strzeczony i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
+
+### Bardzo niewielu katolików
+
+Najpewniej w szesnastym wieku większość mieszkańców przeszła na luteranizm. Kościół został jednak przy katolikach albo do nich wrócił. Wizytacja z lat 1652–1653 połączyła pod jednym proboszczem kościoły w Chrząstowie, Barkowie i Biskupnicy. Zapisano w niej, że we wsi mieszka bardzo niewielu katolików. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Później Biskupnica należała do parafii w Człuchowie. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) W 1873 roku Chrząstowo znów dostało własnego duszpasterza i dziś kościół w Biskupnicy jest filią tamtejszej parafii. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
+
+### Kościół, który narysował konserwator
+
+Stary kościół katolicki miał ściany z belek wypełnionych gliną i drewnianą wieżę. Po wojnie mówiono na niego „kaszubski”. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Najdokładniej opisał go w 1906 roku Bernhard Schmid, konserwator zabytków prowincji Prusy Zachodnie. Zmierzył go i narysował. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
+
+![Stary kościół katolicki](assets/kosciol1906.webp)
+
+Pomiar konserwatora Bernharda Schmida w skali 1∶300. Ściany z belek i gliny, wieża obita deskami. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
+
+Wieża była ustawiona na czterech pochylonych słupach. U dołu miała ponad cztery metry szerokości, u góry niecałe trzy i pół. Schmid porównał ją z wieżą w Bińczu, na której widniał rok 1499. Uznał, że kościół w Biskupnicy jest „niewiele późniejszy”. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
+
+![Szkielet wieży z trzema dzwonami](assets/wieza1906.webp)
+
+Przekrój wieży starego kościoła. Dwa większe dzwony wiszą obok siebie, trzeci, mały, wysoko pod hełmem. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
+
+Polscy konserwatorzy ocenili to inaczej. Orzeczenie z 1960 roku mówi o drugiej połowie osiemnastego wieku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Obie opinie da się pogodzić, jeśli do starszej wieży dobudowano młodszą nawę. To jednak tylko nasze przypuszczenie. Belek nikt nie datował, a dziś już ich nie ma.
+
+Na rysunku wiszą trzy dzwony. Gminny spis zabytków zna dwa gotyckie, jeden z piętnastego wieku, drugi z 1501 roku. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf) Ze starego kościoła pochodzą też rokokowy ołtarz, konfesjonał i krzyż ołtarzowy z 1751 roku. Możesz je dziś zobaczyć w obecnym kościele. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+## 1772–1871 · Żołnierze, nauczyciel i licytacje
+
+W 1772 roku wieś przeszła pod rządy Prus. W lutym 1773 roku urzędnicy naliczyli w niej 193 mieszkańców. Dwie trzecie było luteranami, jedna trzecia katolikami. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Sto lat później ludzi było cztery razy więcej. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+
+### Na skraju lasów
+
+W 1789 roku Goldbeck wymienił Biskupnicę wśród wsi urzędu człuchowskiego, które mają filialny kościół katolicki. [13](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=90) Kilka lat później wieś trafiła na pierwszą dokładną mapę tej okolicy. Leży na niej przy skrzyżowaniu dróg, a od północy i wschodu otaczają ją lasy. [15](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+![Najstarsza dokładna mapa](assets/schroetter.webp)
+
+Wycinek mapy Schroettera. Bischofswalde leży na skraju lasów. Clagsfelde to dzisiejsze Skórzewo, Christfelde to Chrząstowo. [15](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Luty 1813 roku
+
+Zimą 1813 roku, po klęsce Napoleona w Rosji, przez wieś szło pruskie wojsko. Major von Gleißenberg prowadził z Grudziądza batalion i dwie baterie dział. 15 lutego żołnierze stanęli w Biskupnicy i Bińczu, następnego dnia odpoczywali, a 17 lutego ruszyli do Czarnego. Autor relacji pisze o silnym mrozie i o tyfusie, który szerzył się w okolicy Tucholi i Chojnic. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
+
+### Nauczyciel Kaun
+
+W 1818 roku wieś miała 282 mieszkańców i 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Latem 1844 roku władze zamknęły ją na miesiąc, bo owce chorowały na świerzb. 29 lipca zakaz zniesiono. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
+
+W połowie wieku uczył tu nauczyciel Kaun. Jego nazwisko odlano na dwóch żeliwnych dzwonach, które ewangelicy kupili w Berlinie w 1850 roku. Ważyły 250 i 350 kilogramów. Poświęcono je 11 kwietnia 1851 roku. Obok Kauna był na nich pastor Wilde. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) W 1856 roku egzamin na nauczyciela zdał Gustav Julius Kaun z Biskupnicy, najpewniej syn. [18](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=319) W sierpniu 1864 roku król odznaczył starego nauczyciela. [19](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517) Ewangelicy najpewniej mieli wtedy osobną dzwonnicę, bo własnego kościoła jeszcze nie zbudowali.
+
+### Dunker, Holtz i Rohrbeck
+
+Po uwłaszczeniu ziemię można było kupić, obciążyć długiem i stracić. W 1852 roku sąd wystawił na sprzedaż gospodarstwo Ottona Dunkera i jego żony. Licytację wyznaczono na 22 grudnia, dwa dni przed Wigilią. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98) Nazwisko zostało w okolicy. Majątek na południowy zachód od stacji nazywał się do 1945 roku Dunkershof, czyli „dwór Dunkera”. Czy założył go właśnie Otto, nie wiemy.
+
+![Gospodarstwo na licytacji](assets/licyt1852.webp)
+
+Gospodarstwo Ottona Dunkera i jego żony, numery 65 i 66. Szacunek: 6858 talarów i 25 srebrnych groszy. Termin: 22 grudnia o jedenastej. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
+
+W 1868 roku pod młotek szło gospodarstwo Friedricha Holtza. Miało 859 mórg, ponad dwieście hektarów, i było warte prawie dwadzieścia tysięcy talarów. [22](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584)
+
+### Poległ pod Soor
+
+28 czerwca 1866 roku, podczas wojny Prus z Austrią, 3. pułk gwardii walczył pod czeskim Soor. Zginął tam fizylier Johann David Kröpke z Biskupnicy, z dziewiątej kompanii. [21](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=549) Gazeta rządowa podała, w co trafiły go kule. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19) W tej samej wojnie zostali ranni Albert Zander i Carl Mielke, także z Biskupnicy. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19)
+
+![Johann David Kröpke na liście strat](assets/kropke1866.webp)
+
+„Poległ. Udo zgruchotane, strzał przez szyję”. Gazeta rządowa z 16 lipca 1866 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19)
+
+Dwa lata później urzędowa książka opisała całą wieś: 95 domów i 763 mieszkańców, w tym 583 ewangelików i 166 katolików. Listy szły przez Barkowo. Dzieci miały szkołę na miejscu. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) Była to szkoła ewangelicka, ale według spisu z 1866 roku chodziło do niej 41 dzieci katolickich. [24](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=116)
+
+## 1871–1918 · Pociąg zatrzymuje się w Biskupnicy
+
+Linia z Chojnic do Szczecinka przecięła pola tuż za wsią. Najpierw pociągi tylko przejeżdżały. Od 15 września 1878 roku zaczęły się zatrzymywać i można było kupić bilet drugiej, trzeciej albo czwartej klasy. [25](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
+
+### Przystanek, poczta, telegraf
+
+![Bilety z Biskupnicy](assets/stacja1878.webp)
+
+Obwieszczenie nr 1074. Od 15 września można kupić bilety drugiej, trzeciej i czwartej klasy do Chojnic, Człuchowa, Bińcza, Czarnego i Szczecinka. [25](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
+
+Potem poszło szybko. We wsi działała poczta, a 20 września 1886 roku dostała telegraf. [27](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) Biskupnica miała też własny urząd stanu cywilnego i była siedzibą okręgu urzędowego, do którego należało Chrząstowo. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Mapa sztabowa pokazuje już przystanek, a pod nim Dunkershof. [42](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+
+![Wieś, kolej i Dunkershof](assets/kdr1874.webp)
+
+Mapa sztabowa. Pod nazwą wsi skrót H. St., czyli przystanek. Niżej Dunkershof, dziś Gębarzewo. [42](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+
+### Najwięcej ludzi w 1885 roku
+
+Spis z 1885 roku zapisał 944 mieszkańców. Żaden inny spis, który znamy, nie podaje więcej. Kobiet było o 46 więcej niż mężczyzn. We wsi żyło 731 ewangelików, 203 katolików i 10 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Dziesięć lat później ubyło sto jeden osób. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Najpewniej wyjechały do miast i na zachód Niemiec, za pracą.
+
+![Spis z 1885 roku](assets/g1885.webp)
+
+Nr 7: 2711 hektarów, 112 domów, 944 mieszkańców. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+
+![Spis z 1895 roku](assets/g1895.webp)
+
+Dziesięć lat później jest o sto jeden osób mniej: 843 mieszkańców. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+W 1892 roku badacz Kaszub Stefan Ramułt zaliczył do Kaszubów dziesięcioro mieszkańców. [30](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1905 roku po polsku mówiło siedmioro katolików, w 1910 roku dwie osoby. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Spis z 1905 roku wymienia też osady należące do wsi. Przy stacji stał jeden dom z pięcioma osobami. W Dunkershofie w trzech domach mieszkało 28 osób. Dalej, w stronę Krępska, leżał samotny dom Hasselriege. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+![Spis z 1905 roku](assets/g1905.webp)
+
+788 mieszkańców w 120 domach. Siedmioro katolików mówi po polsku. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+![Spis z 1910 roku](assets/g1910.webp)
+
+Ostatni spis przed wojną, który podaje język: 809 osób, dwie mówią po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+### Drugi kościół i jego niepewna data
+
+Ewangelicy zbudowali własny kościół z granitowych kostek i cegły. Tu źródła się różnią. Najczęściej podaje się rok 1885. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Ale Agathon Harnoch, który w 1890 roku opisał wszystkie parafie ewangelickie prowincji, zna w Biskupnicy tylko szkołę. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Druk z 1893 roku mówi, że nowa parafia złożona z Barkowa, Biskupnicy i sąsiednich wsi, razem około dwóch tysięcy osób, kościoła jeszcze nie ma. [32](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Gazeta z 2009 roku datuje oba dawne kościoły ewangelickie, w Barkowie i w Biskupnicy, na początek dwudziestego wieku. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Naszym zdaniem data 1885 jest za wczesna. Pewności nie mamy.
+
+![Kościół Podwyższenia Krzyża Świętego](assets/kosciol07.webp)
+
+Dawny kościół ewangelicki z granitowej kostki i cegły. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 2007 roku, licencja CC BY-SA 3.0. [74](https://commons.wikimedia.org/wiki/File:Holy_Cross_church_in_Biskupnica,_Poland.jpg)
+
+### Przyrodnik na kwaterze
+
+18 lipca 1889 roku zamieszkał we wsi badacz roślin z Królewca. Wybrał Biskupnicę, bo miała stację. Chodził stąd do lasów pod Lindenbergiem, do Bińcza i na torfowisko Düster-Bruch na zachód od wsi. [28](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [29](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
+
+### Petycja i wybory
+
+W 1891 roku Gustav Horst i inni mieszkańcy wysłali do Berlina petycję. Żądali zniesienia ustawy, która wygnała z Niemiec jezuitów. [33](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369) Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem, chociaż razem miały ponad półtora tysiąca mieszkańców. Autor skargi uważał to za bezprawne. Komisja ją odrzuciła. [35](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+### Ogień, kasa i ślub siodlarza
+
+19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i Bińcza. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) Rok później gazeta pisze o wiejskiej kasie pożyczkowej. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) W listopadzie 1899 roku siodlarz August Balk podpisał umowę małżeńską z Marthą Fink z Człuchowa. Znamy ją, bo takie umowy ogłaszano w urzędowej gazecie. [39](https://archive.org/details/pbc.gda.pl.Nr_47_74535) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [43](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
+
+We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [44](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
+
+## 1918–1945 · Wspólna szkoła i mur przy torach
+
+Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami, niedaleko od wsi.
+
+### Kolej, której nie dokończono
+
+Granica przecięła dawne połączenia, dlatego planowano nowe. Miała to być linia z Biskupnicy przez Debrzno do Lipki, wtedy Linde. W 1919 roku wytyczono ją w terenie, a w sierpniu 1926 roku znowu o niej dyskutowano. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337251) Nigdy jej nie zbudowano.
+
+### Sobota, 25 września 1926 roku
+
+Tego dnia pewna kobieta z Dunkershofu kończyła 64 lata. Była głucha i niema. Od 31 lat służyła w majątku. Z kwiatami szła na cmentarz, na groby dawnych gospodarzy, „do których była bardzo przywiązana”. Cmentarz leżał tuż za torami. Nie usłyszała pociągu towarowego z Człuchowa. Maszynista zatrzymał skład od razu, ale kobieta zginęła na miejscu. Gazeta nie podała jej nazwiska. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
+
+![„Szła na cmentarz”](assets/pociag1926.webp)
+
+Koniec wiadomości o wypadku z 25 września 1926 roku, w bydgoskiej gazecie niemieckiej z 30 września. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
+
+### Sto pięcioro dzieci
+
+W 1892 roku władze szukały nauczyciela na „pierwszą posadę” w Biskupnicy, więc uczyło tu już co najmniej dwóch. [34](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) 1 maja 1927 roku do szkoły chodziło 105 dzieci, sześćdziesięciu chłopców i czterdzieści pięć dziewcząt. Uczyły się w czterech klasach. Była to szkoła wspólna dla obu wyznań. Ewangelików było w niej 73, katolików 32. Uczyło trzech nauczycieli: dwóch ewangelików i jeden katolik. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Na tej samej stronie spisu takich wspólnych szkół jest tylko kilka.
+
+![Szkoła w liczbach](assets/szk1927.webp)
+
+Nr 33. Litera „s” w szóstej kolumnie znaczy, że szkoła była wspólna dla ewangelików i katolików. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+### Wieś na mapie z 1935 roku
+
+Mapa pokazuje wieś w kształcie gwiazdy. Domy stoją wzdłuż dróg, które schodzą się koło kościoła. Na wzgórzu na północnym wschodzie jest wiatrak, dalej majątek Rehhof, czyli „sarni dwór”. Na południe od wsi widać stację, staw i cmentarz. [2](https://igrek.amzp.pl/TK25_2369) Możesz przejść tę mapę krok po kroku.
+
+### Mur pod ochroną
+
+25 kwietnia 1939 roku starosta uznał za pomnik przyrody kamienny mur cmentarza ewangelickiego przy linii kolejowej. Ochroną objął też starą, zarośniętą piaskownię między murem a torami. [48](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Cmentarz założono w pierwszej połowie dziewiętnastego wieku. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html)
+
+## Od 1945 · Pociąg z Bojanowa
+
+24 lutego 1945 roku Biskupnicę zajęła 19. armia radziecka. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Nazajutrz nazwę wsi wymieniono w komunikacie wojennym ogłoszonym w Moskwie, obok Chrząstowa, Barkowa i Debrzna. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) O ucieczce niemieckich mieszkańców nie mamy jeszcze ani jednej relacji.
+
+### Dom ze śladami kul
+
+Jedni z pierwszych przyjechali Sabatowscy z Będźmirowic koło Czerska. Dom, w którym zamieszkali w 1945 roku, jeszcze w 2003 roku nosił ślady kul. Łucja Sabatowska przeżyła wojnę sama z dziećmi, bo mąż był na robotach przymusowych w Niemczech. W Biskupnicy prowadzili piętnaście hektarów. Zmarła 19 września 2003 roku, niedługo przed 96. urodzinami. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
+
+Wkrótce przyjechał towarowy wagon z Bojanowa w ówczesnym województwie warszawskim. Było w nim 27 osób z całym dobytkiem. Prowadził ich dotychczasowy sołtys Bojanowa, Kądziela. Zastali we wsi cztery polskie rodziny: Wojtkiewiczów, Sabatowskich, Brunona Pestkę i jego brata. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946) Resztę tej historii opowiadamy przy nazwisku jego żony.
+
+### Stolica gminy Łoża
+
+Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina Łoża, ale jej urząd był w Biskupnicy. W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [51](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
+
+We wsi działała agencja pocztowa. [52](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) Wiosną 1948 roku szukano wykonawcy remontu gorzelni w państwowym majątku. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) W 1949 roku istniała szkoła przysposobienia rolniczego. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) W spisie z 1954 roku Biskupnica ma własną centralę i siedem numerów telefonu. Jedynka należała do prezydium gminnej rady. [55](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) W tym samym roku gminy zlikwidowano.
+
+### Przeprowadzka do granitowego kościoła
+
+31 października 1945 roku starosta zapisał kościół ewangelicki jako opuszczony, z dwoma dzwonami. W czerwcu 1948 roku katolicy poprosili o jego przydzielenie. 28 czerwca 1953 roku, po remoncie, ksiądz Degler poświęcił go jako kościół Podwyższenia Krzyża Świętego. Przeniesiono do niego ołtarz i sprzęty ze starego kościoła. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+Stary kościół stał odtąd pusty. 5 kwietnia 1960 roku wpisano go do rejestru zabytków jako „nieużytkowany”. To go nie uratowało. Rozebrano go w 1990 albo 1991 roku, choć gazeta z 2009 roku pisze o latach siedemdziesiątych. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Kilka rzeźb trafiło do muzeum w Człuchowie. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59846) Cztery obrazy malowane na desce odnowiono w Słupsku w latach 1998–1999. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+### Szkoła Tekli Zawrotiuk
+
+Ośmioklasową szkołę zorganizowała Tekla Zawrotiuk, która wcześniej urządzała szkołę w Łoży. W listopadzie 1967 roku dostała Krzyż Kawalerski Orderu Odrodzenia Polski. [56](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3) W tym czasie mieszkańcy zbierali materiały i pieniądze na nowe izby lekcyjne. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66938) W maju 1973 roku zuchy ze szkoły pojechały do Koszalina na festiwal śpiewających szóstek. Zespół „Słowiki” z Biskupnicy zajął pierwsze miejsce w województwie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72613)
+
+### Sołtyska
+
+W lipcu 1972 roku reporter „Głosu Słupskiego” Ludwik Loos zapytał pod sklepem o sołtysa. „Przecież to kobieta”, usłyszał. Dom Heleny Kądzielowej łatwo było poznać po czerwonych tablicach. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946)
+
+Miała wtedy sześćdziesiąt lat. W Bojanowie gospodarowali z mężem na dwunastu morgach. Najpierw próbowali szczęścia na Mazurach, ale szerzył się tam tyfus, więc szybko wrócili. Do Biskupnicy przyjechali razem z sąsiadami. Mąż dostał broń z milicji i nocami pilnował wsi. Ona zastawiała drzwi krzesłami i ławkami. Krewni pisali, żeby wracać. „Wyrwałam się jak lew, a padnę jak mucha?”, odpowiadała. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946)
+
+Oboje pracowali potem w spółdzielni produkcyjnej, on w oborze, ona przy świniach. W 1958 roku mąż został sołtysem. W 1964 roku umarł. „Mamo, dasz sobie radę”, powiedział przed śmiercią. Radził tylko sprzedać narowistego źrebaka. Nie sprzedała go, oswoiła. Tablica „Sołtys” została na tym samym domu. Na ostatnich wyborach przed wizytą reportera Kądzielowa dostała czterdzieści głosów na pięćdziesiąt. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946)
+
+Wychowała sześcioro dzieci. Broniła rolnika przed mandatem za osty w zbożu, a potem sama dopilnowała, żeby osty zniknęły. Zasiadała w Wojewódzkiej Radzie Narodowej. Na 22 lipca 1971 roku mieszkańcy zbudowali wspólnie świetlicę z „Klubem rolnika” i biblioteką. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946)
+
+### Ostatnie piece kaflowe
+
+Na początku 1986 roku powstało we wsi 28. w gminie koło Związku Młodzieży Wiejskiej. Piętnastu członków chciało wyremontować świetlicę i zbudować przystanek autobusowy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3574) We wrześniu 2000 roku dzieci wróciły do wyremontowanej szkoły. Remont kosztował 120 tysięcy złotych, a kaloryfery zastąpiły piece. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) W tym samym miesiącu Biskupnica wygrała turniej wsi na jubileuszu Chrząstowa. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
+
+W grudniu 2000 roku wieś miała 354 mieszkańców. „Można powiedzieć, że Biskupnica to starzejąca się wieś”, mówiła sołtys. Były tu szkoła, dwa sklepy i kościół. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) W 2001 roku urząd badał, czy ścieki z gorzelni szkodzą okolicy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616)
+
+### Na maturę rowerem
+
+W maju 2004 roku pociągi zawieszono. Maturzyści z Biskupnicy pojechali na egzamin do Człuchowa rowerami, w garniturach. Linię Chojnice – Szczecinek chciano wtedy zlikwidować. [67](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3) Przetrwała. Od 9 grudnia 2007 roku zatrzymywało się tu osiem pociągów dziennie, po cztery w każdą stronę. Z Człuchowa można było wtedy dojechać bez przesiadki do Słupska. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+### Dzwon Ulryka
+
+W maju 2008 roku mieszkańcy spotykali się co tydzień i układali plan dla wsi. Chcieli zająć się pękniętym dzwonem i starym cmentarzem. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) Rok później gazeta opisała parafię. W kościele w Biskupnicy są dwa uszkodzone dzwony. Jeden miał „ponoć” trafić tu z zamku w Człuchowie. Pewien konserwator pisał do proboszcza, że mógł go ufundować sam wielki mistrz Ulryk von Jungingen. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
+
+Brzmi to jak legenda. A jednak w księdze wydatków Ulryka naprawdę jest grzywna na dzwon do Biskupnicy z początku 1409 roku. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) Czy to ten sam dzwon? Spis zabytków datuje starszy z dwóch dzwonów na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf) To pasuje, ale niczego jeszcze nie dowodzi. Rozstrzygnąć mógłby napis albo badanie odlewu.
+
+### Dzisiaj
+
+W 2009 roku gmina wyróżniła miejscowy klub sportowy Pionier. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W 2021 roku wieś miała 308 mieszkańców. [73](https://www.polskawliczbach.pl/wies_Biskupnica) 26 lutego 2021 roku granitowy kościół wpisano do rejestru zabytków. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Z cmentarza przy torach zostały fundamenty muru i około osiemdziesięciu mogił. Najstarszy zachowany krzyż ma datę 1872. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html) Jeśli masz zdjęcie starego kościoła, świadectwo z tutejszej szkoły albo pamiętasz, kto był w wagonie z Bojanowa, ta kronika na to czeka.
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**29 X 1344** — Zakon krzyżacki oddaje arcybiskupowi gnieźnieńskiemu sto włók w Gambarzowie. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**7 VI 1349** — Arcybiskup powierza osadę braciom Bernardowi i Janowi. Pierwszy zapis nazwy Bissoffalth. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**4 XII 1356** — Wieś wraca do zakonu w zamian za Dąbrówkę. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**29 VI 1357** — Przywilej komtura Henryka von Thaba dla sołtysów Jakuba Nuemana i Bernarda. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1408** — Chłopiec z Biskupnicy dostaje od wielkiego mistrza dwa skojce za raki. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551)
+
+**początek 1409** — Grzywna na dzwon do Biskupnicy. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551)
+
+**1501** — Data jednego z zachowanych dzwonów. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf)
+
+**1570** — Rejestr podatkowy: kościół, sześćdziesiąt włók, dwie karczmy. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up)
+
+**VI 1612** — Zasadzka chłopów na żołnierzy Denhoffa, według strony gminy Czarne. [12](https://czarne.pl/solectwo-bincze.html)
+
+**1652–1653** — Wizytacja łączy kościoły w Chrząstowie, Barkowie i Biskupnicy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**1751** — Data na krzyżu ołtarzowym. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**23 II 1773** — Pruski kataster: 193 mieszkańców. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**15–17 II 1813** — Postój oddziału majora von Gleißenberga. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
+
+**1818** — 282 mieszkańców i 43 domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**29 VII 1844** — Koniec zamknięcia wsi z powodu świerzbu owiec. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
+
+**11 IV 1851** — Poświęcenie dwóch żeliwnych dzwonów z Berlina. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**22 XII 1852** — Termin licytacji gospodarstwa Dunkerów. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
+
+**VIII 1864** — Odznaczenie nauczyciela Kauna. [19](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517)
+
+**28 VI 1866** — Johann David Kröpke ginie pod Soor. [21](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=549)
+
+**X 1868** — Sąd wystawia na sprzedaż gospodarstwo Friedricha Holtza. [22](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584)
+
+**1868** — 95 domów i 763 mieszkańców. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+
+**15 IX 1878** — Rusza przystanek kolejowy. [25](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
+
+**1 XII 1885** — Spis: 944 mieszkańców. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+
+**20 IX 1886** — Telegraf przy agencji pocztowej. [27](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489)
+
+**18 VII 1889** — Badacz roślin zamieszkuje we wsi. [28](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
+
+**1891** — Petycja Gustava Horsta w sprawie jezuitów. [33](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
+
+**2 XII 1895** — Spis: 843 mieszkańców. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
+**19 II 1896** — Pożar wielkiej stodoły. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
+
+**1 XII 1905** — Spis: 788 mieszkańców. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+**1906** — Bernhard Schmid rysuje stary kościół. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
+
+**1 XII 1910** — Spis: 809 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**25 IX 1926** — Na torach ginie służąca z Dunkershofu. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
+
+**1 V 1927** — 105 dzieci w czterech klasach. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**25 IV 1939** — Ochrona muru cmentarza i piaskowni. [48](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166)
+
+**24 II 1945** — Wieś zajmuje 19. armia radziecka. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**1 VII 1948** — Biskupnica siedzibą gminy Łoża. [51](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+**28 VI 1953** — Poświęcenie kościoła Podwyższenia Krzyża Świętego. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**5 IV 1960** — Stary kościół w rejestrze zabytków. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**1964** — Helena Kądzielowa zostaje sołtysem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946)
+
+**XI 1967** — Krzyż Kawalerski dla Tekli Zawrotiuk. [56](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3)
+
+**22 VII 1971** — Świetlica zbudowana przez mieszkańców. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946)
+
+**V 1973** — „Słowiki” wygrywają festiwal zuchów w Koszalinie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72613)
+
+**1990 lub 1991** — Rozbiórka starego kościoła. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**IX 2000** — Wyremontowana szkoła i wygrany turniej wsi. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
+
+**V 2004** — Maturzyści jadą na egzamin rowerami. [67](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3)
+
+**9 XII 2007** — Osiem pociągów dziennie w rozkładzie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+**26 II 2021** — Kościół w rejestrze zabytków, nr 1986. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**2021** — 308 mieszkańców. [73](https://www.polskawliczbach.pl/wies_Biskupnica)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Biskupnicy?
+
+*Wszystkie liczby dotyczą całej wsi razem z należącymi do niej osadami, chyba że piszemy inaczej*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1773 | 193 | Pruski kataster podatkowy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) |
+| 1818 | 282 | 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) |
+| 1868 | 763 | 95 domów. Data wydania książki, liczby są trochę starsze. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
+| 1885 | 944 | 112 domów. Najwięcej w znanych nam spisach. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1895 | 843 | 114 domów. [36](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 788 | 120 domów. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 809 | 116 domów. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 2000 | 354 | Według gazety, sołectwo. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) |
+| 2002 | 343 | Spis powszechny. [73](https://www.polskawliczbach.pl/wies_Biskupnica) |
+| 2021 | 308 | Spis powszechny, sama wieś. [73](https://www.polskawliczbach.pl/wies_Biskupnica) |
+
+### Imiona i nazwiska
+
+**Bernard i Jan** — bracia, mieli urządzić osadę w 1349 roku
+
+**Jakub Nueman** — sołtys z przywileju z 1357 roku
+
+**Henryk von Thaba** — komtur człuchowski
+
+**Ulryk von Jungingen** — wielki mistrz, za jego rządów zapisano grzywnę na dzwon
+
+**Andrzej Obieszierski** — podstarości człuchowski, zapłacił podatek w 1570 roku
+
+**Bernhard Schmid** — konserwator, narysował stary kościół
+
+**Kaun** — nauczyciel w połowie XIX wieku
+
+**Gustav Julius Kaun** — nauczyciel, egzamin w 1856 roku
+
+**Wilde** — pastor, nazwisko na dzwonach z 1850 roku
+
+**Otto Dunker** — właściciel gospodarstwa nr 65 i 66
+
+**Friedrich Holtz** — właściciel 859 mórg w 1868 roku
+
+**Johann David Kröpke** — fizylier, poległ 28 czerwca 1866 roku
+
+**Albert Zander, Carl Mielke** — ranni w 1866 roku
+
+**Robert Caspary** — botanik z Królewca
+
+**Gustav Horst** — autor petycji z 1891 roku
+
+**August Balk** — siodlarz, umowa małżeńska z 1899 roku
+
+**Emil Schülke** — rezerwista, lista strat z 1914 roku
+
+**Łucja Sabatowska** — osadniczka z 1945 roku, zmarła w 2003 roku
+
+**Brunon Pestka** — jeden z pierwszych osadników
+
+**Wojtkiewiczowie** — rodzina osadników
+
+**ksiądz Degler** — poświęcił kościół w 1953 roku
+
+**Tekla Zawrotiuk** — organizatorka szkoły
+
+**Helena Kądzielowa** — sołtyska i radna wojewódzka
+
+**Ludwik Loos** — reporter „Głosu Słupskiego”
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj zestawu *Bischofswalde, Kreis Schlochau*. Miejscowości o tej nazwie było kilka, między innymi pod Wrocławiem i na Śląsku Austriackim. Dokument, w którym brak powiatu, może dotyczyć innej wsi.
+
+Biskupnica miała własny urząd stanu cywilnego. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Ewangelicy należeli kolejno do parafii w Bińczu i w Olszanowie, a katolicy najpierw do Człuchowa, a od końca dziewiętnastego wieku do Chrząstowa. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) W spisach przy nazwisku może stać nazwa osady: Dunkershof, Rehhof albo Hasselriege.
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie starego kościoła sprzed rozbiórki, fotografia klasy, legitymacja kolejowa, wspomnienie o drodze z Bojanowa. Każda z tych rzeczy odpowie na pytanie, na które w tej kronice nie mamy odpowiedzi.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Biskupnicą. Możesz przełączać polskie i niemieckie podpisy.
+
+### Biskupnica (Bischofswalde)
+
+Wieś na skrzyżowaniu dróg. Sto włók ziemi dostała już w średniowieczu. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://igrek.amzp.pl/TK25_2369)
+
+### Gębarzewo (Dunkershof)
+
+Dawny majątek Dunkershof. W 1905 roku trzy domy i 28 osób. Po wojnie krótko Polny Dwór, potem Gębarzewo. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [51](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [5](https://archive.org/details/nazwymiejscowepo00rymu)
+
+### Sarnidwór (Rehhof)
+
+Majątek na północny wschód od wsi. Nazwę Sarnidwór zapisano w 1948 roku. [2](https://igrek.amzp.pl/TK25_2369) [51](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+### Leszczyna (Hasselriege)
+
+Samotny dom pod lasem. W 1905 roku mieszkało w nim sześć osób. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+### Bińcze (Bärenwalde)
+
+Sąsiednia wieś i następna stacja. W 1896 roku przysłała sikawkę do pożaru w Biskupnicy. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
+
+### Chrząstowo (Christfelde)
+
+Siedziba parafii, do której należy kościół w Biskupnicy. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
+
+### Barkowo (Barkenfelde)
+
+W 1868 roku stąd przynoszono pocztę. [23](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+
+### Olszanowo (Elsenau)
+
+W spisach z lat 1885–1905 siedziba parafii ewangelickiej, do której należała Biskupnica. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+### Lindenberg (Lindenberg)
+
+Nadleśnictwo w lasach za wsią. W 1889 roku badacz roślin chodził tam z Biskupnicy. [28](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
+
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+
+## Spacer po wsi z mapy
+
+Mapa pokazuje Biskupnicę około 1935 roku. Numery prowadzą przez miejsca, które w większości da się jeszcze odnaleźć.
+
+### Stacja (Bahnhof)
+
+Przystanek działa od 15 września 1878 roku. Na mapie skrót „Bf”. Budynek stacji zachował się co najmniej do 2000 roku. [25](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943)
+
+### Kościół i skrzyżowanie dróg (Kirche)
+
+Tu schodzą się drogi z kilku stron. Granitowy kościół ewangelików jest od 1953 roku kościołem katolickim. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+### Staw (Teich)
+
+Leży na południowym końcu wsi, tuż przed przejazdem przez tory. [2](https://igrek.amzp.pl/TK25_2369)
+
+### Cmentarz ewangelicki (Friedhof)
+
+Kamienny mur chroniono od 1939 roku. Na ten cmentarz szła w 1926 roku służąca z Dunkershofu. [48](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
+
+### Dunkershof, dziś Gębarzewo (Gut Dunkershof)
+
+Podwórze otoczone budynkami. Nazwa pochodzi najpewniej od rodziny Dunkerów. [2](https://igrek.amzp.pl/TK25_2369) [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
+
+### Wiatrak (Windmühle)
+
+Mapa oznacza go znakiem wiatraka i literą M. Stał na wzniesieniu, 170 metrów nad poziomem morza. [2](https://igrek.amzp.pl/TK25_2369)
+
+### Rehhof (Rehhof)
+
+Majątek przy drodze na wschód. Po wojnie zapisano go jako Sarnidwór. [51](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+## Bischofswalde im Kreis Schlochau
+
+Das heutige Biskupnica liegt in der Gemeinde Człuchów (Schlochau). Am 29. Oktober 1344 erhielt der Erzbischof von Gnesen vom Deutschen Orden hundert Hufen „in campo et merica Gambarzow”. 1349 erscheint der neue Name Bissoffalth. Schuh-, Brot- und Fleischbänke deuten darauf hin, dass der Erzbischof eine Stadt gründen wollte. Schon 1356 fiel das Dorf durch Tausch an den Orden zurück. Am 29. Juni 1357 stellte der Schlochauer Komtur Heinrich von Thaba die Handfeste für die Schulzen Jakob Nueman und Bernhard aus. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Das Marienburger Tresslerbuch verzeichnet Anfang 1409 „1 m. zu eyner glocken zu Bisschoffswalde”. Eine örtliche Überlieferung schreibt eine der beiden alten Glocken noch heute dem Hochmeister Ulrich von Jungingen zu. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
+
+Die alte katholische Fachwerkkirche zeichnete 1906 der Provinzialkonservator Bernhard Schmid. Sie wurde um 1990 abgebrochen. Die evangelische Kirche aus Granitquadern dient seit 1953 der katholischen Gemeinde. Das oft genannte Baujahr 1885 ist unsicher. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) [32](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159)
+
+Am 28. Juni 1866 fiel bei Soor der Füsilier Johann David Kröpke. Seit dem 15. September 1878 hielten hier Züge der Strecke Konitz–Neustettin. 1885 zählte das Dorf 944 Einwohner, 1910 noch 809. 1927 besuchten 105 Kinder die gemeinsame Schule beider Konfessionen. [21](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=549) [25](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344) [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+Zur Familienforschung: Das Standesamt war am Ort. Zum Dorf gehörten Dunkershof (heute Gębarzewo), Rehhof und Hasselriege. Der evangelische Friedhof liegt an der Bahnlinie, etwa achtzig Gräber waren 1992 noch erkennbar. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [OpenStreetMap, okolice Biskupnicy](https://www.openstreetmap.org/#map=14/53.6583/17.2164) · PL  
+   Dzisiejszy układ wsi, linia kolejowa i osada Gębarzewo. Mapa tworzona przez społeczność. — Sprawdzono ze źródłem · XII 2026
+
+2. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde](https://igrek.amzp.pl/TK25_2369) · DE  
+   Reichsamt für Landesaufnahme, uzupełnienia z 1935 roku. Mapa okolicy na tej stronie jest złożona także z arkusza 2368 Ruthenberg. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
+
+3. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
+   Quellen und Darstellungen zur Geschichte Westpreussens 10, Gdańsk 1921, nr 65, s. 80–82. Łaciński tekst przywileju z 1357 roku i objaśnienie wydawcy o wymianie dóbr z arcybiskupem. O kościele i plebanie we wsi pisze też we wstępie do dyskusji o plebanach. — Odczyt ze skanu · XII 2026
+
+4. [Słownik geograficzny Królestwa Polskiego, t. II, hasło Gębarzewo](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_II/539) · PL  
+   Warszawa 1881, s. 539–540, oraz krótkie hasło Biskupnica w t. I, s. 240. Dzieje wsi za przywilejem i liczby z 1868 roku. — Sprawdzono ze źródłem · XII 2026
+
+5. [Nazwy miejscowe Polski, red. Kazimierz Rymut](https://archive.org/details/nazwymiejscowepo00rymu) · PL  
+   Tom z literami D–G. Odsyłacz „Dunkershof zob. Gębarzewo (2)”. Tekst sprawdzony w wyszukiwarce Internet Archive. — Tekst rozpoznany maszynowo · XII 2026
+
+6. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) · DE  
+   Królewiec 1896. S. 535: grzywna na dzwon, początek 1409 roku. S. 499: dwa skojce chłopcu z rakami, 1408 rok (obraz 515). — Odczyt ze skanu · XII 2026
+
+7. [Ignacy Tadeusz Baranowski, Prusy Królewskie, cz. I](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n244/mode/1up) · PL  
+   Źródła dziejowe, t. XXIII, Warszawa 1911, s. 225. Rejestr podatkowy z 1570 roku, tekst łaciński. Na s. 243 wpis z 1572 roku. — Odczyt ze skanu · XII 2026
+
+8. [Bernhard Schmid, Die Denkmalpflege in der Provinz Westpreußen im Jahre 1906](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up) · DE  
+   Gdańsk 1907, s. 17 oraz tablice 1 i 2, ryc. 6 i 11. Sprawozdanie konserwatora zabytków prowincji. Biblioteka Elbląska, kopia w Internet Archive. — Odczyt ze skanu · XII 2026
+
+9. [Łukasz Sikorra, Biskupnica – dawny kościół ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) · PL  
+   Atlas dziedzictwa Poewangelicku. Podaje między innymi wizytację z 1652–1653 roku, kataster z 1773 roku, pisma z lat 1945 i 1948, daty z rejestru zabytków oraz ustalenia Adama Kisielowskiego i Tadeusza Sadkowskiego. — Opracowanie wtórne · odczyt XII 2026
+
+10. [Łukasz Sikorra, Biskupnica – cmentarz ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html) · PL  
+   Atlas dziedzictwa Poewangelicku. Streszczenie karty cmentarza z 30 IX 1992 roku i zarządzenia z 1939 roku. — Opracowanie wtórne · odczyt XII 2026
+
+11. [Gminny program opieki nad zabytkami gminy Człuchów na lata 2021–2024](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf) · PL  
+   Uchwała nr XXIX.346.2021 z 23 IV 2021 roku, Dziennik Urzędowy Województwa Pomorskiego 2021, poz. 1735. Dzwony, wyposażenie i rozbiórka starego kościoła. — Sprawdzono ze źródłem · XII 2026
+
+12. [Gmina Czarne, Sołectwo Bińcze](https://czarne.pl/solectwo-bincze.html) · PL  
+   Opracowanie dziejów wsi na stronie urzędu, bez wskazania źródeł. Stąd opis zasadzki z 1612 roku. — Sprawdzono ze źródłem · XII 2026
+
+13. [Johann Friedrich Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=90) · DE  
+   Kwidzyn 1789, opis urzędu Człuchów. Biskupnica wśród wsi z filialnym kościołem katolickim. — Odczyt ze skanu · XII 2026
+
+14. [Beiträge zur Geschichte des Jahres 1813, t. 1](https://archive.org/details/10013897bsb/page/n161/mode/1up) · DE  
+   Potsdam 1843, s. 146. Praca wydana bez nazwiska, „von einem höhern Offizier der Preußischen Armee”. — Odczyt ze skanu · XII 2026
+
+15. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+16. [Amtsblatt der Regierung zu Marienwerder, 1844](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570) · DE  
+   Obwieszczenie z 29 VII 1844 roku o zniesieniu zamknięcia wsi z powodu świerzbu u owiec. — Odczyt ze skanu · XII 2026
+
+17. [Königlich Preußischer Staats-Anzeiger, 13 VII 1852](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98) · DE  
+   Ogłoszenie nr 775 o licytacji gospodarstwa Ottona Dunkera i żony. Powtarzane co miesiąc. — Odczyt ze skanu · XII 2026
+
+18. [Amtsblatt der Regierung zu Marienwerder, 1856](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=319) · DE  
+   Lista zdających egzamin nauczycielski: Gustav Julius Kaun z Bischofswalde. Nauczyciela Kauna wymienia też rocznik 1857 (tom bsb10014929, obraz 63). — Odczyt ze skanu · XII 2026
+
+19. [Königlich Preußischer Staats-Anzeiger, 16 VIII 1864](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517) · DE  
+   Odznaczenia. Nauczyciel Kaun dostaje Allgemeines Ehrenzeichen. — Odczyt ze skanu · XII 2026
+
+20. [Lista strat 3. pułku gwardii, Staats-Anzeiger z 16 VII 1866](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19) · DE  
+   Johann David Kröpke, poległ. W numerach z 25 i 28 VII ranni Albert Zander i Carl Mielke (obrazy 86 i 156). — Odczyt ze skanu · XII 2026
+
+21. [Das 3. Garde-Regiment zu Fuß 1860 bis 1890](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=549) · DE  
+   Berlin 1891, lista poległych w potyczce pod Soor 28 czerwca 1866 roku. — Odczyt ze skanu · XII 2026
+
+22. [Königlich Preußischer Staats-Anzeiger, 10 XI 1868](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584) · DE  
+   Ogłoszenie nr 3438 sądu w Człuchowie o sprzedaży gospodarstwa Friedricha Holtza. — Odczyt ze skanu · XII 2026
+
+23. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) · DE  
+   Gdańsk 1868, s. 126–127, poz. 18. Budynki, mieszkańcy, wyznania, poczta i szkoła. — Sprawdzono na obrazie strony · XII 2026
+
+24. [Bonifaciusbuch, ok. 1873](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=116) · DE  
+   Lista szkół ewangelickich, do których chodziły dzieci katolickie, poz. 74. Autor przepisał ją z czasopisma „Bonifacius-Blatt” z 1866 roku (obraz 114). — Odczyt ze skanu · XII 2026
+
+25. [Amtsblatt der Regierung zu Königsberg, IX 1878](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344) · DE  
+   Obwieszczenie nr 1074 Dyrekcji Kolei Wschodniej z 9 IX 1878 roku. — Odczyt ze skanu · XII 2026
+
+26. [Gemeindelexikon für die Provinz Westpreussen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+   Berlin 1887, powiat Schlochau, s. 158–159, gmina nr 7. — Odczyt ze skanu · XII 2026
+
+27. [Amtsblatt der Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) · DE  
+   Otwarcie telegrafu przy agencji pocztowej 20 IX 1886 roku. — Odczyt ze skanu · XII 2026
+
+28. [Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) · DE  
+   Sprawozdanie z badań roślin powiatu człuchowskiego latem 1889 roku. — Odczyt ze skanu · XII 2026
+
+29. [Die Leber- und Laubmoose West- und Ostpreussens, 1893](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119) · DE  
+   Stanowisko mchu pod Biskupnicą, znalazca Robert Caspary. — Odczyt ze skanu · XII 2026
+
+30. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, powiat człuchowski. Liczba Kaszubów we wsi według badań autora z 1892 roku. — Odczyt ze skanu · XII 2026
+
+31. [Agathon Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) · DE  
+   Nidzica 1890, parafia Elsenau, s. 495–496. We wsi wymienia tylko wspólną szkołę. — Odczyt ze skanu · XII 2026
+
+32. [Opis nowej parafii Barkenfelde, 1893](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) · DE  
+   Druk o pomocy dla ubogich parafii ewangelickich. Parafia z Barkowa, Biskupnicy, Uniechowa, Chrząstowa i Schildbergu miała około dwóch tysięcy wiernych i nie miała kościoła. — Odczyt ze skanu · XII 2026
+
+33. [Reichstag, wykaz petycji, 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369) · DE  
+   Petycja Gustava Horsta i innych z Bischofswalde w sprawie zniesienia ustawy przeciw jezuitom. — Odczyt ze skanu · XII 2026
+
+34. [Amtsblatt der Regierung zu Marienwerder, 1892](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) · DE  
+   Wolna pierwsza posada nauczyciela od 1 czerwca 1892 roku. — Odczyt ze skanu · XII 2026
+
+35. [Sejm pruski, sprawozdanie komisji wyborczej, 1894](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
+   Skarga na połączenie Biskupnicy i Chrząstowa w jeden okręg prawyborczy. — Odczyt ze skanu · XII 2026
+
+36. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau, s. 156–157, gmina nr 7. — Odczyt ze skanu · XII 2026
+
+37. [Der Gesellige, nr 45 z 22 II 1896 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) · DE  
+   Wiadomość z powiatu człuchowskiego z 20 lutego: pożar stodoły w Bischofswalde. Przyjechały sikawki z Christfelde i Bärenwalde. — Sprawdzono na obrazie strony · XII 2026
+
+38. [Der Gesellige, nr 97 z 27 IV 1897 roku](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) · DE  
+   Grudziądz. Wiadomość o kasie pożyczkowej w Bischofswalde. — Tekst rozpoznany maszynowo · XII 2026
+
+39. [Oeffentlicher Anzeiger, nr 47 z 1899 roku](https://archive.org/details/pbc.gda.pl.Nr_47_74535) · DE  
+   Umowa małżeńska siodlarza Augusta Balka z Bischofswalde i Marthy Fink z Człuchowa, 8 XI 1899. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Gemeindelexikon für das Königreich Preußen, zeszyt II, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+   Berlin 1908, powiat Schlochau, s. 110–111, gmina nr 7 i przypis z nazwami osad. — Odczyt ze skanu · XII 2026
+
+41. [Gemeindelexikon, zeszyt 3, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   Berlin 1912, powiat Schlochau, gmina nr 7. Obraz 61. — Odczyt ze skanu · XII 2026
+
+42. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · DE  
+   Pomiar z 1874 roku z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547. — Odczyt ze skanu · XII 2026
+
+43. [Die Presse, nr 193 z 18 VIII 1911 r.](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6) · DE  
+   Toruń. „Waldbrand”, korespondencja z Człuchowa z 14 sierpnia. KPBC, obraz 6. — Sprawdzono na obrazie strony · XII 2026
+
+44. [Posener Tageblatt, nr 434 z 16 IX 1914 roku](https://jbc.bj.uj.edu.pl/) · DE  
+   Lista strat, rezerwista Emil Schülke z Bischofswalde. Biblioteka Jagiellońska, numer 71069246 w Internet Archive. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [Deutsche Rundschau in Polen, 18 VIII 1926](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337251) · DE  
+   Bydgoszcz. O planie linii kolejowej z Bischofswalde do Linde, dziś Lipka. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Deutsche Rundschau in Polen, 30 IX 1926](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up) · DE  
+   Bydgoszcz. Korespondencja z Bischofswalde z 28 września o wypadku na torach. — Odczyt ze skanu · XII 2026
+
+47. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) · DE  
+   Cz. 2, Langensalza 1928, rejencja pilska, s. 70, nr 33. Biblioteka Elbląska, kopia w Internet Archive. — Odczyt ze skanu · XII 2026
+
+48. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22, poz. 221](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) · DE  
+   Zarządzenie starosty z 25 IV 1939 roku i lista pomników przyrody powiatu, s. 112–117. Mur cmentarza i dawna piaskownia w Bischofswalde. — Odczyt ze skanu · XII 2026
+
+49. [„Głos Słupski”, nr 55 z 24 II 1970 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarium zajmowania miejscowości w 1945 roku. Biskupnica pod datą 24 lutego, 19. armia. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [„Głos Słupski”, nr 57 z 26 II 1971 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) · PL  
+   Wspomnienie walk o powiat człuchowski i cytat z komunikatu ogłoszonego w Moskwie 25 lutego 1945 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Szczeciński Dziennik Wojewódzki, nr 13, poz. 103](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) · PL  
+   5 VIII 1948 roku, s. 182. Wykaz gromad i osad gminy Łoża z siedzibą w Biskupnicy, z nazwami dawnymi i nowymi. — Sprawdzono na obrazie strony · XII 2026
+
+52. [Spis placówek pocztowo-telekomunikacyjnych, Dyrekcja Okręgu Poczt i Telegrafów w Szczecinie, stan z 1 stycznia 1948 roku](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
+   S. 9 i 32–33. Agencja w Biskupnicy przy odcinku Chojnice – Szczecinek. — Odczyt ze skanu · XII 2026
+
+53. [Ilustrowany Kurier Polski z 18 IV 1948 r.](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) · PL  
+   Ogłoszenie Państwowych Nieruchomości Ziemskich w Koszalinie o remoncie gorzelń: „Biskupnica, powiat Człuchów, zespół Binicz”. Powtórzone 21 IV. — Odczyt ze skanu · XII 2026
+
+54. [Szczeciński Dziennik Wojewódzki, nr 3 z 28 II 1949 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) · PL  
+   Wykaz trzyletnich szkół przysposobienia rolniczego w województwie, nr 53–64, powiat człuchowski. — Odczyt ze skanu · XII 2026
+
+55. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
+   Warszawa 1954, s. 48, sieć Biskupnica: siedem numerów, w tym prezydium gminnej rady narodowej. — Sprawdzono na obrazie strony · XII 2026
+
+56. [„Głos Słupski”, Zasłużeni wychowawcy młodzieży](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3) · PL  
+   22 XI 1967, nr 280 (4698), s. 3. Odznaczenia z okazji Dnia Nauczyciela, wśród nich Tekla Zawrotiuk. — Odczyt ze skanu · XII 2026
+
+57. [„Głos Słupski”, nr 312 z przełomu 1967 i 1968 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66938) · PL  
+   Podsumowanie czynów społecznych w powiecie. Biskupnica wśród wsi, które budowały izby szkolne. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Ludwik Loos, „Mamo, dasz sobie radę”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946) · PL  
+   „Głos Słupski”, nr 207 z 25 VII 1972 roku. Reportaż o Helenie Kądzielowej, sołtysie Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [„Głos Koszaliński”, V 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72613) · PL  
+   Notatka „Najlepiej śpiewają” o finałach festiwali zuchowych i harcerskich w Koszalinie. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [„Głos Pomorza”, nr 54 z 1986 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3574) · PL  
+   Wiadomość o nowym kole Związku Młodzieży Wiejskiej w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [„Dziennik Człuchowski”, 10 III 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59846) · PL  
+   O rzeźbach z rozebranego kościoła w muzeum w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [„Dziennik Człuchowski”, 2000, remont szkoły](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) · PL  
+   Nowe ogrzewanie w szkole w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [„Dziennik Człuchowski”, IX 2000, jubileusz Chrząstowa](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929) · PL  
+   Turniej wsi z okazji 650-lecia Chrząstowa. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [„Dziennik Człuchowski”, nr 50 z 15 XII 2000, „Nasze sołectwo. Biskupnica”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) · PL  
+   Opis wsi i rozmowa z sołtys Anną Dudek. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [„Dziennik Człuchowski”, nr 43 z 26 X 2001 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616) · PL  
+   O gorzelni i ściekach w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [„Dziennik Człuchowski”, 26 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584) · PL  
+   Wspomnienia Łucji Sabatowskiej z Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [„Dziennik Człuchowski”, Chcemy pociągu](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3) · PL  
+   30 VII 2004, nr 31, s. 3. Mieszkańcy wsi przy linii Chojnice – Szczecinek o groźbie jej likwidacji. — Odczyt ze skanu · XII 2026
+
+68. [„Dziennik Człuchowski”, 26 I 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82037) · PL  
+   Dzień Seniora w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [„Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   Nowy rozkład jazdy od 9 grudnia 2007 roku, z tabelą odjazdów. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [„Dziennik Człuchowski”, 16 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) · PL  
+   Rozalia Zając o zebraniach mieszkańców w programie Akademia Aktywnego Człowieka. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [„Dziennik Człuchowski”, 4 XII 2009, parafia w Chrząstowie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) · PL  
+   Opis parafii i rozmowa z proboszczem. Tu opowieść o dzwonie Ulryka von Jungingena. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [„Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
+   Podsumowanie roku sportowego w gminie. Wśród klubów Pionier Biskupnica. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [Biskupnica w serwisie Polska w liczbach](https://www.polskawliczbach.pl/wies_Biskupnica) · PL  
+   Ludność według spisu z 2021 roku za Głównym Urzędem Statystycznym. — Opracowanie wtórne · odczyt XII 2026
+
+74. [Zdjęcie kościoła w Biskupnicy, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Holy_Cross_church_in_Biskupnica,_Poland.jpg) · PL  
+   Autor podpisuje się Gdaniec, 20 VII 2007 roku. Licencja CC BY-SA 3.0. — Sprawdzono ze źródłem · XII 2026
+
+75. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Dzieje obu kościołów po 1945 roku znamy głównie z atlasu Poewangelicku, a nie z akt. Nazwisk dzisiejszych mieszkańców nie podajemy. Okładka to fragment zdjęcia z 2007 roku, autor podpisuje się Gdaniec, Wikimedia Commons, licencja CC BY-SA 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).

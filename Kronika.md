@@ -146,7 +146,7 @@ Linia z Chojnic do Szczecinka przecięła pola tuż za wsią. Od 15 września 1
 
 Obwieszczenie nr 1074. Od 15 września można kupić bilety drugiej, trzeciej i czwartej klasy do Chojnic, Człuchowa, Bińcza, Czarnego i Szczecinka. [25](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
 
-Potem poszło szybko. We wsi działała poczta, a 20 września 1886 roku dostała telegraf. [27](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) Biskupnica miała też własny urząd stanu cywilnego i była siedzibą okręgu urzędowego, do którego należało Chrząstowo. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Mapa sztabowa pokazuje już przystanek, a pod nim Dunkershof. [44](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Po otwarciu kolei w 1878 roku poszło szybko. We wsi działała poczta, a 20 września 1886 roku dostała telegraf. [27](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) Biskupnica miała też własny urząd stanu cywilnego i była siedzibą okręgu urzędowego, do którego należało Chrząstowo. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Mapa sztabowa pokazuje już przystanek, a pod nim Dunkershof. [44](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![Wieś, kolej i Dunkershof](assets/kdr1874.webp)
 

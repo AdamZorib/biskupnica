@@ -114,7 +114,7 @@ Wycinek mapy Schroettera. Bischofswalde leży na skraju lasów. Clagsfelde to dz
 
 ### Szesnastu ze Szczecinka
 
-Zimą 1807 roku, w czasie wojny Napoleona z Prusami, polska jazda generała Łubieńskiego zajęła Szczecinek. Bronili go uzbrojeni mieszczanie i chłopi, a dowodził nimi szewc Schramm. Zginęło około trzydziestu obrońców. Przez noc żołnierze rabowali miasto. Szesnastu ludzi Polacy zabrali ze sobą. 4 lutego generał prowadził ich przez Biskupnicę do Chojnic. Po trzech dniach puszczono ich do domu. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) Znamy to z późniejszego opracowania. Zapisu z tamtych dni nie widzieliśmy.
+Zimą 1807 roku, w czasie wojny Napoleona z Prusami, polska jazda generała Łubieńskiego zajęła Szczecinek. Bronili go uzbrojeni mieszczanie i chłopi, a dowodził nimi szewc Schramm. Zginęło około trzydziestu obrońców. Przez noc żołnierze rabowali miasto. Szesnastu ludzi Polacy zabrali ze sobą. 4 lutego generał prowadził ich przez Biskupnicę do Chojnic. Po trzech dniach generał Kosiński puścił ich do domu. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) Znamy to z późniejszego opracowania. Zapisu z tamtych dni nie widzieliśmy.
 
 ### Luty 1813 roku
 
@@ -198,7 +198,7 @@ Ostatni spis przed wojną, który podaje język: 809 osób, dwie mówią po pol
 
 ### Drugi kościół i jego niepewna data
 
-Ewangelicy zbudowali własny kościół z granitowych kostek i cegły. Tu źródła się różnią. Najczęściej podaje się rok 1885. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Ale Agathon Harnoch, który w 1890 roku opisał wszystkie parafie ewangelickie prowincji, zna w Biskupnicy tylko szkołę. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Druk z 1893 roku mówi, że nowa parafia złożona z Barkowa, Biskupnicy i sąsiednich wsi, razem około dwóch tysięcy osób, kościoła jeszcze nie ma. [35](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Gazeta z 2009 roku datuje oba dawne kościoły ewangelickie, w Barkowie i w Biskupnicy, na początek dwudziestego wieku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Naszym zdaniem data 1885 jest za wczesna. Pewności nie mamy.
+Ewangelicy zbudowali własny kościół z granitowych kostek i cegły. Tu źródła się różnią. Najczęściej podaje się rok 1885. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Ale Agathon Harnoch, który w 1890 roku opisał wszystkie parafie ewangelickie prowincji, zna w Biskupnicy tylko szkołę. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Druk z 1893 roku mówi, że nowa parafia złożona z Barkowa, Biskupnicy i sąsiednich wsi, razem około dwóch tysięcy osób, kościoła jeszcze nie ma. [35](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Gazeta z 2009 roku datuje oba dawne kościoły ewangelickie, w Barkowie i w Biskupnicy, na początek dwudziestego wieku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W sierpniu 1896 roku ewangelicy świętowali już w kościele w Biskupnicy. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4) Najpewniej więc zbudowano go między 1893 a 1896 rokiem. Rok 1885 jest naszym zdaniem za wczesny. Pewności nie mamy.
 
 ![Kościół Podwyższenia Krzyża Świętego](assets/kosciol07.webp)
 
@@ -214,7 +214,7 @@ W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i B
 
 ### Pół marki na organy
 
-Na niedzielę 12 sierpnia 1894 roku, na trzecią po południu, zapowiedziano w Biskupnicy koncert kościelny. Zbierano na organy, które właśnie kupiono. Miał śpiewać miejscowy chór mieszany, a pomagać mu zespół puzonistów. Bilety po pół marki sprzedawał wcześniej nauczyciel Raatz. Po koncercie zapraszano do lasu na „chrześcijański festyn ludowy”. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) Ogłoszenie nie podaje powiatu, ale to najpewniej nasza wieś.
+Na niedzielę 12 sierpnia 1894 roku, na trzecią po południu, zapowiedziano w Biskupnicy koncert kościelny. Zbierano na organy, które właśnie kupiono. Miał śpiewać miejscowy chór mieszany, a pomagać mu zespół puzonistów. Bilety po pół marki sprzedawał wcześniej nauczyciel Raatz. Po koncercie zapraszano do lasu na „chrześcijański festyn ludowy”. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) Ogłoszenie nie podaje powiatu, ale to nasza wieś. Nauczyciel Raatz dwa lata później prowadził kolejny koncert w tutejszym kościele. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
 
 ![„Kirchen-Concert”](assets/u_koncert1894.webp)
 
@@ -230,11 +230,21 @@ W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela
 
 We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
 
+### Ból zęba
+
+W nocy na wtorek 4 sierpnia 1896 roku złodzieje włamali się do pokoju, w którym pan Z. prowadził pocztę. Otworzyli okiennicę, wcisnęli szybę i weszli do środka. Pieniądze leżały w szufladzie stołu wyłożonej blachą. Zabrali się do niej z piłą i dłutem. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_184_257747/page/n1)
+
+Córkę pana Z. bolał ząb. Wstała po lekarstwo, które stało w sieni. Złodzieje uciekli z pustymi rękami. Gazeta pisała, że nie ma po nich śladu. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_184_257747/page/n1) Kto krył się pod literą Z., nie wyjaśniła.
+
+### Kościół za mały na święto
+
+W niedzielę 30 sierpnia 1896 roku w kościele w Biskupnicy było święto Towarzystwa Gustawa Adolfa. Towarzystwo pomagało ubogim parafiom ewangelickim. [35](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Nauczyciel Raatz przygotował koncert. Przyszło tylu ludzi, że wielu stało na dworze. Potem w biskupnickim lasku grano i śpiewano, a przemawiali panowie Dickmann i Zollenkopf. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
+
 ### Przysięga dla kuzyna
 
 Emil Müller z [Chrząstowa](https://adamzorib.github.io/chrzastowo/#proces) kupił gospodarstwo i został winien 1800 marek. Kiedy przyszło do sądu, twierdził, że 1200 marek już oddał. Potwierdzili to pod przysięgą jego żona, teściowa i kuzyn, gospodarz Gustav Müller z Biskupnicy. To nie była prawda. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
 
-W listopadzie 1898 roku sąd w Chojnicach zajmował się tą sprawą dwa dni i wezwał 38 świadków. Emil w końcu się przyznał. Dostał trzy i pół roku ciężkiego więzienia, a Gustav trzy lata. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
+W listopadzie 1898 roku sąd w Chojnicach zajmował się tą sprawą dwa dni i wezwał 38 świadków. Emil w końcu się przyznał. Dostał trzy i pół roku ciężkiego więzienia, a Gustav trzy lata. Żona i teściowa też się przyznały. Dostały po półtora roku. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
 
 ### Nauczyciel wraca do domu
 
@@ -412,6 +422,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 II 1896** — Pożar wielkiej stodoły. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
 
+**4 VIII 1896** — Nieudane włamanie na pocztę. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_184_257747/page/n1)
+
+**30 VIII 1896** — Święto w kościele, który nie mieści wszystkich gości. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
+
 **XI 1898** — Wyrok za fałszywą przysięgę. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
 
 **27 VII 1901** — Umiera Gustav Janke, nauczyciel z Tczewa. [78](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
@@ -524,6 +538,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Gustav Horst** — autor petycji z 1891 roku
 
 **August Balk** — siodlarz, umowa małżeńska z 1899 roku
+
+**Raatz** — nauczyciel, prowadził koncerty w kościele w 1894 i 1896 roku
 
 **Emil Schülke** — rezerwista, lista strat z 1914 roku
 
@@ -927,6 +943,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Thorner Zeitung, 30 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599375/page/n1) · DE  
    Wiadomość o śmierci gospodarza Hoffmanna. — Odczyt ze skanu · XII 2026
+
+96. [Der Gesellige (Grudziądz), nr 184, 7 VIII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_184_257747/page/n1) · DE  
+   Włamanie do pokoju pocztowego w Biskupnicy. — Odczyt ze skanu · XII 2026
+
+97. [Der Gesellige (Grudziądz), nr 206, 2 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4) · DE  
+   Święto Towarzystwa Gustawa Adolfa w kościele w Biskupnicy, 30 sierpnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

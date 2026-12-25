@@ -114,6 +114,12 @@ Wycinek mapy Schroettera. Bischofswalde leży na skraju lasów. Clagsfelde to dz
 
 Zimą 1813 roku, po klęsce Napoleona w Rosji, przez wieś szło pruskie wojsko. Major von Gleißenberg prowadził z Grudziądza batalion i dwie baterie dział. 15 lutego żołnierze stanęli w Biskupnicy i Bińczu, następnego dnia odpoczywali, a 17 lutego ruszyli do Czarnego. Autor relacji pisze o silnym mrozie i o tyfusie, który szerzył się w okolicy Tucholi i Chojnic. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Bischofswalde”, najpewniej szkoła wiejska w Biskupnicy. [88](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Kto w niej wtedy uczył, nie wiemy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [88](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Nauczyciel Kaun
 
 W 1818 roku wieś miała 282 mieszkańców i 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Latem 1844 roku władze zamknęły ją na miesiąc, bo owce chorowały na świerzb. 29 lipca zakaz zniesiono. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
@@ -337,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15–17 II 1813** — Postój oddziału majora von Gleißenberga. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
 
 **1818** — 282 mieszkańców i 43 domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
+
+**1823** — Szkoła w Biskupnicy zamawia kronikę wydaną w Królewcu. [88](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **29 VII 1844** — Koniec zamknięcia wsi z powodu świerzbu owiec. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
 
@@ -855,6 +863,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Richard Geske, ur. 31 VIII 1894, Neustettin, I 1945. — Odczyt ze skanu · XII 2026
+
+88. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu Bischofswalde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

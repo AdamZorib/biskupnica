@@ -166,7 +166,7 @@ Linia z Chojnic do Szczecinka przecięła pola tuż za wsią. Od 15 września 1
 
 Obwieszczenie nr 1074. Od 15 września można kupić bilety drugiej, trzeciej i czwartej klasy do Chojnic, Człuchowa, Bińcza, Czarnego i Szczecinka. [26](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
 
-Po otwarciu kolei w 1878 roku poszło szybko. We wsi działała poczta, a 20 września 1886 roku dostała telegraf. [28](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) Biskupnica miała też własny urząd stanu cywilnego i była siedzibą okręgu urzędowego, do którego należało Chrząstowo. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Mapa sztabowa pokazuje już przystanek, a pod nim Dunkershof. [45](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Po otwarciu kolei w 1878 roku poszło szybko. We wsi działała poczta, a 20 września 1886 roku dostała telegraf. [28](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) W 1898 roku można było stąd zadzwonić do sąsiednich wsi i do Człuchowa. Trzy minuty kosztowały 25 fenigów. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) Biskupnica miała też własny urząd stanu cywilnego i była siedzibą okręgu urzędowego, do którego należało Chrząstowo. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Mapa sztabowa pokazuje już przystanek, a pod nim Dunkershof. [45](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![Wieś, kolej i Dunkershof](assets/kdr1874.webp)
 
@@ -212,6 +212,20 @@ Dawny kościół ewangelicki z granitowej kostki i cegły. Zdjęcie: Gdaniec, 
 
 W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i Barkowa wysłał do Berlina petycję. Prosili o zniesienie ustawy, która wygnała z Niemiec jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369) Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
+### Diabeł z zapałki
+
+Rolnik August Krause ogłosił w gospodzie w Biskupnicy, że potrafi sprawić, by diabeł zatańczył. Kowal Sawatzki i robotnik Brünn chcieli to zobaczyć. Brünn miał uroczyście zapalić zapałkę. Krause plunął na nią i w twarz robotnika buchnął wielki płomień. Ranił mu oko. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1)
+
+Diabła nie było. Krause po cichu nabrał wcześniej do ust nafty. W październiku 1891 roku gazeta napisała, że sąd ukarał go grzywną dziesięciu marek albo dwoma dniami więzienia. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1)
+
+### Ogień, kasa i ślub siodlarza
+
+W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela. Ogień wybuchł w stajni i szybko przeszedł na dom. Spaliły się wszystkie owce, świnie i cielęta. Konie i krowy udało się wyprowadzić. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
+
+19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i Bińcza. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) Rok później gazeta wydrukowała bilans wiejskiej kasy pożyczkowej. Podpisał go Th. Zander. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) W listopadzie 1899 roku siodlarz August Balk podpisał umowę małżeńską z Marthą Fink z Człuchowa. Znamy ją, bo takie umowy ogłaszano w urzędowej gazecie. [42](https://archive.org/details/pbc.gda.pl.Nr_47_74535) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [46](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
+
+We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
+
 ### Pół marki na organy
 
 Na niedzielę 12 sierpnia 1894 roku, na trzecią po południu, zapowiedziano w Biskupnicy koncert kościelny. Zbierano na organy, które właśnie kupiono. Miał śpiewać miejscowy chór mieszany, a pomagać mu zespół puzonistów. Bilety po pół marki sprzedawał wcześniej nauczyciel Raatz. Po koncercie zapraszano do lasu na „chrześcijański festyn ludowy”. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) Ogłoszenie nie podaje powiatu, ale to nasza wieś. Nauczyciel Raatz dwa lata później prowadził kolejny koncert w tutejszym kościele. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
@@ -221,14 +235,6 @@ Na niedzielę 12 sierpnia 1894 roku, na trzecią po południu, zapowiedziano w�
 Ogłoszenie o koncercie w Bischofswalde i o festynie w lesie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3)
 
 Czyje były organy, nie napisano. Najpewniej ewangelików. Czy stały już w nowym kościele, czy jeszcze w innym budynku, nie wiemy.
-
-### Ogień, kasa i ślub siodlarza
-
-W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela. Ogień wybuchł w stajni i szybko przeszedł na dom. Spaliły się wszystkie owce, świnie i cielęta. Konie i krowy udało się wyprowadzić. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
-
-19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i Bińcza. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) Rok później gazeta wydrukowała bilans wiejskiej kasy pożyczkowej. Podpisał go Th. Zander. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) W listopadzie 1899 roku siodlarz August Balk podpisał umowę małżeńską z Marthą Fink z Człuchowa. Znamy ją, bo takie umowy ogłaszano w urzędowej gazecie. [42](https://archive.org/details/pbc.gda.pl.Nr_47_74535) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [46](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
-
-We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
 
 ### Ból zęba
 
@@ -413,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 VII 1889** — Nauczyciel i botanik Max Grütter zamieszkuje we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
 **1891** — Petycja Gustava Horsta w sprawie jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
+
+**X 1891** — Sąd karze Augusta Krausego. Miał sprawić, by diabeł zatańczył, a ranił robotnika. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1)
 
 **17 VI 1893** — Nocny pożar u gospodarza Rahmela. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
 
@@ -949,6 +957,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Der Gesellige (Grudziądz), nr 206, 2 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4) · DE  
    Święto Towarzystwa Gustawa Adolfa w kościele w Biskupnicy, 30 sierpnia. — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 245, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1) · DE  
+   Wiadomość z Człuchowa z 18 października: zakład w gospodzie w Bischofswalde — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

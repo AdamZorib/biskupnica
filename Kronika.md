@@ -246,6 +246,8 @@ Mapa pokazuje wieś w kształcie gwiazdy. Domy stoją wzdłuż dróg, które sc
 
 24 lutego 1945 roku Biskupnicę zajęła 19. armia radziecka. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Nazajutrz nazwę wsi wymieniono w komunikacie wojennym ogłoszonym w Moskwie, obok Chrząstowa, Barkowa i Debrzna. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) O ucieczce niemieckich mieszkańców nie mamy jeszcze ani jednej relacji.
 
+Znamy nazwisko jednego z mieszkańców, którzy przepadli w tamtych tygodniach. Rolnik Richard Geske miał pięćdziesiąt lat i służył w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. Ślad po nim urywa się w styczniu 1945 roku w Szczecinku. [87](https://archive.org/details/vc-vermiss/page/n4)
+
 ### Dom ze śladami kul
 
 Jedni z pierwszych przyjechali Sabatowscy z Będźmirowic koło Czerska. Dom, w którym zamieszkali w 1945 roku, jeszcze w 2003 roku nosił ślady kul. Łucja Sabatowska przeżyła wojnę sama z dziećmi, bo mąż był na robotach przymusowych w Niemczech. W Biskupnicy prowadzili piętnaście hektarów. Zmarła 19 września 2003 roku, niedługo przed 96. urodzinami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74584)
@@ -850,6 +852,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+87. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Richard Geske, ur. 31 VIII 1894, Neustettin, I 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -186,7 +186,7 @@ Dawny kościół ewangelicki z granitowej kostki i cegły. Zdjęcie: Gdaniec, 
 
 ### Przyrodnik na kwaterze
 
-18 lipca 1889 roku zamieszkał we wsi Max Grütter, nauczyciel z Luschkowka. Pruskie Towarzystwo Botaniczne wysłało go w czasie ferii, żeby zbadał rośliny powiatu. Chodził stąd do lasów pod Lindenbergiem, do prywatnego lasu w Bińczu i do małego lasu biskupnickiego. Dwa razy wybrał się pod Debrzno. Zapisał też nazwę wielkiego torfowiska na zachód od wsi: Düster-Bruch. Pogody nie miał. Od połowy lipca prawie bez przerwy padało. [30](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [31](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
+18 lipca 1889 roku zamieszkał we wsi Max Grütter, nauczyciel z Luschkowka. Pruskie Towarzystwo Botaniczne wysłało go w czasie ferii, żeby zbadał rośliny powiatu. Chodził stąd do lasów pod Lindenbergiem, do prywatnego lasu w Bińczu i do małego lasu biskupnickiego. Dwa razy wybrał się pod [Debrzno](https://adamzorib.github.io/debrzno/). Zapisał też nazwę wielkiego torfowiska na zachód od wsi: Düster-Bruch. Pogody nie miał. Od połowy lipca prawie bez przerwy padało. [30](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [31](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
 
 ### Petycja i wybory
 

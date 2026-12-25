@@ -240,6 +240,12 @@ W listopadzie 1898 roku sąd w Chojnicach zajmował się tą sprawą dwa dni 
 
 Gustav Janke urodził się w Biskupnicy 3 marca 1863 roku. Skończył seminarium w Debrznie, a potem uczył najmłodsze klasy w szkole w Tczewie. Zmarł na serce 27 lipca 1901 roku w rodzinnej wsi. Na pogrzeb przyjechał dyrektor szkoły z kilkoma nauczycielami. [78](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
 
+### Pięćdziesiąt cztery kury
+
+W kwietniu 1907 roku spłonęły wszystkie budynki gospodarcze Maxa Ewalda, który mieszkał poza wsią, wśród swoich pól. W ogniu zginęły dwadzieścia cztery świnie, krowa, dwie jałówki, cielę i pięćdziesiąt cztery kury. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599239/page/n1)
+
+W czerwcu tego samego roku gazeta napisała o innym nieszczęściu. Na budowie na kark gospodarza Hoffmanna spadła belka. Zmarł po dwóch dniach. Zostawił żonę i czworo małych dzieci. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599375/page/n1)
+
 ## 1918–1945 · Wspólna szkoła i mur przy torach
 
 Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami, niedaleko od wsi.
@@ -413,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1905** — Spis: 788 mieszkańców. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 **1906** — Bernhard Schmid rysuje stary kościół. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
+
+**IV 1907** — Pożar u Maxa Ewalda. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599239/page/n1)
 
 **1 XII 1910** — Spis: 809 mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -913,6 +921,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Bruno Giersche, Die letzte Hilfe, „Heimatkalender für den Kreis Dt. Krone 1936”, od s. 60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61) · DE  
    Opowiadanie o zasadzce z 1612 roku. Literatura z czasów nazizmu, nie dowód. — Odczyt ze skanu · XII 2026
+
+94. [Thorner Zeitung, 25 IV 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599239/page/n1) · DE  
+   Wiadomość o pożarze u gospodarza Maxa Ewalda. — Odczyt ze skanu · XII 2026
+
+95. [Thorner Zeitung, 30 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599375/page/n1) · DE  
+   Wiadomość o śmierci gospodarza Hoffmanna. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

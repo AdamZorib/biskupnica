@@ -64,7 +64,9 @@ W przywileju z 1357 roku włók było sto. Dlaczego rejestr zna tylko sześć
 
 ### Zasadzka z 1612 roku
 
-Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, [Barkowa](https://adamzorib.github.io/barkowo/), [Chrząstowa](https://adamzorib.github.io/chrzastowo/), [Uniechowa](https://adamzorib.github.io/uniechow/), Strzeczony i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
+Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, [Barkowa](https://adamzorib.github.io/barkowo/), Chrząstowa, [Uniechowa](https://adamzorib.github.io/uniechow/), Strzeczony i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
+
+Kalendarz powiatu wałeckiego na 1936 rok wydrukował o tym opowiadanie. Biskupnicy w nim nie ma. Są tylko Barkowo, Uniechów, Chrząstowo i Strzeczona. [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61) To literatura, nie dowód, ale widać, że listę wsi podawano różnie.
 
 ### Bardzo niewielu katolików
 
@@ -109,6 +111,10 @@ W 1789 roku Goldbeck wymienił Biskupnicę wśród wsi urzędu człuchowskiego
 ![Najstarsza dokładna mapa](assets/schroetter.webp)
 
 Wycinek mapy Schroettera. Bischofswalde leży na skraju lasów. Clagsfelde to dzisiejsze Skórzewo, Christfelde to Chrząstowo. [15](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Szesnastu ze Szczecinka
+
+Zimą 1807 roku, w czasie wojny Napoleona z Prusami, polska jazda generała Łubieńskiego zajęła Szczecinek. Bronili go uzbrojeni mieszczanie i chłopi, a dowodził nimi szewc Schramm. Zginęło około trzydziestu obrońców. Przez noc żołnierze rabowali miasto. Szesnastu ludzi Polacy zabrali ze sobą. 4 lutego generał prowadził ich przez Biskupnicę do Chojnic. Po trzech dniach puszczono ich do domu. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) Znamy to z późniejszego opracowania. Zapisu z tamtych dni nie widzieliśmy.
 
 ### Luty 1813 roku
 
@@ -206,11 +212,29 @@ Dawny kościół ewangelicki z granitowej kostki i cegły. Zdjęcie: Gdaniec, 
 
 W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i Barkowa wysłał do Berlina petycję. Prosili o zniesienie ustawy, która wygnała z Niemiec jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369) Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
+### Pół marki na organy
+
+Na niedzielę 12 sierpnia 1894 roku, na trzecią po południu, zapowiedziano w Biskupnicy koncert kościelny. Zbierano na organy, które właśnie kupiono. Miał śpiewać miejscowy chór mieszany, a pomagać mu zespół puzonistów. Bilety po pół marki sprzedawał wcześniej nauczyciel Raatz. Po koncercie zapraszano do lasu na „chrześcijański festyn ludowy”. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) Ogłoszenie nie podaje powiatu, ale to najpewniej nasza wieś.
+
+![„Kirchen-Concert”](assets/u_koncert1894.webp)
+
+Ogłoszenie o koncercie w Bischofswalde i o festynie w lesie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3)
+
+Czyje były organy, nie napisano. Najpewniej ewangelików. Czy stały już w nowym kościele, czy jeszcze w innym budynku, nie wiemy.
+
 ### Ogień, kasa i ślub siodlarza
+
+W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela. Ogień wybuchł w stajni i szybko przeszedł na dom. Spaliły się wszystkie owce, świnie i cielęta. Konie i krowy udało się wyprowadzić. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
 
 19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i Bińcza. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) Rok później gazeta wydrukowała bilans wiejskiej kasy pożyczkowej. Podpisał go Th. Zander. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) W listopadzie 1899 roku siodlarz August Balk podpisał umowę małżeńską z Marthą Fink z Człuchowa. Znamy ją, bo takie umowy ogłaszano w urzędowej gazecie. [42](https://archive.org/details/pbc.gda.pl.Nr_47_74535) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [46](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
 
 We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
+
+### Przysięga dla kuzyna
+
+Emil Müller z [Chrząstowa](https://adamzorib.github.io/chrzastowo/#proces) kupił gospodarstwo i został winien 1800 marek. Kiedy przyszło do sądu, twierdził, że 1200 marek już oddał. Potwierdzili to pod przysięgą jego żona, teściowa i kuzyn, gospodarz Gustav Müller z Biskupnicy. To nie była prawda. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
+
+W listopadzie 1898 roku sąd w Chojnicach zajmował się tą sprawą dwa dni i wezwał 38 świadków. Emil w końcu się przyznał. Dostał trzy i pół roku ciężkiego więzienia, a Gustav trzy lata. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
 
 ### Nauczyciel wraca do domu
 
@@ -340,6 +364,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1773** — Pruski kataster: 193 mieszkańców. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
+**4 II 1807** — Generał Łubieński prowadzi przez wieś jeńców ze Szczecinka. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385)
+
 **15–17 II 1813** — Postój oddziału majora von Gleißenberga. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
 
 **1818** — 282 mieszkańców i 43 domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
@@ -372,9 +398,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1891** — Petycja Gustava Horsta w sprawie jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
 
+**17 VI 1893** — Nocny pożar u gospodarza Rahmela. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
+
+**12 VIII 1894** — Zapowiedziany koncert na nowe organy. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3)
+
 **2 XII 1895** — Spis: 843 mieszkańców. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **19 II 1896** — Pożar wielkiej stodoły. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
+
+**XI 1898** — Wyrok za fałszywą przysięgę. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
 
 **27 VII 1901** — Umiera Gustav Janke, nauczyciel z Tczewa. [78](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
 
@@ -866,6 +898,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Bischofswalde”. — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, nr 183, 8 sierpnia 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) · DE  
+   Ogłoszenie o koncercie kościelnym na nowe organy i o festynie w lesie, 12 sierpnia 1894 roku. — Odczyt ze skanu · XII 2026
+
+90. [„Altpreußische Zeitung” (Elbląg), nr 143, 21 czerwca 1893](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1) · DE  
+   Wiadomość z Człuchowa, 18 czerwca: nocny pożar u gospodarza Rahmela w Biskupnicy. — Odczyt ze skanu · XII 2026
+
+91. [H. P. Kosk, artykuł w biuletynie „Kawaliera” (Czarne), nr 4/2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) · PL  
+   Przemarsz generała Łubieńskiego z jeńcami ze Szczecinka w lutym 1807 roku. Autor powołuje się na „Dzieje Ziemi Szczecineckiej” A. Czarnika, s. 130. — Opracowanie wtórne · odczyt XII 2026
+
+92. [„Der Gesellige”, nr 279, 29 listopada 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1) · DE  
+   Proces w Chojnicach o fałszywe przysięgi. Wśród skazanych Gustav Müller z Biskupnicy. — Odczyt ze skanu · XII 2026
+
+93. [Bruno Giersche, Die letzte Hilfe, „Heimatkalender für den Kreis Dt. Krone 1936”, od s. 60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61) · DE  
+   Opowiadanie o zasadzce z 1612 roku. Literatura z czasów nazizmu, nie dowód. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

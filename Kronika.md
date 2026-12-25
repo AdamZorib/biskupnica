@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Las, który dostał arcybiskup
 
-Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a [Człuchowem](https://adamzorib.github.io/czluchow/). Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](https://igrek.amzp.pl/TK25_2369)
+Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a [Człuchowem](https://adamzorib.github.io/czluchow/). Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](http://igrek.amzp.pl/TK25_2369)
 
 ### Gambarzow, sto włók na polu i w lesie
 
@@ -230,7 +230,7 @@ Nr 33. Litera „s” w szóstej kolumnie znaczy, że szkoła była wspólna dl
 
 ### Wieś na mapie z 1935 roku
 
-Mapa pokazuje wieś w kształcie gwiazdy. Domy stoją wzdłuż dróg, które schodzą się koło kościoła. Na wzgórzu na północnym wschodzie jest wiatrak, dalej majątek Rehhof, czyli „sarni dwór”. Na południe od wsi widać stację, staw i cmentarz. [2](https://igrek.amzp.pl/TK25_2369) Możesz przejść tę mapę krok po kroku.
+Mapa pokazuje wieś w kształcie gwiazdy. Domy stoją wzdłuż dróg, które schodzą się koło kościoła. Na wzgórzu na północnym wschodzie jest wiatrak, dalej majątek Rehhof, czyli „sarni dwór”. Na południe od wsi widać stację, staw i cmentarz. [2](http://igrek.amzp.pl/TK25_2369) Możesz przejść tę mapę krok po kroku.
 
 ### Mur pod ochroną
 
@@ -500,7 +500,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Biskupnicą. Możesz prze�
 
 ### Biskupnica (Bischofswalde)
 
-Wieś na skrzyżowaniu dróg. Sto włók ziemi dostała już w średniowieczu. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://igrek.amzp.pl/TK25_2369)
+Wieś na skrzyżowaniu dróg. Sto włók ziemi dostała już w średniowieczu. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](http://igrek.amzp.pl/TK25_2369)
 
 ### Gębarzewo (Dunkershof)
 
@@ -508,7 +508,7 @@ Dawny majątek Dunkershof. W 1905 roku trzy domy i 28 osób. Po wojnie krót
 
 ### Sarnidwór (Rehhof)
 
-Majątek na północny wschód od wsi. Nazwę Sarnidwór zapisano w 1948 roku. [2](https://igrek.amzp.pl/TK25_2369) [54](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+Majątek na północny wschód od wsi. Nazwę Sarnidwór zapisano w 1948 roku. [2](http://igrek.amzp.pl/TK25_2369) [54](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 ### Leszczyna (Hasselriege)
 
@@ -550,7 +550,7 @@ Tu schodzą się drogi z kilku stron. Granitowy kościół ewangelików jest od
 
 ### Staw (Teich)
 
-Leży na południowym końcu wsi, tuż przed przejazdem przez tory. [2](https://igrek.amzp.pl/TK25_2369)
+Leży na południowym końcu wsi, tuż przed przejazdem przez tory. [2](http://igrek.amzp.pl/TK25_2369)
 
 ### Cmentarz ewangelicki (Friedhof)
 
@@ -558,11 +558,11 @@ Kamienny mur chroniono od 1939 roku. Na ten cmentarz szła w 1926 roku służ
 
 ### Dunkershof, dziś Gębarzewo (Gut Dunkershof)
 
-Podwórze otoczone budynkami. Nazwa pochodzi najpewniej od rodziny Dunkerów. [2](https://igrek.amzp.pl/TK25_2369) [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
+Podwórze otoczone budynkami. Nazwa pochodzi najpewniej od rodziny Dunkerów. [2](http://igrek.amzp.pl/TK25_2369) [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
 
 ### Wiatrak (Windmühle)
 
-Mapa oznacza go znakiem wiatraka i literą M. Stał na wzniesieniu, 170 metrów nad poziomem morza. [2](https://igrek.amzp.pl/TK25_2369)
+Mapa oznacza go znakiem wiatraka i literą M. Stał na wzniesieniu, 170 metrów nad poziomem morza. [2](http://igrek.amzp.pl/TK25_2369)
 
 ### Rehhof (Rehhof)
 
@@ -587,7 +587,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 1. [OpenStreetMap, okolice Biskupnicy](https://www.openstreetmap.org/#map=14/53.6583/17.2164) · PL  
    Dzisiejszy układ wsi, linia kolejowa i osada Gębarzewo. Mapa tworzona przez społeczność. — Sprawdzono ze źródłem · XII 2026
 
-2. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde](https://igrek.amzp.pl/TK25_2369) · DE  
+2. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde](http://igrek.amzp.pl/TK25_2369) · DE  
    Reichsamt für Landesaufnahme, uzupełnienia z 1935 roku. Mapa okolicy na tej stronie jest złożona także z arkusza 2368 Ruthenberg. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 3. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  

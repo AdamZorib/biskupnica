@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Las, który dostał arcybiskup
 
-Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a Człuchowem. Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](https://igrek.amzp.pl/TK25_2369)
+Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a [Człuchowem](https://adamzorib.github.io/czluchow/). Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](https://igrek.amzp.pl/TK25_2369)
 
 ### Gambarzow, sto włók na polu i w lesie
 

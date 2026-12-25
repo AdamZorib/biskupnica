@@ -6,6 +6,12 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a [Człuchowem](https://adamzorib.github.io/czluchow/). Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](http://igrek.amzp.pl/TK25_2369)
 
+### Grobowiec z wielkich kamieni
+
+Najstarszy zabytek Biskupnicy to grobowiec megalityczny, czyli zbudowany z wielkich kamieni. Zostawili go rolnicy z młodszej epoki kamienia. Archeolodzy liczą ją tutaj mniej więcej od 4200 do 1700 roku przed naszą erą. Drugi zabytek to cmentarzysko z kurhanami, kopcami usypanymi nad grobami. Oba wpisano do rejestru 21 lutego 1996 roku. [85](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
+Potem ludzie wracali tu jeszcze wiele razy. Archeolodzy znaleźli ślady obozowiska i osad z czasów rzymskich oraz osady z wczesnego średniowiecza. [85](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Co kryją kurhany i kto w nich leży, wykaz nie mówi.
+
 ### Gambarzow, sto włók na polu i w lesie
 
 Historia nazwy zaczyna się od sporu o pieniądze. Na Pomorzu Gdańskim, które zajęli Krzyżacy, arcybiskup gnieźnieński miał prawo do dziesięciny. 29 października 1344 roku obie strony ugodziły się. Przy okazji zamieniły się ziemią. Arcybiskup Jarosław oddał zakonowi Chojniczki, a sam dostał [sto włók](https://adamzorib.github.io/czarne/slownik.html#wloka) „na polu i w lesie, zwanych pospolicie Gambarzow”, w okręgu człuchowskim. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) To najstarszy znany nam zapis o wsi.
@@ -294,6 +300,8 @@ Brzmi to jak legenda. A jednak w księdze wydatków Ulryka naprawdę jest grzy
 
 W 2009 roku gmina wyróżniła miejscowy klub sportowy Pionier. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W 2021 roku wieś miała 308 mieszkańców. [76](https://www.polskawliczbach.pl/wies_Biskupnica) 26 lutego 2021 roku granitowy kościół wpisano do rejestru zabytków. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Na cmentarzu przy torach były w 1992 roku fundamenty muru i około osiemdziesięciu mogił. Najstarszy zachowany krzyż miał datę 1872. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html) Jeśli masz zdjęcie starego kościoła, świadectwo z tutejszej szkoły albo pamiętasz, kto był w wagonie z Bojanowa, ta kronika na to czeka.
 
+W wykazie zabytków gminy są cztery stare domy. Najstarszy, spod numeru 30, ma drewniane belki wypełnione gliną i pochodzi z drugiej połowy XIX wieku. [85](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -425,6 +433,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 2000 | 354 | Według gazety, sołectwo. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) |
 | 2002 | 343 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Biskupnica) |
 | 2021 | 308 | Spis powszechny, sama wieś. [76](https://www.polskawliczbach.pl/wies_Biskupnica) |
+| 2025 | 313 | Zameldowani na stałe, dane gminy. [86](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -835,6 +844,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Portal Ziemia Czarne, przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, parafie, urzędy stanu cywilnego i księgi dla całej okolicy. — Sprawdzono ze źródłem · XII 2026
+
+85. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+86. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 

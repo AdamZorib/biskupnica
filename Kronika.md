@@ -280,7 +280,7 @@ Koniec wiadomości o wypadku z 25 września 1926 roku, w bydgoskiej gazecie 
 
 ### Sto pięcioro dzieci
 
-W 1892 roku władze szukały nauczyciela na „pierwszą posadę” w Biskupnicy, więc uczyło tu już co najmniej dwóch. [37](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) 1 maja 1927 roku do szkoły chodziło 105 dzieci, sześćdziesięciu chłopców i czterdzieści pięć dziewcząt. Uczyły się w czterech klasach. Była to szkoła wspólna dla obu wyznań. Ewangelików było w niej 73, katolików 32. Uczyło trzech nauczycieli: dwóch ewangelików i jeden katolik. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Na tej samej stronie spisu takich wspólnych szkół jest tylko kilka.
+W 1892 roku władze szukały nauczyciela na „pierwszą posadę” w Biskupnicy, więc uczyło tu już co najmniej dwóch. [37](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) 1 maja 1927 roku do szkoły chodziło 105 dzieci, sześćdziesięciu chłopców i czterdzieści pięć dziewcząt. Uczyły się w czterech klasach. Była to szkoła wspólna dla obu wyznań. Ewangelików było w niej 73, katolików 32. Uczyło trzech nauczycieli: dwóch ewangelików i jeden katolik. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Na tej samej stronie spisu takich wspólnych szkół jest tylko kilka. Nauczyciel Wendland prowadził w 1925 roku koło pszczelarzy. [100](https://archive.org/details/mab-15/page/n72)
 
 ![Szkoła w liczbach](assets/szk1927.webp)
 
@@ -963,6 +963,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Der Gesellige”, Grudziądz, nr 245, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1) · DE  
    Wiadomość z Człuchowa z 18 października: zakład w gospodzie w Bischofswalde — Odczyt ze skanu · XII 2026
+
+100. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Wendland z Biskupnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

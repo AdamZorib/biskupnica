@@ -692,7 +692,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 193 | Pruski kataster podatkowy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) |
 | 1818 | 282 | 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) |
-| przed 1867 | 763 | 95 domów. Druk z 1868 roku. [24](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
+| 1864 | 763 | 95 domów. Druk z 1868 roku. [24](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
 | 1867 | 824 | Spis powszechny. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1871 | 834 | 105 domów. 643 ewangelików, 168 katolików, 23 Żydów. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 944 | 112 domów. Najwięcej w znanych nam spisach. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |

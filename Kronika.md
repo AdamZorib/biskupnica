@@ -128,7 +128,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [88](https://w
 
 ### Nauczyciel Kaun
 
-W 1818 roku wieś miała 282 mieszkańców i 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Latem 1844 roku władze zamknęły ją na miesiąc, bo owce chorowały na świerzb. 29 lipca zakaz zniesiono. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
+W 1818 roku wieś miała 282 mieszkańców i 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Latem 1844 roku władze zamknęły ją na miesiąc, bo owce chorowały na świerzb. 29 lipca zakaz zniesiono. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570) W 1847 roku spłonął dom Christopha Schultego. Przyznano mu 245 talarów odszkodowania. [146](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4)
 
 W połowie wieku uczył tu nauczyciel Kaun. Jego nazwisko odlano na dwóch żeliwnych dzwonach, które ewangelicy kupili w Berlinie w 1850 roku. Ważyły 250 i 350 kilogramów. Poświęcono je 11 kwietnia 1851 roku. Obok Kauna był na nich pastor Wilde. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) W 1856 roku egzamin na nauczyciela zdał Gustav Julius Kaun z Biskupnicy, najpewniej syn. [18](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=319) Trzydzieści jeden lat później Gustav Kaun, który skończył seminarium w Malborku w 1856 roku, uczył w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) To najpewniej ten sam człowiek. W sierpniu 1864 roku król odznaczył starego nauczyciela. [19](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517) Własnego kościoła ewangelicy jeszcze nie zbudowali. Mieli dom modlitwy, w którym pastor odprawiał nabożeństwa. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Dzwony wisiały najpewniej przy nim.
 
@@ -253,6 +253,8 @@ W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela
 We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
 
 W marcu 1915 roku gazeta podała, że Biskupnica dostała 200 marek na nową sikawkę, czyli pompę do gaszenia pożarów. Dał je zakład ubezpieczeń od ognia z Gdańska. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_066_168944/page/n5) Czy sikawkę kupiono, nie wiemy.
+
+Kasa pożyczkowa działała jeszcze w 1922 roku. W grudniu z zarządu odeszli karczmarz Karl Schewe i Eduard Gehrke z Marienhofu, dzisiejszych Kujanek. Zastąpili ich Erich Haeske z Biskupnicy i Hermann Gehrke z Marienhofu. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28)
 
 ### Pół marki na organy
 
@@ -528,6 +530,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 VII 1844** — Koniec zamknięcia wsi z powodu świerzbu owiec. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
 
+**1847** — Płonie dom Christopha Schultego. [146](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4)
+
 **11 IV 1851** — Poświęcenie dwóch żeliwnych dzwonów z Berlina. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
 **22 XII 1852** — Termin licytacji gospodarstwa Dunkerów. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
@@ -611,6 +615,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1915** — List z Ameryki i pieniądze dla wdów. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NGPUUGTSGAMMI62IGRQ7PD6GNGNS3CWA?issuepage=5)
 
 **IV 1915** — Gazeta: koło wsi, najpewniej naszej, złapano zbiegłych jeńców z obozu w Czarnem. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_086_168966/page/n5)
+
+**11 XII 1922** — Dwaj nowi ludzie w zarządzie kasy. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28)
 
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
@@ -1274,6 +1280,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
    spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
+
+145. [Deutscher Reichsanzeiger, 16 XII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28) · DE  
+   S. 28: zmiana w zarządzie kasy w Biskupnicy, wpis z 11 grudnia. — Odczyt ze skanu · XII 2026
+
+146. [Amtsblatt der Regierung zu Marienwerder, nr 12, 22 III 1848](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4) · DE  
+   S. 59: lista pożarów z 1847 roku i odszkodowań. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

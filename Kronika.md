@@ -206,9 +206,19 @@ Ewangelicy zbudowali własny kościół z granitowych kostek i cegły. Tu źr�
 
 Dawny kościół ewangelicki z granitowej kostki i cegły. Zdjęcie: Gdaniec, Wikimedia Commons, 20 lipca 2007 roku, licencja CC BY-SA 3.0. [77](https://commons.wikimedia.org/wiki/File:Holy_Cross_church_in_Biskupnica,_Poland.jpg)
 
+### Teść i pigułki
+
+6 października 1886 roku gazeta w Królewcu wydrukowała reklamę szwajcarskich pigułek aptekarza Richarda Brandta. Był w niej list z Biskupnicy. J. Rahmel, właściciel majątku, pisał, że jego teść długo cierpiał na zaparcia i dolegliwości żołądka. Pigułki miały mu całkiem pomóc. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R6NBA3KNMQVK3ZDOWIN65QLGY57PFFSR?issuepage=3)
+
+![List w reklamie](assets/u_pigulki1886.webp)
+
+Reklama szwajcarskich pigułek z listem J. Rahmela z Biskupnicy, 6 października 1886 roku. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R6NBA3KNMQVK3ZDOWIN65QLGY57PFFSR?issuepage=3)
+
+Pięć lat później w reklamie tych samych pigułek był podobny list [nauczyciela z Wierzchowa](https://adamzorib.github.io/wierzchowo/#pigulki1891). Czy Rahmel naprawdę tak napisał i czy coś za to dostał, nie wiemy.
+
 ### Przyrodnik na kwaterze
 
-18 lipca 1889 roku zamieszkał we wsi Max Grütter, nauczyciel z Luschkowka. Pruskie Towarzystwo Botaniczne wysłało go w czasie ferii, żeby zbadał rośliny powiatu. Chodził stąd do lasów pod Lindenbergiem, do prywatnego lasu w Bińczu i do małego lasu biskupnickiego. Dwa razy wybrał się pod [Debrzno](https://adamzorib.github.io/debrzno/). Zapisał też nazwę wielkiego torfowiska na zachód od wsi: Düster-Bruch. Pogody nie miał. Od połowy lipca prawie bez przerwy padało. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [32](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
+18 lipca 1889 roku zamieszkał we wsi Max Grütter, nauczyciel z Luschkowka. Pruskie Towarzystwo Botaniczne wysłało go w czasie ferii, żeby zbadał rośliny powiatu. Chodził stąd do lasów pod Lindenbergiem, do prywatnego lasu w Bińczu i do małego lasu biskupnickiego. Dwa razy wybrał się pod Debrzno. Zapisał też nazwę wielkiego torfowiska na zachód od wsi: Düster-Bruch. Pogody nie miał. Od połowy lipca prawie bez przerwy padało. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [32](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
 
 ### Petycja i wybory
 
@@ -274,6 +284,12 @@ W listopadzie 1898 roku sąd w Chojnicach zajmował się tą sprawą dwa dni 
 
 Gustav Janke urodził się w Biskupnicy 3 marca 1863 roku. Skończył seminarium w Debrznie, a potem uczył najmłodsze klasy w szkole w Tczewie. Zmarł na serce 27 lipca 1901 roku w rodzinnej wsi. Na pogrzeb przyjechał dyrektor szkoły z kilkoma nauczycielami. [78](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
 
+### Wydawca z Berlina
+
+Wiosną 1903 roku, przed wyborami do parlamentu, zebranie w Biskupnicy miał Wilhelm Bruhn. W powiecie urządził ich wtedy kilka, także w [Sierpowie](https://adamzorib.github.io/sierpowo/) i [Debrznie](https://adamzorib.github.io/debrzno/). [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3) [125](https://de.wikipedia.org/wiki/Reichstagswahl_1903)
+
+Bruhn wydawał w Berlinie „Staatsbürger-Zeitung”, gazetę antysemitów. Po zabójstwie ucznia w Chojnicach w 1900 roku pisała, że zrobili to Żydzi. To było kłamstwo. Po artykułach w niej i w innych gazetach w Chojnicach napadano na Żydów. W 1902 roku sąd skazał za to Bruhna na sześć miesięcy więzienia. Mimo to w 1903 roku został posłem, ale z innego okręgu. [124](https://de.wikipedia.org/wiki/Wilhelm_Bruhn_(Politiker)) Co Bruhn mówił w Biskupnicy i ilu ludzi przyszło, jego gazeta nie podała.
+
 ### Pięćdziesiąt cztery kury
 
 W kwietniu 1907 roku spłonęły wszystkie budynki gospodarcze Maxa Ewalda, który mieszkał poza wsią, wśród swoich pól. W ogniu zginęły dwadzieścia cztery świnie, krowa, dwie jałówki, cielę i pięćdziesiąt cztery kury. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599239/page/n1)
@@ -281,6 +297,12 @@ W kwietniu 1907 roku spłonęły wszystkie budynki gospodarcze Maxa Ewalda, kt
 W czerwcu tego samego roku gazeta napisała o innym nieszczęściu. Na budowie na kark gospodarza Hoffmanna spadła belka. Zmarł po dwóch dniach. Zostawił żonę i czworo małych dzieci. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599375/page/n1)
 
 W sierpniu 1912 roku gazeta podała, że majątek w Biskupnicy kupił Rosenhagen, dziedzic z Pomorza. Miał 600 mórg, czyli około 150 hektarów, i kosztował 133 000 marek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1) Kto go sprzedał, gazeta nie napisała.
+
+### Siedmiu na jednym majątku
+
+W 1910 roku majątek w Biskupnicy kupiła Niemiecka Spółdzielnia Osadnicza z Tucholi. Miał prawie 159 hektarów. Do lata 1911 roku był już podzielony między siedmiu członków. Jeden wziął ponad 500 mórg, czyli około 125 hektarów. Dla pozostałych sześciu zostało razem najwyżej około 30 hektarów. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGWHU7RIZOD7TCKEEQG3JA5DPAW35KOO?issuepage=7)
+
+Kto kupował ziemię od spółdzielni, musiał obiecać, że zostanie ona „na stałe w niemieckich rękach”. Chodziło o to, żeby nie trafiła do Polaków. Członkiem spółdzielni był też powiat człuchowski. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGWHU7RIZOD7TCKEEQG3JA5DPAW35KOO?issuepage=7) Czy to ten sam majątek, który w 1912 roku kupił Rosenhagen, nie wiemy.
 
 ### Huzarzy pod wsią
 
@@ -299,6 +321,14 @@ List gończy za dziedzicem z Biskupnicy, po niemiecku Bischofswalde. W gazecie
 Zarzucano mu „strafbarer Eigennutz”, czyli karalną chęć zysku. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3) Tak nazywał się cały rozdział kodeksu. Były w nim bardzo różne przestępstwa: hazard, kłusownictwo, a także ukrywanie majątku, żeby nie dostali go wierzyciele. [104](https://de.wikisource.org/wiki/Strafgesetzbuch_f%C3%BCr_das_Deutsche_Reich_(1871)) Licytacja była blisko, więc może chodziło właśnie o to ostatnie. List gończy tego nie wyjaśnia. Czy Rosenhagena znaleziono, nie wiemy.
 
 W listopadzie 1913 roku gazeta napisała też o majątku Gnuschkego w Biskupnicy. Miał około 300 mórg, czyli około 75 hektarów. Kupiec ze Złotowa zapłacił 180 000 marek i chciał podzielić ziemię na kawałki. [114](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
+
+### Sto talarów z Ameryki
+
+Na przełomie stycznia i lutego 1915 roku niemieckie gazety wydrukowały list, który przyszedł do starostwa w Człuchowie. Napisał go A. J. Schulz. W 1873 roku, jako młody człowiek, wyjechał z Biskupnicy do Ameryki. Miał już 64 lata. Przepraszał za złą pisownię. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NGPUUGTSGAMMI62IGRQ7PD6GNGNS3CWA?issuepage=5) [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5I4TNU3SKR6FX3C4MFIWUQDMDX4HANJZ?issuepage=3)
+
+Razem z bratem przysłał czek na 450 marek. W liście pisał o stu talarach. Najpewniej tak nazywał dolary. Pieniądze miały dostać biedne wdowy z Biskupnicy, których mężowie zginęli na wojnie. Obiecał, że wyśle więcej, i prosił, żeby napisać mu coś nowego. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NGPUUGTSGAMMI62IGRQ7PD6GNGNS3CWA?issuepage=5) [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5I4TNU3SKR6FX3C4MFIWUQDMDX4HANJZ?issuepage=3)
+
+Schulz modlił się o zwycięstwo Niemiec i chciał, żeby surowo rozliczyły wrogów. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NGPUUGTSGAMMI62IGRQ7PD6GNGNS3CWA?issuepage=5) Kto we wsi dostał pieniądze, nie wiemy.
 
 ### Ślady stóp
 
@@ -349,6 +379,10 @@ W 1892 roku władze szukały nauczyciela na „pierwszą posadę” w Biskupn
 ![Szkoła w liczbach](assets/szk1927.webp)
 
 Nr 33. Litera „s” w szóstej kolumnie znaczy, że szkoła była wspólna dla ewangelików i katolików. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+### Gorzelnia na dwie wsie
+
+5 lutego 1935 roku sąd w Człuchowie wpisał do rejestru spółdzielnię z siedzibą w Biskupnicy. W nazwie miała też [Chrząstowo](https://adamzorib.github.io/chrzastowo/), więc należeli do niej najpewniej rolnicy z obu wsi. Chcieli razem przerabiać swoje ziemniaki i zboże na spirytus. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
 
 ### Wieś na mapie z 1935 roku
 
@@ -484,6 +518,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 IX 1886** — Telegraf przy agencji pocztowej. [28](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489)
 
+**6 X 1886** — Reklama pigułek z listem z Biskupnicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R6NBA3KNMQVK3ZDOWIN65QLGY57PFFSR?issuepage=3)
+
 **18 VII 1889** — Nauczyciel i botanik Max Grütter zamieszkuje we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
 **1891** — Petycja Gustava Horsta w sprawie jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
@@ -514,11 +550,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 VII 1901** — Umiera Gustav Janke, nauczyciel z Tczewa. [78](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
 
+**V 1903** — Gazeta antysemitów pisze o zebraniu jej wydawcy we wsi. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3)
+
 **1 XII 1905** — Spis: 788 mieszkańców. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 **1906** — Bernhard Schmid rysuje stary kościół. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35502_300.11667181/page/n22/mode/1up)
 
 **IV 1907** — Pożar u Maxa Ewalda. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599239/page/n1)
+
+**1910** — Spółdzielnia z Tucholi kupuje majątek. Podzieli go między siedmiu członków. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGWHU7RIZOD7TCKEEQG3JA5DPAW35KOO?issuepage=7)
 
 **1 XII 1910** — Spis: 809 mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -532,11 +572,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 30 nazwiskach słowo „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
 
+**I 1915** — List z Ameryki i pieniądze dla wdów. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NGPUUGTSGAMMI62IGRQ7PD6GNGNS3CWA?issuepage=5)
+
 **IV 1915** — Gazeta: koło wsi, najpewniej naszej, złapano zbiegłych jeńców z obozu w Czarnem. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_086_168966/page/n5)
 
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
 **1 V 1927** — 105 dzieci w czterech klasach. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**5 II 1935** — Wspólna gorzelnia Biskupnicy i Chrząstowa w rejestrze. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
 
 **25 IV 1939** — Ochrona muru cmentarza i piaskowni. [51](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166)
 
@@ -1119,6 +1163,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Dziennik Człuchowski (Dziennik Bałtycki), 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
    Gmina o nowych remizach w Mosinach i Biskupnicy — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Königsberger Hartungsche Zeitung, 6 X 1886](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R6NBA3KNMQVK3ZDOWIN65QLGY57PFFSR?issuepage=3) · DE  
+   s. 3: reklama pigułek z listem J. Rahmela z Biskupnicy. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+123. [Staatsbürger-Zeitung (Berlin), 9 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3) · DE  
+   s. 3: zebrania Bruhna w powiecie człuchowskim. To jego własna gazeta, antysemicka. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+124. [Wikipedia niemiecka, Wilhelm Bruhn (Politiker)](https://de.wikipedia.org/wiki/Wilhelm_Bruhn_(Politiker)) · DE  
+   Wydawca „Staatsbürger-Zeitung”, kłamstwo o zabójstwie w Chojnicach, proces o zniesławienie — Sprawdzone · XII 2026
+
+125. [Wikipedia niemiecka, Reichstagswahl 1903](https://de.wikipedia.org/wiki/Reichstagswahl_1903) · DE  
+   Data wyborów: 16 czerwca 1903 roku — Sprawdzone · XII 2026
+
+126. [Berliner Neueste Nachrichten, 7 VII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UGWHU7RIZOD7TCKEEQG3JA5DPAW35KOO?issuepage=7) · DE  
+   s. 7: sprawozdanie Niemieckiej Spółdzielni Osadniczej z Tucholi. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+127. [General-Anzeiger der Stadt Mannheim, 30 I 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NGPUUGTSGAMMI62IGRQ7PD6GNGNS3CWA?issuepage=5) · DE  
+   s. 5: list z Ameryki do starostwa w Człuchowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+128. [Annaburger Zeitung, 9 II 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5I4TNU3SKR6FX3C4MFIWUQDMDX4HANJZ?issuepage=3) · DE  
+   s. 3: ten sam list z podpisem A. J. Schulz — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 II 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) · DE  
+   s. 18: wpis spółdzielni gorzelnianej Biskupnica–Chrząstowo. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

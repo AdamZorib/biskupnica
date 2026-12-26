@@ -262,6 +262,12 @@ W kwietniu 1907 roku spłonęły wszystkie budynki gospodarcze Maxa Ewalda, kt
 
 W czerwcu tego samego roku gazeta napisała o innym nieszczęściu. Na budowie na kark gospodarza Hoffmanna spadła belka. Zmarł po dwóch dniach. Zostawił żonę i czworo małych dzieci. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599375/page/n1)
 
+W sierpniu 1912 roku gazeta podała, że majątek w Biskupnicy kupił Rosenhagen, dziedzic z Pomorza. Miał 600 mórg, czyli około 150 hektarów, i kosztował 133 000 marek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1) Kto go sprzedał, gazeta nie napisała.
+
+### Huzarzy pod wsią
+
+W piątek 13 września 1912 roku pod Biskupnicą ćwiczyło wojsko. Następca tronu Wilhelm wsiadł na konia w [Domisławiu](https://adamzorib.github.io/domislaw/) i przyprowadził tu swój pułk huzarów. Ćwiczebna bitwa przesuwała się coraz dalej, aż pod [Dębnicę](https://adamzorib.github.io/debnica/). [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
+
 ## 1918–1945 · Wspólna szkoła i mur przy torach
 
 Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami, niedaleko od wsi.
@@ -445,6 +451,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1907** — Pożar u Maxa Ewalda. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599239/page/n1)
 
 **1 XII 1910** — Spis: 809 mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**VIII 1912** — Rosenhagen kupuje majątek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1)
+
+**13 IX 1912** — Manewry. Huzarów prowadzi następca tronu. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
 
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
@@ -966,6 +976,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Wendland z Biskupnicy — Odczyt ze skanu · XII 2026
+
+101. [„Die Presse”, Toruń, nr 182, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1) · DE  
+   Wiadomość z 2 sierpnia: majątek w Biskupnicy kupuje Rosenhagen — Odczyt ze skanu · XII 2026
+
+102. [„Die Presse”, Toruń, nr 218, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1) · DE  
+   Relacja z manewrów: następca tronu prowadzi huzarów pod Biskupnicę — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -795,7 +795,7 @@ W latach sześćdziesiątych XIX wieku stąd przynoszono pocztę. [24](https://
 
 W spisach z lat 1885–1905 siedziba parafii ewangelickiej, do której należała Biskupnica. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
-### Lindenberg (Lindenberg)
+### Skórzewo (Lindenberg)
 
 Nadleśnictwo w lasach za wsią. W 1889 roku badacz roślin chodził tam z Biskupnicy. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 

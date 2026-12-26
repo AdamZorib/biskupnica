@@ -486,6 +486,12 @@ W maju 2008 roku mieszkańcy spotykali się co tydzień i układali plan dla 
 
 Brzmi to jak legenda. A jednak w księdze wydatków Ulryka naprawdę jest grzywna na dzwon do Biskupnicy z początku 1409 roku. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) Czy to ten sam dzwon? Spis zabytków datuje starszy z dwóch dzwonów na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf) To pasuje, ale niczego jeszcze nie dowodzi. O tym, który pękł, mówiono w 2008 roku, że jest z szesnastego wieku. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) Byłby to więc ten młodszy. Rozstrzygnąć mógłby napis albo badanie odlewu.
 
+### Zielone Świątki na stadionie
+
+W maju 2008 roku na Zielone Świątki spotkały się w Biskupnicy koła gospodyń z gminy Człuchów. Najpierw była msza i święcenie bukietów. Potem wszyscy poszli na stadion, a tam zaczął się konkurs na najmodniejsze majtki sezonu. Panie z [Krępska](https://adamzorib.github.io/krepsk/) przygotowały parę z czerwonymi piórkami. Panie ze [Stołczna](https://adamzorib.github.io/stolczno/) zrobiły swoje z męskich krawatów. Były też majtki z drutu, według gazety mało praktyczne. Regulamin nie przewidywał modelek. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508)
+
+Potem na boisku otwarto salon piękności dla panów. Ochotnikom usuwano woskiem włosy z nóg. Według gazety żaden nie krzyczał. W konkursie malarskim sołtys miał namalować farbami przewodniczącą koła gospodyń, „na szczęście na brystolu”. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508)
+
 ### Trzeci dzwon
 
 W lipcu 2008 roku gazeta napisała, że w Biskupnicy znowu bije dzwon. Przez kilka lat było cicho. Jeden stary dzwon nie działał od dawna, drugi pękł. „Jak papież umarł to nawet nie było jak zadzwonić”, wspominała sołtys. Pomogła wtedy syrena przy remizie. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
@@ -493,6 +499,12 @@ W lipcu 2008 roku gazeta napisała, że w Biskupnicy znowu bije dzwon. Przez 
 Nowy dzwon jest elektroniczny i kosztował sześć tysięcy złotych. Dołożyły się firmy, gmina i mieszkańcy. W lipcu mieli zebraną połowę. Stare dzwony zostały w drewnianej dzwonnicy. Konserwator powiedział, że nie można ich przetopić ani naprawić. Można je tylko zdjąć i pokazywać. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 Skąd są stare dzwony? Proboszcz powiedział, że konserwatorzy łączą starszy z czasami, kiedy komturem w Człuchowie miał być Konrad von Jungingen. Zaraz dodał, że oba są „prawdopodobnie z XVI wieku”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535) To się nie zgadza. Konrad był wielkim mistrzem zakonu i umarł w 1407 roku. Po nim rządził jego młodszy brat Ulryk. [139](https://en.wikipedia.org/wiki/Konrad_von_Jungingen) Rok później gazeta pisała już o Ulryku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Spis zabytków datuje starszy dzwon na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf)
+
+### Sznurek w dziobie
+
+Latem 2008 roku w Biskupnicy młody bocian wypadł z gniazda. Z dzioba wystawał mu sznurek od snopowiązałki, czyli maszyny, która wiąże zboże w snopy. Mieszkańcy dali mu jeść i pić, ale sznurka nie ruszali. „Baliśmy się pociągnąć”, opowiadała sołtys. Nie wiedzieli, czy drugi koniec nie jest już w żołądku. Zawieźli ptaka do weterynarza. Okazało się, że zjadł bardzo dużo sznurka. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82540)
+
+Został jeszcze jeden kłopot. Gniazdo było na słupie z prądem. Sołtys zadzwoniła po strażaków, a potem wezwano energetyków, żeby wyłączyli prąd. Bocian wrócił do gniazda. W całym sołectwie były wtedy tylko dwa bocianie gniazda. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82540)
 
 ### Dzisiaj
 
@@ -676,7 +688,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 XII 2007** — Osiem pociągów dziennie w rozkładzie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
+**V 2008** — Koła gospodyń z gminy Człuchów świętują tu Zielone Świątki. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508)
+
 **VII 2008** — Gazeta: po kilku latach znowu bije dzwon, tym razem elektroniczny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
+
+**VIII 2008** — Gazeta pisze o bocianie, który zjadł sznurek. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82540)
 
 **26 II 2021** — Kościół w rejestrze zabytków, nr 1986. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
@@ -1334,6 +1350,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 147, nr 3741: piekarnia, „Bischofswalde, Biskupnica gm. Loza”, Karl Hanze. — Odczyt ze skanu · XII 2026
+
+157. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 V 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) · PL  
+   S. 11: „Zielone Świątki na wesoło”, zabawa kół gospodyń w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+158. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 VIII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82540) · PL  
+   S. 5: „Na ratunek młodemu bocianowi”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

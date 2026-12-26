@@ -228,6 +228,8 @@ W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela
 
 We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
 
+W marcu 1915 roku gazeta podała, że Biskupnica dostała 200 marek na nową sikawkę, czyli pompę do gaszenia pożarów. Dał je zakład ubezpieczeń od ognia z Gdańska. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_066_168944/page/n5) Czy sikawkę kupiono, nie wiemy.
+
 ### Pół marki na organy
 
 Na niedzielę 12 sierpnia 1894 roku, na trzecią po południu, zapowiedziano w Biskupnicy koncert kościelny. Zbierano na organy, które właśnie kupiono. Miał śpiewać miejscowy chór mieszany, a pomagać mu zespół puzonistów. Bilety po pół marki sprzedawał wcześniej nauczyciel Raatz. Po koncercie zapraszano do lasu na „chrześcijański festyn ludowy”. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) Ogłoszenie nie podaje powiatu, ale to nasza wieś. Nauczyciel Raatz dwa lata później prowadził kolejny koncert w tutejszym kościele. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
@@ -238,6 +240,12 @@ Ogłoszenie o koncercie w Bischofswalde i o festynie w lesie. [89](https://
 
 Czyje były organy, nie napisano. Najpewniej ewangelików. Czy stały już w nowym kościele, czy jeszcze w innym budynku, nie wiemy.
 
+### Spór o nauczyciela
+
+Wiosną 1896 roku rejencja, czyli urząd w Kwidzynie, dała nauczycielowi Lipinskiemu z Biskupnicy posadę w Schönfeld w powiecie chojnickim. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_092_257624/page/n1) Dziś ta wieś nazywa się Nieżychowice. [112](https://pl.wikipedia.org/wiki/Nie%C5%BCychowice) Patronem tamtej szkoły, czyli jej opiekunem, był dziedzic von Wolszlegier, poseł do parlamentu w Berlinie. Złożył sprzeciw u ministra. Uważał, że nauczyciel za słabo zna polski. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_092_257624/page/n1) [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_114_257677/page/n4)
+
+Niemiecka gazeta z Grudziądza dopisała, że do tej szkoły chodzi niewiele dzieci mówiących po polsku. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_092_257624/page/n1) Czy tak było, nie wiemy. W maju podała, że Lipinski mimo sprzeciwu dostał posadę. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_114_257677/page/n4) Co sam o tym myślał, nie napisała.
+
 ### Ból zęba
 
 W nocy na wtorek 4 sierpnia 1896 roku złodzieje włamali się do pokoju, w którym pan Z. prowadził pocztę. Otworzyli okiennicę, wcisnęli szybę i weszli do środka. Pieniądze leżały w szufladzie stołu wyłożonej blachą. Zabrali się do niej z piłą i dłutem. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_184_257747/page/n1)
@@ -247,6 +255,8 @@ Córkę pana Z. bolał ząb. Wstała po lekarstwo, które stało w sieni. Złod
 ### Kościół za mały na święto
 
 W niedzielę 30 sierpnia 1896 roku w kościele w Biskupnicy było święto Towarzystwa Gustawa Adolfa. Towarzystwo pomagało ubogim parafiom ewangelickim. [35](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Nauczyciel Raatz przygotował koncert. Przyszło tylu ludzi, że wielu stało na dworze. Potem w biskupnickim lasku grano i śpiewano, a przemawiali panowie Dickmann i Zollenkopf. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
+
+W niedzielę 21 lutego 1897 roku chór mieszany z Biskupnicy obchodził czwarte urodziny. Przyszło ponad dwieście osób. Nauczyciel Raatz wygłosił mowę i wzniósł okrzyk na cześć cesarza. Chór dużo śpiewał. Zagrano też dwie krótkie sztuki. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_047_264029/page/n2)
 
 ### Przysięga dla kuzyna
 
@@ -281,6 +291,26 @@ List opisuje Ericha Rosenhagena dokładnie. Miał 29 lat i urodził się w Tor
 List gończy za dziedzicem z Biskupnicy, po niemiecku Bischofswalde. W gazecie był to jeden wysoki słupek, tutaj podzieliliśmy go na dwie części. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
 
 Zarzucano mu „strafbarer Eigennutz”, czyli karalną chęć zysku. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3) Tak nazywał się cały rozdział kodeksu. Były w nim bardzo różne przestępstwa: hazard, kłusownictwo, a także ukrywanie majątku, żeby nie dostali go wierzyciele. [104](https://de.wikisource.org/wiki/Strafgesetzbuch_f%C3%BCr_das_Deutsche_Reich_(1871)) Licytacja była blisko, więc może chodziło właśnie o to ostatnie. List gończy tego nie wyjaśnia. Czy Rosenhagena znaleziono, nie wiemy.
+
+W listopadzie 1913 roku gazeta napisała też o majątku Gnuschkego w Biskupnicy. Miał około 300 mórg, czyli około 75 hektarów. Kupiec ze Złotowa zapłacił 180 000 marek i chciał podzielić ziemię na kawałki. [114](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
+
+### Ślady stóp
+
+6 kwietnia 1915 roku z [obozu jenieckiego w Czarnem](https://adamzorib.github.io/czarne/miasto/#pierwsza) uciekli rosyjscy żołnierze. Później mówili, że szukali pracy na wsi. Po drodze znaleźli martwego kota i go zjedli. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_124_169006/page/n6)
+
+W nocy z zagrody gospodarza Zepkego w Biskupnicy zginęły owca, kogut i dwie kury. Rano Zepke poszedł z kilkoma ludźmi po śladach stóp. W lesie znaleźli jeńców, którzy piekli mięso na ognisku. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_124_169006/page/n6)
+
+Wcześniejsza wiadomość, z 9 kwietnia, dotyczy najpewniej tej samej sprawy, ale liczby są w niej inne. Według niej pod Bischofswalde złapano pięciu jeńców. Gotowali barana, pięć kur i ziemniaki. Ludzie ze wsi mieli broń, a prowadził ich sołtys. Odprowadzili jeńców do Czarnego. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_086_168966/page/n5) Dlaczego liczby się różnią, nie wiemy.
+
+![„Fünf Russen”](assets/u_jency1915.webp)
+
+Po polsku: pięciu Rosjan. Wiadomość z 9 kwietnia o schwytaniu jeńców. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_086_168966/page/n5)
+
+Żadna z tych wiadomości nie podaje powiatu. Nasza Biskupnica leży niedaleko Czarnego, a jeńców odprowadzono z powrotem do obozu. Dlatego to najpewniej nasza wieś.
+
+Pod koniec maja gazeta opisała rozprawę przed sądem wojskowym w Toruniu. Stanęło przed nim czterech jeńców. Mówili, że kradli inni rosyjscy żołnierze, a oni znaleźli tylko resztki mięsa. Sąd im nie uwierzył. Oskarżyciel chciał czterech miesięcy więzienia. Każdy dostał cztery tygodnie. Uklękli, złożyli ręce i prosili o łaskę. Potem wszyscy zapowiedzieli odwołanie. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_124_169006/page/n6)
+
+Gazeta drwiła z tych ludzi, nawet z tego, że zjedli kota. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_124_169006/page/n6) Czy byli głodni, nie napisała. Jak skończyło się odwołanie, nie wiemy.
 
 ### Listy strat
 
@@ -460,9 +490,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 II 1896** — Pożar wielkiej stodoły. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up)
 
+**V 1896** — Gazeta: nauczyciel Lipinski dostał posadę w Schönfeld, dziś Nieżychowicach. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_114_257677/page/n4)
+
 **4 VIII 1896** — Nieudane włamanie na pocztę. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_184_257747/page/n1)
 
 **30 VIII 1896** — Święto w kościele, który nie mieści wszystkich gości. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
+
+**21 II 1897** — Czwarte urodziny chóru. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_047_264029/page/n2)
 
 **XI 1898** — Wyrok za fałszywą przysięgę. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
 
@@ -480,9 +514,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 IX 1912** — Manewry. Huzarów prowadzi następca tronu. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
 
+**XI 1913** — Gazeta: Gnuschke sprzedał majątek. Ziemia ma być podzielona. [114](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
+
 **27 XI 1913** — List gończy za właścicielem majątku. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
 
 **1914–1919** — Listy strat z wojny. Przy 30 nazwiskach słowo „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
+
+**IV 1915** — Gazeta: koło wsi, najpewniej naszej, złapano zbiegłych jeńców z obozu w Czarnem. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_086_168966/page/n5)
 
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
@@ -1031,6 +1069,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 9: Bischofswalde, oba wyznania („par.”), trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+110. [„Der Gesellige”, Grudziądz, nr 92, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_092_257624/page/n1) · DE  
+   Wiadomość z powiatu chojnickiego z 17 kwietnia: spór o nauczyciela „Lippinski aus Bischofswalde, Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 114, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_114_257677/page/n4) · DE  
+   Wiadomość z powiatu chojnickiego z 12 maja: nauczyciel „Lipinski aus Bischofswalde, Kreis Schlochau” powołany do szkoły w Schönfeld — Odczyt ze skanu · XII 2026
+
+112. [Wikipedia, hasło „Nieżychowice”](https://pl.wikipedia.org/wiki/Nie%C5%BCychowice) · PL  
+   Do 1950 roku Szenfeld, po niemiecku Schönfeld. Tu urodził się Antoni Wolszlegier, poseł do parlamentu w Berlinie. — Opracowanie wtórne · odczyt XII 2026
+
+113. [„Der Gesellige”, Grudziądz, nr 47, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_047_264029/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 23 lutego: czwarta rocznica chóru w Bischofswalde — Odczyt ze skanu · XII 2026
+
+114. [„Die Presse”, Toruń, nr 269, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) · DE  
+   Wiadomość z powiatu człuchowskiego z 13 listopada: „Gutsbesitzer Gnuschke in Bischofswalde” sprzedaje majątek — Odczyt ze skanu · XII 2026
+
+115. [„Die Presse”, Toruń, nr 66, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_066_168944/page/n5) · DE  
+   Wiadomość z Torunia z 18 marca: dopłata do nowej sikawki dla „Bischofswalde, Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+116. [„Die Presse”, Toruń, nr 86, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_086_168966/page/n5) · DE  
+   Wiadomość z Czarnego z 9 kwietnia: pięciu zbiegłych jeńców schwytano koło Bischofswalde. Powiatu nie podano — Odczyt ze skanu · XII 2026
+
+117. [„Die Presse”, Toruń, nr 124, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_124_169006/page/n6) · DE  
+   Wiadomość z Torunia z 29 maja: rozprawa czterech jeńców przed sądem wojskowym za kradzież u gospodarza Zepkego w Bischofswalde. Powiatu nie podano — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

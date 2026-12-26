@@ -64,7 +64,7 @@ W przywileju z 1357 roku włók było sto. Dlaczego rejestr zna tylko sześć
 
 ### Zasadzka z 1612 roku
 
-Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, [Barkowa](https://adamzorib.github.io/barkowo/), Chrząstowa, [Uniechowa](https://adamzorib.github.io/uniechow/), Strzeczony i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
+Na stronie gminy Czarne można przeczytać o wydarzeniu z czerwca 1612 roku. Żołnierze pułkownika Denhoffa mieli rabować okoliczne wsie. Chłopi z Bińcza, Barkowa, Chrząstowa, [Uniechowa](https://adamzorib.github.io/uniechow/), Strzeczony i Biskupnicy zaczaili się na nich z kosami i widłami koło młyna nad Kamionką. Zginęło podobno trzydziestu trzech żołnierzy i markietanka. Strona nie podaje źródła. Zapisu z tamtych lat na razie nie znaleźliśmy. [12](https://czarne.pl/solectwo-bincze.html)
 
 Kalendarz powiatu wałeckiego na 1936 rok wydrukował o tym opowiadanie. Biskupnicy w nim nie ma. Są tylko Barkowo, Uniechów, Chrząstowo i Strzeczona. [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61) To literatura, nie dowód, ale widać, że listę wsi podawano różnie.
 
@@ -188,7 +188,7 @@ Nr 7: 2711 hektarów, 112 domów, 944 mieszkańców. [27](https://www.digitale-s
 
 Dziesięć lat później jest o sto jeden osób mniej: 843 mieszkańców. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-W 1892 roku badacz Kaszub Stefan Ramułt zaliczył do Kaszubów dziesięcioro mieszkańców. [33](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1905 roku po polsku mówiło siedmioro katolików, w 1910 roku dwie osoby. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Spis z 1905 roku wymienia też osady należące do wsi. Przy stacji stał jeden dom z pięcioma osobami. W Dunkershofie w trzech domach mieszkało 28 osób. Dalej, w stronę [Krępska](https://adamzorib.github.io/krepsk/), leżał samotny dom Hasselriege. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+W 1892 roku badacz Kaszub Stefan Ramułt zaliczył do Kaszubów dziesięcioro mieszkańców. [33](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1905 roku po polsku mówiło siedmioro katolików, w 1910 roku dwie osoby. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Spis z 1905 roku wymienia też osady należące do wsi. Przy stacji stał jeden dom z pięcioma osobami. W Dunkershofie w trzech domach mieszkało 28 osób. Dalej, w stronę Krępska, leżał samotny dom Hasselriege. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
 
 ![Spis z 1905 roku](assets/g1905.webp)
 
@@ -442,9 +442,23 @@ Na początku 1986 roku powstało we wsi 28. w gminie koło Związku Młodzież
 
 W grudniu 2000 roku wieś miała 354 mieszkańców. „Można powiedzieć, że Biskupnica to starzejąca się wieś”, mówiła sołtys. Były tu szkoła, dwa sklepy i kościół. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) W 2001 roku urząd badał, czy ścieki z gorzelni szkodzą okolicy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616) Najstarsza kobieta na Dniu Seniora w styczniu 2007 roku miała sto jeden lat. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82037)
 
+### Urna w szkole
+
+Od września 2000 roku czwarta klasa z Biskupnicy dojeżdżała do szkoły w [Stołcznie](https://adamzorib.github.io/stolczno/). Do Biskupnicy przywożono za to zerówkę z [Krępska](https://adamzorib.github.io/krepsk/). [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933)
+
+Dwa lata później w Biskupnicy były już tylko klasy od pierwszej do trzeciej. W listopadzie 2002 roku gazeta opisała, jak dzieci wybierały swój samorząd. Było to niedługo po wyborach do rad gmin. Były plakaty, karty do głosowania i komisja. Urnę zrobiły same. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67438)
+
+W listopadzie 2003 roku otwarto w szkole salę komputerową. Kosztowała około 20 tysięcy złotych. Od razu zaczął się w niej kurs dla dorosłych. Zapisało się pięćdziesiąt osób. Dyrektor szkoły w Stołcznie, której filią była Biskupnica, mówił, że poprosili o to sami rodzice. Chcieli dorównać dzieciom. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592)
+
 ### Na maturę rowerem
 
 W maju 2004 roku pociągi zawieszono. Maturzyści z Biskupnicy pojechali na egzamin do Człuchowa rowerami, w garniturach. Linię Chojnice – Szczecinek chciano wtedy zlikwidować. [70](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3) Przetrwała. Od 9 grudnia 2007 roku zatrzymywało się tu osiem pociągów dziennie, po cztery w każdą stronę. Z Człuchowa można było wtedy dojechać bez przesiadki do Słupska. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+### Siedemnaście potraw z warzyw
+
+We wrześniu 2005 roku gazeta opisała dożynki całej gminy. Odbyły się na boisku w Biskupnicy. Koła gospodyń przywiozły siedemnaście potraw z warzyw, po jednej z każdej wsi. Komisja wyróżniła faszerowaną kapustę z Jęcznik. W konkursie na wieniec wygrali gospodarze. Ich wieniec miał kształt zaprzęgu. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
+W tłusty czwartek 2009 roku gospodynie z Biskupnicy i [Ględowa](https://adamzorib.github.io/gledowo/) upiekły pączki i faworki. Zaniosły je chorym w hospicjum w Człuchowie. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) Wiosną 2010 roku koła z Biskupnicy, [Barkowa](https://adamzorib.github.io/barkowo/) i [Chrząstowa](https://adamzorib.github.io/chrzastowo/) przygotowały tam wielkanocne śniadanie. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
 ### Dzwon Ulryka
 
@@ -452,9 +466,17 @@ W maju 2008 roku mieszkańcy spotykali się co tydzień i układali plan dla 
 
 Brzmi to jak legenda. A jednak w księdze wydatków Ulryka naprawdę jest grzywna na dzwon do Biskupnicy z początku 1409 roku. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) Czy to ten sam dzwon? Spis zabytków datuje starszy z dwóch dzwonów na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf) To pasuje, ale niczego jeszcze nie dowodzi. O tym, który pękł, mówiono w 2008 roku, że jest z szesnastego wieku. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) Byłby to więc ten młodszy. Rozstrzygnąć mógłby napis albo badanie odlewu.
 
+### Trzeci dzwon
+
+W lipcu 2008 roku gazeta napisała, że w Biskupnicy znowu bije dzwon. Przez kilka lat było cicho. Jeden stary dzwon nie działał od dawna, drugi pękł. „Jak papież umarł to nawet nie było jak zadzwonić”, wspominała sołtys. Pomogła wtedy syrena przy remizie. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
+
+Nowy dzwon jest elektroniczny i kosztował sześć tysięcy złotych. Dołożyły się firmy, gmina i mieszkańcy. W lipcu mieli zebraną połowę. Stare dzwony zostały w drewnianej dzwonnicy. Konserwator powiedział, że nie można ich przetopić ani naprawić. Można je tylko zdjąć i pokazywać. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
+
+Skąd są stare dzwony? Proboszcz powiedział, że konserwatorzy łączą starszy z czasami, kiedy komturem w Człuchowie miał być Konrad von Jungingen. Zaraz dodał, że oba są „prawdopodobnie z XVI wieku”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535) To się nie zgadza. Konrad był wielkim mistrzem zakonu i umarł w 1407 roku. Po nim rządził jego młodszy brat Ulryk. [139](https://en.wikipedia.org/wiki/Konrad_von_Jungingen) Rok później gazeta pisała już o Ulryku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Spis zabytków datuje starszy dzwon na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf)
+
 ### Dzisiaj
 
-W maju 2006 roku gazeta opisała zawody strażaków z całej gminy. Odbyły się w Biskupnicy. Wystartowało dwanaście drużyn, razem 83 osoby. Wśród mężczyzn wygrała [Polnica](https://adamzorib.github.io/polnica/), wśród kobiet [Mosiny](https://adamzorib.github.io/mosiny/). [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) W październiku gmina podała, że zbudowała w Biskupnicy nową remizę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
+W maju 2006 roku gazeta opisała zawody strażaków z całej gminy. Odbyły się w Biskupnicy. Wystartowało dwanaście drużyn, razem 83 osoby. Wśród mężczyzn wygrała [Polnica](https://adamzorib.github.io/polnica/), wśród kobiet [Mosiny](https://adamzorib.github.io/mosiny/). [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) W październiku gmina podała, że zbudowała w Biskupnicy nową remizę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) W styczniu 2007 roku gazeta pisała, że tutejsi strażacy dostali wóz, którym jeździła dotąd straż w Mosinach. Jego historię opowiada [kronika Mosin](https://adamzorib.github.io/mosiny/#woz2004). Podwozie dało wojsko. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034) W 2009 roku przybył nowy, lekki samochód za 166 tysięcy złotych. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
 W 2009 roku gmina wyróżniła miejscowy klub sportowy Pionier. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W 2021 roku wieś miała 308 mieszkańców. [76](https://www.polskawliczbach.pl/wies_Biskupnica) 26 lutego 2021 roku granitowy kościół wpisano do rejestru zabytków. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Na cmentarzu przy torach były w 1992 roku fundamenty muru i około osiemdziesięciu mogił. Najstarszy zachowany krzyż miał datę 1872. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html) Jeśli masz zdjęcie starego kościoła, świadectwo z tutejszej szkoły albo pamiętasz, kto był w wagonie z Bojanowa, ta kronika na to czeka.
 
@@ -612,11 +634,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2000** — Wyremontowana szkoła i wygrany turniej wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
+**XI 2002** — Gazeta opisuje wybory w szkole. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67438)
+
 **V 2004** — Maturzyści jadą na egzamin rowerami. [70](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3)
+
+**IX 2005** — Gazeta opisuje dożynki gminy Człuchów na boisku w Biskupnicy. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
 
 **V 2006** — Gazeta opisuje gminne zawody strażaków. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584)
 
 **9 XII 2007** — Osiem pociągów dziennie w rozkładzie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+**VII 2008** — Gazeta: po kilku latach znowu bije dzwon, tym razem elektroniczny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
 **26 II 2021** — Kościół w rejestrze zabytków, nr 1986. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
@@ -1199,6 +1227,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [„Der Gesellige”, Grudziądz, nr 247, 22 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) · DE  
    Posiedzenie powiatowego towarzystwa rolniczego: maszyny do czyszczenia zboża, wagi do bydła, stacje knurów. Dnia posiedzenia gazeta nie podaje — Odczyt ze skanu · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 X 2000, nr 40 (101)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933) · PL  
+   S. 8: zmiany w szkołach gminy Człuchów. W kopii tekstu brakuje polskich liter. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XI 2002, nr 47 (212)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67438) · PL  
+   S. 9: „Sprawdzian samorządności”, wybory w szkole w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 XI 2003, nr 47 (269)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74592) · PL  
+   S. 4: „Dorośli dorównają dzieciom”, sala komputerowa w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) · PL  
+   S. 8: „Święto z chlebem”, dożynki gminy Człuchów w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 I 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034) · PL  
+   S. 8: „Pożyteczne prezenty na czterech kołach”, wóz z Mosin dla straży w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) · PL  
+   S. 3: nowy lekki samochód straży w Biskupnicy, 166 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535) · PL  
+   S. 13: Rozalia Zając, „Dwa wiszą, trzeci dzwoni”. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Wikipedia, „Konrad von Jungingen”](https://en.wikipedia.org/wiki/Konrad_von_Jungingen) · ANG  
+   Wielki mistrz 1393–1407, zmarł 30 marca 1407 roku. Wcześniej komtur w Ostródzie i skarbnik w Malborku. Następcą był młodszy brat Ulryk. — Opracowanie wtórne · odczyt XII 2026
+
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) · PL  
+   S. 5: pączki z Biskupnicy i Ględowa dla hospicjum w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
+   S. 2: wielkanocne śniadanie w hospicjum, przygotowane przez koła gospodyń. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

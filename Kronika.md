@@ -174,7 +174,7 @@ Linia z Chojnic do Szczecinka przecięła pola tuż za wsią. Od 15 września 1
 
 Obwieszczenie nr 1074. Od 15 września można kupić bilety drugiej, trzeciej i czwartej klasy do Chojnic, Człuchowa, Bińcza, Czarnego i Szczecinka. [26](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
 
-Po otwarciu kolei w 1878 roku poszło szybko. We wsi działała poczta, a 20 września 1886 roku dostała telegraf. [28](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) W 1898 roku można było stąd zadzwonić do sąsiednich wsi i do Człuchowa. Trzy minuty kosztowały 25 fenigów. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) Biskupnica miała też własny urząd stanu cywilnego i była siedzibą okręgu urzędowego, do którego należało Chrząstowo. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Mapa sztabowa pokazuje już przystanek, a pod nim Dunkershof. [45](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Po otwarciu kolei w 1878 roku poszło szybko. We wsi działała poczta, a 20 września 1886 roku dostała telegraf. [28](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489) W 1898 roku można było stąd zadzwonić do sąsiednich wsi i do Człuchowa. Trzy minuty kosztowały 25 fenigów. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) Przystanek długo obsługiwał tylko podróżnych i ich bagaż. Dyrekcja kolei ogłosiła, że od 15 stycznia 1903 roku będzie przyjmował także drobne przesyłki. Materiałów wybuchowych nadawać nie było wolno. Tego dnia miał też dostać pełną nazwę: „Bischofswalde i. Westpr.”, czyli w Prusach Zachodnich. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BPB3R5I3ALYDG5BUGZQ3FOJ34NWTVD52?issuepage=28) Biskupnica miała też własny urząd stanu cywilnego i była siedzibą okręgu urzędowego, do którego należało Chrząstowo. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Mapa sztabowa pokazuje już przystanek, a pod nim Dunkershof. [45](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![Wieś, kolej i Dunkershof](assets/kdr1874.webp)
 
@@ -226,17 +226,21 @@ Pięć lat później w reklamie tych samych pigułek był podobny list [nauczyc
 
 18 lipca 1889 roku zamieszkał we wsi Max Grütter, nauczyciel z Luschkowka. Pruskie Towarzystwo Botaniczne wysłało go w czasie ferii, żeby zbadał rośliny powiatu. Chodził stąd do lasów pod Lindenbergiem, do prywatnego lasu w Bińczu i do małego lasu biskupnickiego. Dwa razy wybrał się pod Debrzno. Zapisał też nazwę wielkiego torfowiska na zachód od wsi: Düster-Bruch. Pogody nie miał. Od połowy lipca prawie bez przerwy padało. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [32](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
 
-### Waga dla bydła
-
-Jesienią 1890 roku powiatowe towarzystwo rolnicze postanowiło kupić dla Biskupnicy wagę do ważenia bydła. Miała być gotowa na wiosnę. Drugą taką wagę chciano postawić przy rzeźni w [Człuchowie](https://adamzorib.github.io/czluchow/). [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Czy waga w Biskupnicy stanęła, nie wiemy.
-
 ### Petycja i wybory
+
+Przed wyborami w 1876 roku katolicka gazeta wydrukowała skargę. Mieszkańcy [Dębnicy](https://adamzorib.github.io/debnica/) i Jaromierza mieli iść głosować aż do Biskupnicy. To półtorej mili, czyli około jedenastu kilometrów. Autor skargi uważał, że te dwie wsie mogły głosować razem, na miejscu. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
 
 W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i Barkowa wysłał do Berlina petycję. Prosili o zniesienie ustawy, która wygnała z Niemiec jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
 
 Na początku kwietnia 1891 roku gazeta opisała zebranie rolników z powiatu. Hoffmann z Biskupnicy skarżył się, że młodzi, nieżonaci ludzie idą do pracy przy budowie kolei, a na polach brakuje rąk. Zebranie prowadził starosta Kersten. Odpowiedział, że trudno temu zaradzić, ale spróbuje napisać do dyrekcji kolei. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) O którą budowę chodziło, nie wiemy.
 
 Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+### Waga dla bydła
+
+24 stycznia 1889 roku towarzystwo rolnicze z Człuchowa podzieliło rolników na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Biskupnicę połączono z [Chrząstowem](https://adamzorib.github.io/chrzastowo/). Przewodniczył W. Hoffmann z Biskupnicy. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+Jesienią 1890 roku powiatowe towarzystwo rolnicze postanowiło kupić dla Biskupnicy wagę do ważenia bydła. Miała być gotowa na wiosnę. Drugą taką wagę chciano postawić przy rzeźni w [Człuchowie](https://adamzorib.github.io/czluchow/). [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Czy waga w Biskupnicy stanęła, nie wiemy.
 
 ### Diabeł z zapałki
 
@@ -370,11 +374,13 @@ Albert Parduhn był ranny na listach z maja i z grudnia 1918 roku. W kwietn
 
 ## 1918–1945 · Wspólna szkoła i mur przy torach
 
-Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami, niedaleko od wsi.
+Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami.
 
 ### Kolej, której nie dokończono
 
-Od lat planowano nową linię: z Biskupnicy przez Debrzno do Lipki, wtedy Linde. Miała poprawić dojazd w dwóch powiatach, człuchowskim i złotowskim. W 1919 roku wytyczono ją w terenie, ale na budowę zabrakło pieniędzy. W sierpniu 1926 roku gazeta pisała, że plan wraca. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337251) Nigdy jej nie zbudowano.
+Od lat planowano nową linię: z Biskupnicy przez Debrzno do Lipki, wtedy Linde. Miała poprawić dojazd w dwóch powiatach, człuchowskim i złotowskim. W 1919 roku wytyczono ją w terenie, ale na budowę zabrakło pieniędzy. W sierpniu 1926 roku gazeta pisała, że plan wraca. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337251) W grudniu 1929 roku o szybką budowę upominała się gazeta z Haan w Nadrenii. Pisała, że przewóz zboża i ziemniaków do dalekiej stacji, po rozmokłych drogach, kosztuje więcej, niż da się na nich zarobić. Nie chodziło jej tylko o rolników. W sąsiednim powiecie złotowskim chciała osadzić niemieckich chłopów, żeby Polacy byli tam w mniejszości. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6VA26IWRJNX4NDS7Y6YAXWFS2ULC6XH?issuepage=8) Linii nigdy nie zbudowano.
+
+Był też drugi pomysł. Od 1912 roku starano się o kolej z Jastrowia przez [Lędyczek](https://adamzorib.github.io/ledyczek/) do Biskupnicy. W listopadzie 1930 roku posłowie w Berlinie chcieli sprawdzić, czy taki tor się opłaci. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) W lutym 1931 roku pruski sejm poprosił rząd, żeby zbadał, czy nie jest pilnie potrzebny. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) Co rząd odpowiedział, nie wiemy.
 
 ### Sobota, 25 września 1926 roku
 
@@ -448,7 +454,11 @@ Wychowała sześcioro dzieci. Broniła rolnika przed mandatem za osty w zbożu,
 
 ### Ostatnie piece kaflowe
 
-Na początku 1986 roku powstało we wsi 28. w gminie koło Związku Młodzieży Wiejskiej. Piętnastu członków chciało wyremontować świetlicę i zbudować przystanek autobusowy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3574) We wrześniu 2000 roku dzieci wróciły do wyremontowanej szkoły. Remont kosztował 120 tysięcy złotych, a kaloryfery zastąpiły piece. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) W tym samym miesiącu Biskupnica wygrała turniej wsi na jubileuszu Chrząstowa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
+Na początku 1986 roku powstało we wsi 28. w gminie koło Związku Młodzieży Wiejskiej. Piętnastu członków chciało wyremontować świetlicę i zbudować przystanek autobusowy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3574)
+
+Gorzelnia w Biskupnicy należała do PGR-u [Wyczechy](https://adamzorib.github.io/wyczechy/), czyli do państwowego gospodarstwa. Od lat wozili tu ziemniaki także rolnicy z [Krępska](https://adamzorib.github.io/krepsk/), [Kołdowa](https://adamzorib.github.io/koldowo/) i [Stołczna](https://adamzorib.github.io/stolczno/). Kto przywiózł wcześniej, dostawał więcej. Jesienią 1988 roku stało się odwrotnie. W dwa tygodnie cena wzrosła o połowę i więcej dostali ci, którzy zwlekali. W styczniu 1989 roku rolnicy poskarżyli się w gazecie. Niektórzy mówili, że stracili po dwieście, trzysta tysięcy złotych i więcej. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+
+We wrześniu 2000 roku dzieci wróciły do wyremontowanej szkoły. Remont kosztował 120 tysięcy złotych, a kaloryfery zastąpiły piece. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) W tym samym miesiącu Biskupnica wygrała turniej wsi na jubileuszu Chrząstowa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
 W grudniu 2000 roku wieś miała 354 mieszkańców. „Można powiedzieć, że Biskupnica to starzejąca się wieś”, mówiła sołtys. Były tu szkoła, dwa sklepy i kościół. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) W 2001 roku urząd badał, czy ścieki z gorzelni szkodzą okolicy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616) Najstarsza kobieta na Dniu Seniora w styczniu 2007 roku miała sto jeden lat. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82037)
 
@@ -528,7 +538,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1818** — 282 mieszkańców i 43 domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
-**1823** — Szkoła w Biskupnicy zamawia kronikę wydaną w Królewcu. [88](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+**1823** — Wiejska szkoła, najpewniej z Biskupnicy, zamawia kronikę wydaną w Królewcu. [88](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **29 VII 1844** — Koniec zamknięcia wsi z powodu świerzbu owiec. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
 
@@ -592,6 +602,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 VII 1901** — Umiera Gustav Janke, nauczyciel z Tczewa. [78](https://archive.org/details/kpbc.umk.pl.dirschau_programm_1902_330_002_217556)
 
+**15 I 1903** — Zapowiedziany początek przyjmowania przesyłek na przystanku. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BPB3R5I3ALYDG5BUGZQ3FOJ34NWTVD52?issuepage=28)
+
 **V 1903** — Gazeta antysemitów pisze o zebraniu jej wydawcy we wsi. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3)
 
 **1 XII 1905** — Spis: 788 mieszkańców. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
@@ -625,6 +637,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
 **1 V 1927** — 105 dzieci w czterech klasach. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**XII 1929** — Gazeta z Nadrenii domaga się kolei Lipka–Debrzno–Biskupnica. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6VA26IWRJNX4NDS7Y6YAXWFS2ULC6XH?issuepage=8)
 
 **5 II 1935** — Wspólna gorzelnia Biskupnicy i Chrząstowa w rejestrze. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
 
@@ -1296,6 +1310,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [Deutscher Reichsanzeiger, 17 XI 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZARTRZYYCGT2QK2X56CGAO4H5Z7VAO?issuepage=19) · DE  
    S. 19: nowy statut spółdzielni od prądu i maszyn z 25 kwietnia. — Odczyt ze skanu · XII 2026
+
+149. [Gladbacher Volkszeitung, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
+   S. 1: skarga na okręgi wyborcze w powiecie. Gazeta katolicka. — Odczyt ze skanu · XII 2026
+
+150. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w ostatnim Chrząstowo i Biskupnica. — Odczyt ze skanu · XII 2026
+
+151. [Deutscher Reichsanzeiger, 3 I 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BPB3R5I3ALYDG5BUGZQ3FOJ34NWTVD52?issuepage=28) · DE  
+   S. 28: obwieszczenie dyrekcji kolei w Gdańsku z 24 grudnia 1902 roku o przystanku Bischofswalde. — Odczyt ze skanu · XII 2026
+
+152. [Haaner Zeitung, 24 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U6VA26IWRJNX4NDS7Y6YAXWFS2ULC6XH?issuepage=8) · DE  
+   S. 8, artykuł o biedzie w powiatach przy granicy: żądanie budowy kolei Linde–Pr. Friedland–Bischofswalde. — Odczyt ze skanu · XII 2026
+
+153. [Bonner Zeitung, 11 XI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) · DE  
+   S. 6: komisja komunikacji pruskiego sejmu, 10 XI 1930. Wniosek, żeby sprawdzić, czy opłaca się kolej Jastrow–Landeck–Bischofswalde, o którą starano się od 1912 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [Deutscher Reichsanzeiger, 27 II 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) · DE  
+   S. 9: pruski sejm prosi rząd, żeby sprawdził, czy kolej Jastrow–Landeck–Bischofswalde nie jest potrzebna i pilna. — Odczyt ze skanu · XII 2026
+
+155. [Głos Pomorza, styczeń 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) · PL  
+   Spór rolników z Krępska, Kołdowa i Stołczna z PGR-em Wyczechy o cenę ziemniaków dla gorzelni w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

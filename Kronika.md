@@ -126,7 +126,7 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [88](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
-### Nauczyciel Kaun
+### Chore owce, pożar i nauczyciel Kaun
 
 W 1818 roku wieś miała 282 mieszkańców i 43 dymy, czyli domy. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Latem 1844 roku władze zamknęły ją na miesiąc, bo owce chorowały na świerzb. 29 lipca zakaz zniesiono. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570) W 1847 roku spłonął dom Christopha Schultego. Przyznano mu 245 talarów odszkodowania. [146](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4)
 
@@ -136,17 +136,17 @@ W połowie wieku uczył tu nauczyciel Kaun. Jego nazwisko odlano na dwóch żel
 
 Po uwłaszczeniu ziemię można było kupić, obciążyć długiem i stracić. W 1852 roku sąd wystawił na sprzedaż gospodarstwo Ottona Dunkera i jego żony. Licytację wyznaczono na 22 grudnia, dwa dni przed Wigilią. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98) Nazwisko zostało w okolicy. Majątek na południowy zachód od stacji nazywał się do 1945 roku Dunkershof, czyli „dwór Dunkera”. Czy założył go właśnie Otto, nie wiemy.
 
-Trzy lata później oba gospodarstwa Dunkera, numer 65 i 66, należały do Adolpha Hugona von Zameckiego. Znów miały iść pod młotek, 14 lutego 1856 roku. Ziemię i dochód z bydła wyceniono na 15 350 talarów i 20 srebrnych groszy, a budynki na 2200 talarów. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZPH7SLUQKD4DLIV5HAMNM2OIYAOJLRKS?issuepage=6) W kwietniu 1858 roku Aron Meyer z Człuchowa wezwał przez gazetę dawnego właściciela, żeby podał swój adres. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WV5DMCSOKBZ5IPRZOTR6EMBLTRYDOXQF?issuepage=8) Czego od niego chciał, nie napisał.
-
 ![Gospodarstwo na licytacji](assets/licyt1852.webp)
 
 Gospodarstwo Ottona Dunkera i jego żony, numery 65 i 66. Szacunek: 6858 talarów i 25 srebrnych groszy. Termin: 22 grudnia o jedenastej. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
+
+Trzy lata później oba gospodarstwa Dunkera, numer 65 i 66, należały do Adolpha Hugona von Zameckiego. Znów miały iść pod młotek, 14 lutego 1856 roku. Ziemię i dochód z bydła wyceniono na 15 350 talarów i 20 srebrnych groszy, a budynki na 2200 talarów. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZPH7SLUQKD4DLIV5HAMNM2OIYAOJLRKS?issuepage=6) W kwietniu 1858 roku Aron Meyer z Człuchowa wezwał przez gazetę dawnego właściciela, żeby podał swój adres. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WV5DMCSOKBZ5IPRZOTR6EMBLTRYDOXQF?issuepage=8) Czego od niego chciał, nie napisał.
 
 W 1868 roku pod młotek szło gospodarstwo Friedricha Holtza. Miało 859 mórg, ponad dwieście hektarów, i było warte prawie dwadzieścia tysięcy talarów. [23](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584)
 
 Trzecie nazwisko należy do właściciela majątku. W 1874 roku Rohrbeck był naczelnikiem okręgu urzędowego Biskupnica. [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1890 roku urząd objął gospodarz Theodor Zander. [30](https://www.digitale-sammlungen.de/de/view/bsb11575916?page=397) Był wtedy także sołtysem. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_242_232283/page/n4)
 
-Rohrbeck był tu już kilka lat wcześniej. Zimą z 1869 na 1870 rok J. Rohrbeck, właściciel majątku w Biskupnicy, zapisał się na 200 talarów udziałów w kolei z Węgorzyna do Chojnic. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) To najpewniej ten sam człowiek. Czy zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej jednak powstała. Od 15 września 1878 roku można było wsiąść do pociągu tuż za wsią. [26](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
+Rohrbeck miał tu majątek już przed 1874 rokiem. Zimą z 1869 na 1870 rok J. Rohrbeck, właściciel majątku w Biskupnicy, zapisał się na 200 talarów udziałów w kolei z Węgorzyna do Chojnic. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) To najpewniej ten sam człowiek. Czy zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej jednak powstała i od 1878 roku woziła stąd podróżnych. [26](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
 
 ### Poległ pod Soor
 
@@ -158,11 +158,13 @@ Niecałe pięć lat później Prusy biły się z Francją. 4 lutego 1871 roku,
 
 „Zabity. Udo zgruchotane, strzał przez szyję”. Gazeta rządowa z 16 lipca 1866 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19)
 
-W grudniu 1867 roku wieś miała 824 mieszkańców, a cztery lata później 834. W 1871 roku stało tu 105 domów. Żyło w nich 643 ewangelików, 168 katolików i 23 Żydów. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Listy szły przez Barkowo. Dzieci miały szkołę na miejscu. [24](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) Była to szkoła ewangelicka, ale według spisu z 1866 roku chodziło do niej 41 dzieci katolickich. [25](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=116)
-
 ### Pastwisko w lesie
 
 W 1867 roku urzędnik z Człuchowa prowadził sprawę o prawo wypasu w królewskim lesie. Miało je kilka wsi, także Biskupnica. Urząd chciał je ograniczyć i spłacić. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) Więcej pisze o tym [kronika Dębnicy](https://adamzorib.github.io/debnica/).
+
+### Osiemset mieszkańców
+
+W grudniu 1867 roku wieś miała 824 mieszkańców, a cztery lata później 834. W 1871 roku stało tu 105 domów. Żyło w nich 643 ewangelików, 168 katolików i 23 Żydów. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Listy szły przez Barkowo. Dzieci miały szkołę na miejscu. [24](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) Była to szkoła ewangelicka, ale według spisu z 1866 roku chodziło do niej 41 dzieci katolickich. [25](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=116)
 
 ## 1871–1918 · Pociąg zatrzymuje się w Biskupnicy
 
@@ -232,15 +234,15 @@ Przed wyborami w 1876 roku katolicka gazeta wydrukowała skargę. Mieszkańcy 
 
 W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i Barkowa wysłał do Berlina petycję. Prosili o zniesienie ustawy, która wygnała z Niemiec jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
 
-Na początku kwietnia 1891 roku gazeta opisała zebranie rolników z powiatu. Hoffmann z Biskupnicy skarżył się, że młodzi, nieżonaci ludzie idą do pracy przy budowie kolei, a na polach brakuje rąk. Zebranie prowadził starosta Kersten. Odpowiedział, że trudno temu zaradzić, ale spróbuje napisać do dyrekcji kolei. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) O którą budowę chodziło, nie wiemy.
-
 Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
-### Waga dla bydła
+### Związek rolników i waga dla bydła
 
 24 stycznia 1889 roku towarzystwo rolnicze z Człuchowa podzieliło rolników na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Biskupnicę połączono z [Chrząstowem](https://adamzorib.github.io/chrzastowo/). Przewodniczył W. Hoffmann z Biskupnicy. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 Jesienią 1890 roku powiatowe towarzystwo rolnicze postanowiło kupić dla Biskupnicy wagę do ważenia bydła. Miała być gotowa na wiosnę. Drugą taką wagę chciano postawić przy rzeźni w [Człuchowie](https://adamzorib.github.io/czluchow/). [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Czy waga w Biskupnicy stanęła, nie wiemy.
+
+Na początku kwietnia 1891 roku gazeta opisała zebranie rolników z powiatu. Hoffmann z Biskupnicy skarżył się, że młodzi, nieżonaci ludzie idą do pracy przy budowie kolei, a na polach brakuje rąk. Zebranie prowadził starosta Kersten. Odpowiedział, że trudno temu zaradzić, ale spróbuje napisać do dyrekcji kolei. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) O którą budowę chodziło, nie wiemy.
 
 ### Diabeł z zapałki
 
@@ -252,13 +254,13 @@ Diabła nie było. Krause po cichu nabrał wcześniej do ust nafty. W paździer
 
 W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela. Ogień wybuchł w stajni i szybko przeszedł na dom. Spaliły się wszystkie owce, świnie i cielęta. Konie i krowy udało się wyprowadzić. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
 
-19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i Bińcza. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) Rok później gazeta wydrukowała bilans wiejskiej kasy pożyczkowej. Podpisał go Th. Zander. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) W listopadzie 1899 roku siodlarz August Balk podpisał umowę małżeńską z Marthą Fink z Człuchowa. Znamy ją, bo takie umowy ogłaszano w urzędowej gazecie. [42](https://archive.org/details/pbc.gda.pl.Nr_47_74535) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [46](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
-
-We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/) Pełnej listy poległych ze wsi jeszcze nie ułożyliśmy.
+19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i Bińcza. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [46](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
 
 W marcu 1915 roku gazeta podała, że Biskupnica dostała 200 marek na nową sikawkę, czyli pompę do gaszenia pożarów. Dał je zakład ubezpieczeń od ognia z Gdańska. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_066_168944/page/n5) Czy sikawkę kupiono, nie wiemy.
 
-Kasa pożyczkowa działała jeszcze w 1922 roku. W grudniu z zarządu odeszli karczmarz Karl Schewe i Eduard Gehrke z Marienhofu, dzisiejszych Kujanek. Zastąpili ich Erich Haeske z Biskupnicy i Hermann Gehrke z Marienhofu. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28)
+Wieś miała też kasę pożyczkową. W 1897 roku gazeta wydrukowała jej bilans. Podpisał go Th. Zander. [41](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_097_264461) Kasa działała jeszcze w 1922 roku. W grudniu z zarządu odeszli karczmarz Karl Schewe i Eduard Gehrke z Marienhofu, dzisiejszych Kujanek. Zastąpili ich Erich Haeske z Biskupnicy i Hermann Gehrke z Marienhofu. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28)
+
+W listopadzie 1899 roku siodlarz August Balk podpisał umowę małżeńską z Marthą Fink z Człuchowa. Znamy ją, bo takie umowy ogłaszano w urzędowej gazecie. [42](https://archive.org/details/pbc.gda.pl.Nr_47_74535)
 
 ### Pół marki na organy
 
@@ -306,13 +308,11 @@ Wiosną 1903 roku, przed wyborami do parlamentu, zebranie w Biskupnicy miał W
 
 Bruhn wydawał w Berlinie „Staatsbürger-Zeitung”, gazetę antysemitów. Po zabójstwie ucznia w Chojnicach w 1900 roku pisała, że zrobili to Żydzi. To było kłamstwo. Po artykułach w niej i w innych gazetach w Chojnicach napadano na Żydów. W 1902 roku sąd skazał za to Bruhna na sześć miesięcy więzienia. Mimo to w 1903 roku został posłem, ale z innego okręgu. [124](https://de.wikipedia.org/wiki/Wilhelm_Bruhn_(Politiker)) Co Bruhn mówił w Biskupnicy i ilu ludzi przyszło, jego gazeta nie podała.
 
-### Pięćdziesiąt cztery kury
+### Dwa nieszczęścia w 1907 roku
 
 W kwietniu 1907 roku spłonęły wszystkie budynki gospodarcze Maxa Ewalda, który mieszkał poza wsią, wśród swoich pól. W ogniu zginęły dwadzieścia cztery świnie, krowa, dwie jałówki, cielę i pięćdziesiąt cztery kury. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599239/page/n1)
 
 W czerwcu tego samego roku gazeta napisała o innym nieszczęściu. Na budowie na kark gospodarza Hoffmanna spadła belka. Zmarł po dwóch dniach. Zostawił żonę i czworo małych dzieci. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599375/page/n1)
-
-W sierpniu 1912 roku gazeta podała, że majątek w Biskupnicy kupił Rosenhagen, dziedzic z Pomorza. Miał 600 mórg, czyli około 150 hektarów, i kosztował 133 000 marek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1) Kto go sprzedał, gazeta nie napisała.
 
 ### Siedmiu na jednym majątku
 
@@ -325,6 +325,8 @@ Kto kupował ziemię od spółdzielni, musiał obiecać, że zostanie ona „na 
 W piątek 13 września 1912 roku pod Biskupnicą ćwiczyło wojsko. Następca tronu Wilhelm wsiadł na konia w [Domisławiu](https://adamzorib.github.io/domislaw/) i przyprowadził tu swój pułk huzarów. Ćwiczebna bitwa przesuwała się coraz dalej, aż pod [Dębnicę](https://adamzorib.github.io/debnica/). [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
 
 ### Dziedzic znika
+
+W sierpniu 1912 roku gazeta podała, że majątek w Biskupnicy kupił Rosenhagen, dziedzic z Pomorza. Miał 600 mórg, czyli około 150 hektarów, i kosztował 133 000 marek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1) Kto go sprzedał, gazeta nie napisała.
 
 Rosenhagen nie cieszył się majątkiem długo. Najpewniej to jego dotyczą trzy wiadomości z 1913 roku o właścicielu majątku w Biskupnicy. Pod koniec lata jego świnie zachorowały na pomór. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_205_168451/page/n6) Sąd w Człuchowie wyznaczył na 6 grudnia przymusową licytację jego 144 hektarów. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_276_168522/page/n10) Zanim do niej doszło, dziedzic zniknął. 27 listopada prokurator w Chojnicach podpisał list gończy. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
 
@@ -368,9 +370,13 @@ Gazeta drwiła z tych ludzi, nawet z tego, że zjedli kota. [117](https://arch
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 140 wpisów z miejscem Bischofswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Bischofswerder. To 115 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 30 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: August Teschke, Rob. Rahmel, Karl Kuchenbecker, Karl Redmann. Z 1915 roku: Hugo Arndt, Gustav Badtke, Max Zander, Franz Parduhn, Ernst Zander, Albert Mielke, Gustav Roeplau, Karl Schmidt II, Paul Lüdke, August Manthey. Z 1916 roku: Ernst Batzer, Paul Stefan Rook, Hermann Hitz, Paul Werner, Max Goede, Franz Hauth. Z 1917 roku: Johann Zibell, Julius Zander. Z 1918 roku: Arthur Rosenberg, Hermann Jäger, Albert Pankonin, Otto Bonin, Albert Schewe, August Hoffmann. Z 1919 roku: Albert Parduhn, Albert Heldt. Przy nazwisku Ernst Zander późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. Albert Schewe z Bischofswalde był w marcu 1919 roku na liście jeńców. Powiatu tam nie podano, więc to może być ktoś inny. [107](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: August Teschke, Rob. Rahmel, Karl Kuchenbecker, Karl Redmann. Z 1915 roku: Hugo Arndt, Gustav Badtke, Max Zander, Franz Parduhn, Ernst Zander, Albert Mielke, Gustav Roeplau, Karl Schmidt II, Paul Lüdke, August Manthey. Z 1916 roku: Ernst Batzer, Paul Stefan Rook, Hermann Hitz, Paul Werner, Max Goede, Franz Hauth. Z 1917 roku: Johann Zibell, Julius Zander. Z 1918 roku: Arthur Rosenberg, Hermann Jäger, Albert Pankonin, Otto Bonin, Albert Schewe, August Hoffmann. Z 1919 roku: Albert Parduhn, Albert Heldt. Przy nazwisku Ernst Zander późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. Albert Schewe z Bischofswalde był w marcu 1919 roku na liście jeńców. Powiatu tam nie podano, więc to może być ktoś inny. [107](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Albert Parduhn był ranny na listach z maja i z grudnia 1918 roku. W kwietniu 1919 roku, po wojnie, podano, że nie żyje. [107](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/)
+
+### Dwa gospodarstwa na licytacji
 
 Jesienią 1917 roku dwa gospodarstwa z Biskupnicy trafiły na listę przymusowych licytacji. Małżeństwo Karau miało 69 hektarów. Termin wyznaczono na 8 października. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_229_170222/page/n6) Gospodarstwo E. Schuelke miało prawie 24 hektary, a jego kolej przypadła na 19 listopada. [160](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_265_170258/page/n7) Skąd wzięły się długi i czy ziemię sprzedano, nie wiemy.
 
@@ -384,9 +390,13 @@ Od lat planowano nową linię: z Biskupnicy przez Debrzno do Lipki, wtedy Linde
 
 Był też drugi pomysł. Od 1912 roku starano się o kolej z Jastrowia przez [Lędyczek](https://adamzorib.github.io/ledyczek/) do Biskupnicy. W listopadzie 1930 roku posłowie w Berlinie chcieli sprawdzić, czy taki tor się opłaci. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6IBS7EQYRAXHKTRKDRNVLGOIP3PCH3Q?issuepage=6) W lutym 1931 roku pruski sejm poprosił rząd, żeby zbadał, czy nie jest pilnie potrzebny. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XO3P45C2CSI7A5N7E6W6QQVD46KSAFSK?issuepage=9) Co rząd odpowiedział, nie wiemy.
 
-### Sobota, 25 września 1926 roku
+### Spółdzielnia od prądu
 
-Tego dnia pewna kobieta z Dunkershofu kończyła 64 lata. Była głucha i niema. Od 31 lat służyła w majątku. Z kwiatami szła na cmentarz, na groby dawnych gospodarzy, „do których była bardzo przywiązana”. Cmentarz leżał tuż przy torach. Nie usłyszała pociągu towarowego z Człuchowa. Maszynista zatrzymał skład od razu, ale kobieta zginęła na miejscu. Gazeta nie podała jej nazwiska. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
+Biskupnica miała spółdzielnię od prądu i maszyn. Jej statut spisano 1 kwietnia 1922 roku. Spółdzielnia miała zbudować we wsi sieć, rozdzielać prąd i utrzymywać wspólne maszyny rolnicze. W zarządzie byli naczelnik okręgu Paul Liebenau, właściciel majątku Erich Häske i nauczyciel Gustav Neumann, wszyscy stąd. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHK2NFLQX4JQ6JEVI76ALOXXEN3N6RUQ?issuepage=36) W kwietniu 1936 roku przyjęła nowy statut. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZARTRZYYCGT2QK2X56CGAO4H5Z7VAO?issuepage=19) Kiedy zaświeciły pierwsze żarówki, nie wiemy.
+
+### Śmierć na torach
+
+W sobotę 25 września 1926 roku pewna kobieta z Dunkershofu kończyła 64 lata. Była głucha i niema. Od 31 lat służyła w majątku. Z kwiatami szła na cmentarz, na groby dawnych gospodarzy, „do których była bardzo przywiązana”. Cmentarz leżał tuż przy torach. Nie usłyszała pociągu towarowego z Człuchowa. Maszynista zatrzymał skład od razu, ale kobieta zginęła na miejscu. Gazeta nie podała jej nazwiska. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
 ![„Szła na cmentarz”](assets/pociag1926.webp)
 
@@ -394,7 +404,7 @@ Koniec wiadomości o wypadku z 25 września 1926 roku, w bydgoskiej gazecie 
 
 ### Sto pięcioro dzieci
 
-W 1892 roku władze szukały nauczyciela na „pierwszą posadę” w Biskupnicy, więc uczyło tu już co najmniej dwóch. [37](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) W 1900 roku posady były trzy. [109](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) 1 maja 1927 roku do szkoły chodziło 105 dzieci, sześćdziesięciu chłopców i czterdzieści pięć dziewcząt. Uczyły się w czterech klasach. Była to szkoła wspólna dla obu wyznań. Ewangelików było w niej 73, katolików 32. Uczyło trzech nauczycieli: dwóch ewangelików i jeden katolik. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Na tej samej stronie spisu takich wspólnych szkół jest tylko kilka. Nauczyciel Wendland prowadził w 1925 roku koło pszczelarzy. [100](https://archive.org/details/mab-15/page/n72)
+W 1887 roku uczyło tu dwóch nauczycieli. W 1892 roku władze szukały kogoś na „pierwszą posadę”. [37](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) W 1900 roku posady były trzy. [109](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) 1 maja 1927 roku do szkoły chodziło 105 dzieci, sześćdziesięciu chłopców i czterdzieści pięć dziewcząt. Uczyły się w czterech klasach. Była to szkoła wspólna dla obu wyznań. Ewangelików było w niej 73, katolików 32. Uczyło trzech nauczycieli: dwóch ewangelików i jeden katolik. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Na tej samej stronie spisu takich wspólnych szkół jest tylko kilka. Nauczyciel Wendland prowadził w 1925 roku koło pszczelarzy. [100](https://archive.org/details/mab-15/page/n72)
 
 ![Szkoła w liczbach](assets/szk1927.webp)
 
@@ -403,8 +413,6 @@ Nr 33. Litera „s” w szóstej kolumnie znaczy, że szkoła była wspólna dl
 ### Gorzelnia na dwie wsie
 
 5 lutego 1935 roku sąd w Człuchowie wpisał do rejestru spółdzielnię z siedzibą w Biskupnicy. W nazwie miała też [Chrząstowo](https://adamzorib.github.io/chrzastowo/), więc należeli do niej najpewniej rolnicy z obu wsi. Chcieli razem przerabiać swoje ziemniaki i zboże na spirytus. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
-
-Biskupnica miała też spółdzielnię od prądu i maszyn. Statut spisano 1 kwietnia 1922 roku. Spółdzielnia miała zbudować we wsi sieć, rozdzielać prąd i utrzymywać wspólne maszyny rolnicze. W zarządzie byli naczelnik okręgu Paul Liebenau, właściciel majątku Erich Häske i nauczyciel Gustav Neumann, wszyscy stąd. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHK2NFLQX4JQ6JEVI76ALOXXEN3N6RUQ?issuepage=36) W kwietniu 1936 roku przyjęła nowy statut. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZARTRZYYCGT2QK2X56CGAO4H5Z7VAO?issuepage=19) Kiedy zaświeciły pierwsze żarówki, nie wiemy.
 
 ### Wieś na mapie z 1935 roku
 
@@ -454,15 +462,17 @@ Oboje pracowali potem w spółdzielni produkcyjnej, on w oborze, ona przy świ
 
 Wychowała sześcioro dzieci. Broniła rolnika przed mandatem za osty w zbożu, a potem sama dopilnowała, żeby osty zniknęły. Zasiadała w Wojewódzkiej Radzie Narodowej. Na 22 lipca 1971 roku mieszkańcy zbudowali wspólnie świetlicę z „Klubem rolnika” i biblioteką. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71946)
 
-### Ostatnie piece kaflowe
+### Koło młodzieży i ziemniaki dla gorzelni
 
 Na początku 1986 roku powstało we wsi 28. w gminie koło Związku Młodzieży Wiejskiej. Piętnastu członków chciało wyremontować świetlicę i zbudować przystanek autobusowy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3574)
 
-Gorzelnia w Biskupnicy należała do PGR-u [Wyczechy](https://adamzorib.github.io/wyczechy/), czyli do państwowego gospodarstwa. Od lat wozili tu ziemniaki także rolnicy z [Krępska](https://adamzorib.github.io/krepsk/), [Kołdowa](https://adamzorib.github.io/koldowo/) i [Stołczna](https://adamzorib.github.io/stolczno/). Kto przywiózł wcześniej, dostawał więcej. Jesienią 1988 roku stało się odwrotnie. W dwa tygodnie cena wzrosła o połowę i więcej dostali ci, którzy zwlekali. W styczniu 1989 roku rolnicy poskarżyli się w gazecie. Niektórzy mówili, że stracili po dwieście, trzysta tysięcy złotych i więcej. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+Gorzelnia w Biskupnicy należała do PGR-u [Wyczechy](https://adamzorib.github.io/wyczechy/), czyli do państwowego gospodarstwa. Od lat wozili tu ziemniaki także rolnicy z [Krępska](https://adamzorib.github.io/krepsk/), [Kołdowa](https://adamzorib.github.io/koldowo/) i [Stołczna](https://adamzorib.github.io/stolczno/). Kto przywiózł wcześniej, dostawał więcej. Jesienią 1988 roku stało się odwrotnie. W dwa tygodnie cena wzrosła o połowę i więcej dostali ci, którzy zwlekali. W styczniu 1989 roku rolnicy poskarżyli się w gazecie. Niektórzy mówili, że stracili po dwieście, trzysta tysięcy złotych i więcej. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) W 2001 roku urząd badał, czy ścieki z gorzelni szkodzą okolicy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616)
+
+### Kaloryfery zamiast pieców
 
 We wrześniu 2000 roku dzieci wróciły do wyremontowanej szkoły. Remont kosztował 120 tysięcy złotych, a kaloryfery zastąpiły piece. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) W tym samym miesiącu Biskupnica wygrała turniej wsi na jubileuszu Chrząstowa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
-W grudniu 2000 roku wieś miała 354 mieszkańców. „Można powiedzieć, że Biskupnica to starzejąca się wieś”, mówiła sołtys. Były tu szkoła, dwa sklepy i kościół. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) W 2001 roku urząd badał, czy ścieki z gorzelni szkodzą okolicy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616) Najstarsza kobieta na Dniu Seniora w styczniu 2007 roku miała sto jeden lat. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82037)
+W grudniu 2000 roku wieś miała 354 mieszkańców. „Można powiedzieć, że Biskupnica to starzejąca się wieś”, mówiła sołtys. Były tu szkoła, dwa sklepy i kościół. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) Najstarsza kobieta na Dniu Seniora w styczniu 2007 roku miała sto jeden lat. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82037)
 
 ### Urna w szkole
 
@@ -482,11 +492,9 @@ We wrześniu 2005 roku gazeta opisała dożynki całej gminy. Odbyły się na b
 
 W tłusty czwartek 2009 roku gospodynie z Biskupnicy i [Ględowa](https://adamzorib.github.io/gledowo/) upiekły pączki i faworki. Zaniosły je chorym w hospicjum w Człuchowie. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) Wiosną 2010 roku koła z Biskupnicy, [Barkowa](https://adamzorib.github.io/barkowo/) i [Chrząstowa](https://adamzorib.github.io/chrzastowo/) przygotowały tam wielkanocne śniadanie. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
-### Dzwon Ulryka
+### Strażacy i nowa remiza
 
-W maju 2008 roku mieszkańcy spotykali się co tydzień i układali plan dla wsi. Chcieli zająć się pękniętym dzwonem i starym cmentarzem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) Rok później gazeta opisała parafię. W kościele w Biskupnicy są dwa uszkodzone dzwony. Jeden miał „ponoć” trafić tu z zamku w Człuchowie. Pewien konserwator pisał do proboszcza, że mógł go ufundować sam wielki mistrz Ulryk von Jungingen. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
-
-Brzmi to jak legenda. A jednak w księdze wydatków Ulryka naprawdę jest grzywna na dzwon do Biskupnicy z początku 1409 roku. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) Czy to ten sam dzwon? Spis zabytków datuje starszy z dwóch dzwonów na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf) To pasuje, ale niczego jeszcze nie dowodzi. O tym, który pękł, mówiono w 2008 roku, że jest z szesnastego wieku. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) Byłby to więc ten młodszy. Rozstrzygnąć mógłby napis albo badanie odlewu.
+W maju 2006 roku gazeta opisała zawody strażaków z całej gminy. Odbyły się w Biskupnicy. Wystartowało dwanaście drużyn, razem 83 osoby. Wśród mężczyzn wygrała [Polnica](https://adamzorib.github.io/polnica/), wśród kobiet [Mosiny](https://adamzorib.github.io/mosiny/). [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) W październiku gmina podała, że zbudowała w Biskupnicy nową remizę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) W styczniu 2007 roku gazeta pisała, że tutejsi strażacy dostali wóz, którym jeździła dotąd straż w Mosinach. Jego historię opowiada [kronika Mosin](https://adamzorib.github.io/mosiny/#woz2004). Podwozie dało wojsko. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034) W 2009 roku przybył nowy, lekki samochód za 166 tysięcy złotych. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
 ### Zielone Świątki na stadionie
 
@@ -500,7 +508,13 @@ W lipcu 2008 roku gazeta napisała, że w Biskupnicy znowu bije dzwon. Przez 
 
 Nowy dzwon jest elektroniczny i kosztował sześć tysięcy złotych. Dołożyły się firmy, gmina i mieszkańcy. W lipcu mieli zebraną połowę. Stare dzwony zostały w drewnianej dzwonnicy. Konserwator powiedział, że nie można ich przetopić ani naprawić. Można je tylko zdjąć i pokazywać. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
 
-Skąd są stare dzwony? Proboszcz powiedział, że konserwatorzy łączą starszy z czasami, kiedy komturem w Człuchowie miał być Konrad von Jungingen. Zaraz dodał, że oba są „prawdopodobnie z XVI wieku”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535) To się nie zgadza. Konrad był wielkim mistrzem zakonu i umarł w 1407 roku. Po nim rządził jego młodszy brat Ulryk. [139](https://en.wikipedia.org/wiki/Konrad_von_Jungingen) Rok później gazeta pisała już o Ulryku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Spis zabytków datuje starszy dzwon na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf)
+Skąd są stare dzwony? Proboszcz powiedział, że konserwatorzy łączą starszy z czasami, kiedy komturem w Człuchowie miał być Konrad von Jungingen. Zaraz dodał, że oba są „prawdopodobnie z XVI wieku”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535) To się nie zgadza. Konrad był wielkim mistrzem zakonu i umarł w 1407 roku. Po nim rządził jego młodszy brat Ulryk. [139](https://en.wikipedia.org/wiki/Konrad_von_Jungingen) W 2009 roku gazeta pisała już o Ulryku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
+
+### Dzwon Ulryka
+
+Już w maju 2008 roku mieszkańcy spotykali się co tydzień i układali plan dla wsi. Chcieli zająć się pękniętym dzwonem i starym cmentarzem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) Rok później gazeta opisała parafię. W kościele w Biskupnicy są dwa uszkodzone dzwony. Jeden miał „ponoć” trafić tu z zamku w Człuchowie. Pewien konserwator pisał do proboszcza, że mógł go ufundować sam wielki mistrz Ulryk von Jungingen. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
+
+Brzmi to jak legenda. A jednak w księdze wydatków Ulryka naprawdę jest grzywna na dzwon do Biskupnicy z początku 1409 roku. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) Czy to ten sam dzwon? Spis zabytków datuje starszy z dwóch dzwonów na piętnasty wiek. [11](https://edziennik.gdansk.uw.gov.pl/WDU_G/2021/1735/akt.pdf) To pasuje, ale niczego jeszcze nie dowodzi. O tym, który pękł, mówiono w 2008 roku, że jest z szesnastego wieku. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508) Byłby to więc ten młodszy. Rozstrzygnąć mógłby napis albo badanie odlewu.
 
 ### Sznurek w dziobie
 
@@ -510,9 +524,7 @@ Został jeszcze jeden kłopot. Gniazdo było na słupie z prądem. Sołtys zadz
 
 ### Dzisiaj
 
-W maju 2006 roku gazeta opisała zawody strażaków z całej gminy. Odbyły się w Biskupnicy. Wystartowało dwanaście drużyn, razem 83 osoby. Wśród mężczyzn wygrała [Polnica](https://adamzorib.github.io/polnica/), wśród kobiet [Mosiny](https://adamzorib.github.io/mosiny/). [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) W październiku gmina podała, że zbudowała w Biskupnicy nową remizę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) W styczniu 2007 roku gazeta pisała, że tutejsi strażacy dostali wóz, którym jeździła dotąd straż w Mosinach. Jego historię opowiada [kronika Mosin](https://adamzorib.github.io/mosiny/#woz2004). Podwozie dało wojsko. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034) W 2009 roku przybył nowy, lekki samochód za 166 tysięcy złotych. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
-
-W 2009 roku gmina wyróżniła miejscowy klub sportowy Pionier. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W 2021 roku wieś miała 308 mieszkańców. [76](https://www.polskawliczbach.pl/wies_Biskupnica) 26 lutego 2021 roku granitowy kościół wpisano do rejestru zabytków. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Na cmentarzu przy torach były w 1992 roku fundamenty muru i około osiemdziesięciu mogił. Najstarszy zachowany krzyż miał datę 1872. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html) Jeśli masz zdjęcie starego kościoła, świadectwo z tutejszej szkoły albo pamiętasz, kto był w wagonie z Bojanowa, ta kronika na to czeka.
+W 2009 roku gmina wyróżniła miejscowy klub sportowy Pionier. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W 2021 roku wieś miała 308 mieszkańców. [76](https://www.polskawliczbach.pl/wies_Biskupnica) 26 lutego 2021 roku granitowy kościół wpisano do rejestru zabytków. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Na cmentarzu przy torach były w 1992 roku fundamenty muru i około osiemdziesięciu mogił. Najstarszy zachowany krzyż miał datę 1872. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html)
 
 W wykazie zabytków gminy są cztery stare domy. Najstarszy, spod numeru 30, ma drewniane belki wypełnione gliną i pochodzi z drugiej połowy XIX wieku. [85](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
@@ -556,8 +568,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 VII 1844** — Koniec zamknięcia wsi z powodu świerzbu owiec. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570)
 
-**1847** — Płonie dom Christopha Schultego. [146](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4)
-
 **11 IV 1851** — Poświęcenie dwóch żeliwnych dzwonów z Berlina. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
 **22 XII 1852** — Termin licytacji gospodarstwa Dunkerów. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
@@ -567,10 +577,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1864** — Odznaczenie nauczyciela Kauna. [19](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517)
 
 **28 VI 1866** — Johann David Kröpke ginie pod Soor. [22](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=549)
-
-**X 1868** — Sąd wystawia na sprzedaż gospodarstwo Friedricha Holtza. [23](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584)
-
-**IV 1870** — Lista zapisów na udziały w kolei. Jest na niej właściciel majątku Rohrbeck. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **4 II 1871** — Kapelan chowa we Francji Augusta Zandera. [21](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
 
@@ -582,11 +588,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 IX 1886** — Telegraf przy agencji pocztowej. [28](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489)
 
-**6 X 1886** — Reklama pigułek z listem z Biskupnicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R6NBA3KNMQVK3ZDOWIN65QLGY57PFFSR?issuepage=3)
-
 **18 VII 1889** — Nauczyciel i botanik Max Grütter zamieszkuje we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
-
-**jesień 1890** — Towarzystwo rolnicze chce kupić wagę dla bydła. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4)
 
 **1891** — Petycja Gustava Horsta w sprawie jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
 
@@ -594,9 +596,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1891** — Sąd karze Augusta Krausego. Miał sprawić, by diabeł zatańczył, a ranił robotnika. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1)
 
-**17 VI 1893** — Nocny pożar u gospodarza Rahmela. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
+**1893–1896** — Najpewniej wtedy ewangelicy budują granitowy kościół. [35](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
 
-**I 1894** — Urodziny cesarza z dwiema sztukami i tańcami. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_024_246666/page/n1)
+**17 VI 1893** — Nocny pożar u gospodarza Rahmela. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
 
 **12 VIII 1894** — Zapowiedziany koncert na nowe organy. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3)
 
@@ -609,8 +611,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **4 VIII 1896** — Nieudane włamanie na pocztę. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_184_257747/page/n1)
 
 **30 VIII 1896** — Święto w kościele, który nie mieści wszystkich gości. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4)
-
-**21 II 1897** — Czwarte urodziny chóru. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_047_264029/page/n2)
 
 **XI 1898** — Wyrok za fałszywą przysięgę. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1)
 
@@ -646,8 +646,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IV 1922** — Statut spółdzielni, która ma zbudować we wsi sieć elektryczną. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHK2NFLQX4JQ6JEVI76ALOXXEN3N6RUQ?issuepage=36)
 
-**11 XII 1922** — Dwaj nowi ludzie w zarządzie kasy. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28)
-
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
 **1 V 1927** — 105 dzieci w czterech klasach. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
@@ -676,11 +674,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1973** — „Słowiki” wygrywają festiwal zuchów w Koszalinie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72613)
 
+**I 1989** — Rolnicy z sąsiednich wsi skarżą się w gazecie na ceny w tutejszej gorzelni. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898)
+
 **1990 lub 1991** — Rozbiórka starego kościoła. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
 **IX 2000** — Wyremontowana szkoła i wygrany turniej wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
-
-**XI 2002** — Gazeta opisuje wybory w szkole. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67438)
 
 **V 2004** — Maturzyści jadą na egzamin rowerami. [70](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3)
 
@@ -693,8 +691,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 2008** — Koła gospodyń z gminy Człuchów świętują tu Zielone Świątki. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82508)
 
 **VII 2008** — Gazeta: po kilku latach znowu bije dzwon, tym razem elektroniczny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82535)
-
-**VIII 2008** — Gazeta pisze o bocianie, który zjadł sznurek. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82540)
 
 **26 II 2021** — Kościół w rejestrze zabytków, nr 1986. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 

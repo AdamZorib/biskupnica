@@ -280,6 +280,14 @@ List gończy za dziedzicem z Biskupnicy, po niemiecku Bischofswalde. W gazecie
 
 Zarzucano mu „strafbarer Eigennutz”, czyli karalną chęć zysku. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3) Tak nazywał się cały rozdział kodeksu. Były w nim bardzo różne przestępstwa: hazard, kłusownictwo, a także ukrywanie majątku, żeby nie dostali go wierzyciele. [104](https://de.wikisource.org/wiki/Strafgesetzbuch_f%C3%BCr_das_Deutsche_Reich_(1871)) Licytacja była blisko, więc może chodziło właśnie o to ostatnie. List gończy tego nie wyjaśnia. Czy Rosenhagena znaleziono, nie wiemy.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 140 wpisów z miejscem Bischofswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Bischofswerder. To 115 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 30 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: August Teschke, Rob. Rahmel, Karl Kuchenbecker, Karl Redmann. Z 1915 roku: Hugo Arndt, Gustav Badtke, Max Zander, Franz Parduhn, Ernst Zander, Albert Mielke, Gustav Roeplau, Karl Schmidt II, Paul Lüdke, August Manthey. Z 1916 roku: Ernst Batzer, Paul Stefan Rook, Hermann Hitz, Paul Werner, Max Goede, Franz Hauth. Z 1917 roku: Johann Zibell, Julius Zander. Z 1918 roku: Arthur Rosenberg, Hermann Jäger, Albert Pankonin, Otto Bonin, Albert Schewe, August Hoffmann. Z 1919 roku: Albert Parduhn, Albert Heldt. Przy nazwisku Ernst Zander późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [107](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Albert Parduhn był ranny na listach z maja i z grudnia 1918 roku. W kwietniu 1919 roku, po wojnie, podano, że nie żyje. [107](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Wspólna szkoła i mur przy torach
 
 Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami, niedaleko od wsi.
@@ -469,6 +477,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 IX 1912** — Manewry. Huzarów prowadzi następca tronu. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
 
 **27 XI 1913** — List gończy za właścicielem majątku. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
+
+**1914–1919** — Listy strat z wojny. Przy 30 nazwiskach słowo „nie żyje”. [107](https://doi.org/10.5281/zenodo.18330751)
 
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
@@ -1008,6 +1018,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [„Die Presse”, Toruń, nr 276, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_276_168522/page/n10) · DE  
    Terminy przymusowych licytacji, listopad 1913: E. Rosenhagen, Biskupnica — Odczyt ze skanu · XII 2026
+
+107. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 140 wpisów z miejscem Bischofswalde, Kreis Schlochau, 115 różnych nazwisk z imieniem, 30 ze słowem „tot”. Także z przekręconą nazwą, na przykład Bischofswerder. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 

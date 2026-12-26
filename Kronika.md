@@ -396,6 +396,8 @@ Nr 33. Litera „s” w szóstej kolumnie znaczy, że szkoła była wspólna dl
 
 5 lutego 1935 roku sąd w Człuchowie wpisał do rejestru spółdzielnię z siedzibą w Biskupnicy. W nazwie miała też [Chrząstowo](https://adamzorib.github.io/chrzastowo/), więc należeli do niej najpewniej rolnicy z obu wsi. Chcieli razem przerabiać swoje ziemniaki i zboże na spirytus. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
 
+Biskupnica miała też spółdzielnię od prądu i maszyn. Statut spisano 1 kwietnia 1922 roku. Spółdzielnia miała zbudować we wsi sieć, rozdzielać prąd i utrzymywać wspólne maszyny rolnicze. W zarządzie byli naczelnik okręgu Paul Liebenau, właściciel majątku Erich Häske i nauczyciel Gustav Neumann, wszyscy stąd. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHK2NFLQX4JQ6JEVI76ALOXXEN3N6RUQ?issuepage=36) W kwietniu 1936 roku przyjęła nowy statut. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZARTRZYYCGT2QK2X56CGAO4H5Z7VAO?issuepage=19) Kiedy zaświeciły pierwsze żarówki, nie wiemy.
+
 ### Wieś na mapie z 1935 roku
 
 Mapa pokazuje wieś w kształcie gwiazdy. Domy stoją wzdłuż dróg, które schodzą się koło kościoła. Na wzgórzu na północnym wschodzie jest wiatrak, dalej majątek Rehhof, czyli „sarni dwór”. Na południe od wsi widać stację, staw i cmentarz. [2](http://igrek.amzp.pl/TK25_2369) Możesz przejść tę mapę krok po kroku.
@@ -615,6 +617,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1915** — List z Ameryki i pieniądze dla wdów. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NGPUUGTSGAMMI62IGRQ7PD6GNGNS3CWA?issuepage=5)
 
 **IV 1915** — Gazeta: koło wsi, najpewniej naszej, złapano zbiegłych jeńców z obozu w Czarnem. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_086_168966/page/n5)
+
+**1 IV 1922** — Statut spółdzielni, która ma zbudować we wsi sieć elektryczną. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHK2NFLQX4JQ6JEVI76ALOXXEN3N6RUQ?issuepage=36)
 
 **11 XII 1922** — Dwaj nowi ludzie w zarządzie kasy. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LPSJ56CEI335DIA3Y5CVD5ZII4GBL56T?issuepage=28)
 
@@ -1286,6 +1290,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 146. [Amtsblatt der Regierung zu Marienwerder, nr 12, 22 III 1848](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4) · DE  
    S. 59: lista pożarów z 1847 roku i odszkodowań. — Odczyt ze skanu · XII 2026
+
+147. [Deutscher Reichsanzeiger, 17 V 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHK2NFLQX4JQ6JEVI76ALOXXEN3N6RUQ?issuepage=36) · DE  
+   S. 36: wpis spółdzielni od prądu i maszyn w Biskupnicy, cel, zarząd, statut. — Odczyt ze skanu · XII 2026
+
+148. [Deutscher Reichsanzeiger, 17 XI 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZARTRZYYCGT2QK2X56CGAO4H5Z7VAO?issuepage=19) · DE  
+   S. 19: nowy statut spółdzielni od prądu i maszyn z 25 kwietnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

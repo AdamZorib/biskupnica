@@ -144,6 +144,8 @@ W 1868 roku pod młotek szło gospodarstwo Friedricha Holtza. Miało 859 mórg
 
 Trzecie nazwisko należy do właściciela majątku. W 1874 roku Rohrbeck był naczelnikiem okręgu urzędowego Biskupnica. [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1890 roku urząd objął gospodarz Theodor Zander. [30](https://www.digitale-sammlungen.de/de/view/bsb11575916?page=397)
 
+Rohrbeck był tu już kilka lat wcześniej. Zimą z 1869 na 1870 rok J. Rohrbeck, właściciel majątku w Biskupnicy, zapisał się na 200 talarów udziałów w kolei z Węgorzyna do Chojnic. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) To najpewniej ten sam człowiek. Czy zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej jednak powstała. Od 15 września 1878 roku można było wsiąść do pociągu tuż za wsią. [26](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
+
 ### Poległ pod Soor
 
 28 czerwca 1866 roku, podczas wojny Prus z Austrią, 3. pułk gwardii walczył pod czeskim Soor. Zginął tam fizylier Johann David Kröpke z Biskupnicy, z dziewiątej kompanii. [22](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=549) Gazeta rządowa podała, w co trafiły go kule. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19) W tej samej wojnie zostali ranni Albert Zander i Carl Mielke, także z Biskupnicy. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19)
@@ -431,6 +433,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 VI 1866** — Johann David Kröpke ginie pod Soor. [22](https://www.digitale-sammlungen.de/de/view/bsb11532859?page=549)
 
 **X 1868** — Sąd wystawia na sprzedaż gospodarstwo Friedricha Holtza. [23](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584)
+
+**IV 1870** — Lista zapisów na udziały w kolei. Jest na niej właściciel majątku Rohrbeck. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **4 II 1871** — Kapelan chowa we Francji Augusta Zandera. [21](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=155)
 
@@ -1021,6 +1025,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 140 wpisów z miejscem Bischofswalde, Kreis Schlochau, 115 różnych nazwisk z imieniem, 30 ze słowem „tot”. Także z przekręconą nazwą, na przykład Bischofswerder. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+108. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 46, poz. 273: J. Rohrbeck, Gutsbesitzer, Bischofswalde, 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

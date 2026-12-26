@@ -212,7 +212,11 @@ Dawny kościół ewangelicki z granitowej kostki i cegły. Zdjęcie: Gdaniec, 
 
 ### Petycja i wybory
 
-W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i Barkowa wysłał do Berlina petycję. Prosili o zniesienie ustawy, która wygnała z Niemiec jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369) Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i Barkowa wysłał do Berlina petycję. Prosili o zniesienie ustawy, która wygnała z Niemiec jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
+
+Na początku kwietnia 1891 roku gazeta opisała zebranie rolników z powiatu. Hoffmann z Biskupnicy skarżył się, że młodzi, nieżonaci ludzie idą do pracy przy budowie kolei, a na polach brakuje rąk. Zebranie prowadził starosta Kersten. Odpowiedział, że trudno temu zaradzić, ale spróbuje napisać do dyrekcji kolei. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) O którą budowę chodziło, nie wiemy.
+
+Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
 ### Diabeł z zapałki
 
@@ -239,6 +243,8 @@ Na niedzielę 12 sierpnia 1894 roku, na trzecią po południu, zapowiedziano w�
 Ogłoszenie o koncercie w Bischofswalde i o festynie w lesie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3)
 
 Czyje były organy, nie napisano. Najpewniej ewangelików. Czy stały już w nowym kościele, czy jeszcze w innym budynku, nie wiemy.
+
+W styczniu 1894 roku Raatz przemawiał na urodzinach cesarza. Najpierw zagrano dwie sztuki teatralne. Gazeta napisała, że przyszła prawie cała gmina. Potem były tańce. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_024_246666/page/n1)
 
 ### Spór o nauczyciela
 
@@ -410,6 +416,8 @@ Brzmi to jak legenda. A jednak w księdze wydatków Ulryka naprawdę jest grzy
 
 ### Dzisiaj
 
+W maju 2006 roku gazeta opisała zawody strażaków z całej gminy. Odbyły się w Biskupnicy. Wystartowało dwanaście drużyn, razem 83 osoby. Wśród mężczyzn wygrała [Polnica](https://adamzorib.github.io/polnica/), wśród kobiet [Mosiny](https://adamzorib.github.io/mosiny/). [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) W październiku gmina podała, że zbudowała w Biskupnicy nową remizę. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638)
+
 W 2009 roku gmina wyróżniła miejscowy klub sportowy Pionier. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) W 2021 roku wieś miała 308 mieszkańców. [76](https://www.polskawliczbach.pl/wies_Biskupnica) 26 lutego 2021 roku granitowy kościół wpisano do rejestru zabytków. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Na cmentarzu przy torach były w 1992 roku fundamenty muru i około osiemdziesięciu mogił. Najstarszy zachowany krzyż miał datę 1872. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica-cmentarz.html) Jeśli masz zdjęcie starego kościoła, świadectwo z tutejszej szkoły albo pamiętasz, kto był w wagonie z Bojanowa, ta kronika na to czeka.
 
 W wykazie zabytków gminy są cztery stare domy. Najstarszy, spod numeru 30, ma drewniane belki wypełnione gliną i pochodzi z drugiej połowy XIX wieku. [85](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
@@ -480,9 +488,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1891** — Petycja Gustava Horsta w sprawie jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
 
+**IV 1891** — Gazeta: budowa kolei zabiera ludzi z pól. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2)
+
 **X 1891** — Sąd karze Augusta Krausego. Miał sprawić, by diabeł zatańczył, a ranił robotnika. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1)
 
 **17 VI 1893** — Nocny pożar u gospodarza Rahmela. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
+
+**I 1894** — Urodziny cesarza z dwiema sztukami i tańcami. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_024_246666/page/n1)
 
 **12 VIII 1894** — Zapowiedziany koncert na nowe organy. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3)
 
@@ -551,6 +563,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 2000** — Wyremontowana szkoła i wygrany turniej wsi. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
 **V 2004** — Maturzyści jadą na egzamin rowerami. [70](https://bibliotekacyfrowa.eu/Content/78242/85387.pdf#page=3)
+
+**V 2006** — Gazeta opisuje gminne zawody strażaków. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584)
 
 **9 XII 2007** — Osiem pociągów dziennie w rozkładzie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
@@ -1093,6 +1107,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [„Die Presse”, Toruń, nr 124, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_124_169006/page/n6) · DE  
    Wiadomość z Torunia z 29 maja: rozprawa czterech jeńców przed sądem wojskowym za kradzież u gospodarza Zepkego w Bischofswalde. Powiatu nie podano — Odczyt ze skanu · XII 2026
+
+118. [„Der Gesellige”, Grudziądz, nr 77, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) · DE  
+   Zebranie towarzystwa rolniczego w Człuchowie: Hoffmann z Biskupnicy o ludziach, których zabiera budowa kolei — Odczyt ze skanu · XII 2026
+
+119. [„Der Gesellige”, Grudziądz, nr 24, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_024_246666/page/n1) · DE  
+   Obchody urodzin cesarza w Biskupnicy w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+120. [Dziennik Człuchowski (Dziennik Bałtycki), 26 V 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81584) · PL  
+   Gminne zawody strażaków w Biskupnicy — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Dziennik Człuchowski (Dziennik Bałtycki), 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+   Gmina o nowych remizach w Mosinach i Biskupnicy — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

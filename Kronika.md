@@ -372,6 +372,8 @@ Na listach z 1914 roku: August Teschke, Rob. Rahmel, Karl Kuchenbecker, Karl R
 
 Albert Parduhn był ranny na listach z maja i z grudnia 1918 roku. W kwietniu 1919 roku, po wojnie, podano, że nie żyje. [107](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+Jesienią 1917 roku dwa gospodarstwa z Biskupnicy trafiły na listę przymusowych licytacji. Małżeństwo Karau miało 69 hektarów. Termin wyznaczono na 8 października. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_229_170222/page/n6) Gospodarstwo E. Schuelke miało prawie 24 hektary, a jego kolej przypadła na 19 listopada. [160](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_265_170258/page/n7) Skąd wzięły się długi i czy ziemię sprzedano, nie wiemy.
+
 ## 1918–1945 · Wspólna szkoła i mur przy torach
 
 Po pierwszej wojnie światowej Biskupnica została w Niemczech. Nowa granica z Polską przecięła linię kolejową między Człuchowem a Chojnicami.
@@ -1356,6 +1358,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 158. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 VIII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82540) · PL  
    S. 5: „Na ratunek młodemu bocianowi”. — Tekst rozpoznany maszynowo · XII 2026
+
+159. [„Die Presse”, Toruń, nr 229, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_229_170222/page/n6) · DE  
+   Terminy przymusowych licytacji w Prusach Zachodnich w październiku 1917 roku. — Odczyt ze skanu · XII 2026
+
+160. [„Die Presse”, Toruń, nr 265, XI 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_265_170258/page/n7) · DE  
+   Terminy przymusowych licytacji w Prusach Zachodnich w listopadzie 1917 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

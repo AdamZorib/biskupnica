@@ -308,7 +308,7 @@ Koniec wiadomości o wypadku z 25 września 1926 roku, w bydgoskiej gazecie 
 
 ### Sto pięcioro dzieci
 
-W 1892 roku władze szukały nauczyciela na „pierwszą posadę” w Biskupnicy, więc uczyło tu już co najmniej dwóch. [37](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) 1 maja 1927 roku do szkoły chodziło 105 dzieci, sześćdziesięciu chłopców i czterdzieści pięć dziewcząt. Uczyły się w czterech klasach. Była to szkoła wspólna dla obu wyznań. Ewangelików było w niej 73, katolików 32. Uczyło trzech nauczycieli: dwóch ewangelików i jeden katolik. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Na tej samej stronie spisu takich wspólnych szkół jest tylko kilka. Nauczyciel Wendland prowadził w 1925 roku koło pszczelarzy. [100](https://archive.org/details/mab-15/page/n72)
+W 1892 roku władze szukały nauczyciela na „pierwszą posadę” w Biskupnicy, więc uczyło tu już co najmniej dwóch. [37](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=236) W 1900 roku posady były trzy. [109](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) 1 maja 1927 roku do szkoły chodziło 105 dzieci, sześćdziesięciu chłopców i czterdzieści pięć dziewcząt. Uczyły się w czterech klasach. Była to szkoła wspólna dla obu wyznań. Ewangelików było w niej 73, katolików 32. Uczyło trzech nauczycieli: dwóch ewangelików i jeden katolik. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) Na tej samej stronie spisu takich wspólnych szkół jest tylko kilka. Nauczyciel Wendland prowadził w 1925 roku koło pszczelarzy. [100](https://archive.org/details/mab-15/page/n72)
 
 ![Szkoła w liczbach](assets/szk1927.webp)
 
@@ -1028,6 +1028,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
    S. 46, poz. 273: J. Rohrbeck, Gutsbesitzer, Bischofswalde, 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+109. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 9: Bischofswalde, oba wyznania („par.”), trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

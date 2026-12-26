@@ -338,7 +338,7 @@ Wychowała sześcioro dzieci. Broniła rolnika przed mandatem za osty w zbożu,
 
 Na początku 1986 roku powstało we wsi 28. w gminie koło Związku Młodzieży Wiejskiej. Piętnastu członków chciało wyremontować świetlicę i zbudować przystanek autobusowy. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3574) We wrześniu 2000 roku dzieci wróciły do wyremontowanej szkoły. Remont kosztował 120 tysięcy złotych, a kaloryfery zastąpiły piece. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59930) W tym samym miesiącu Biskupnica wygrała turniej wsi na jubileuszu Chrząstowa. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
-W grudniu 2000 roku wieś miała 354 mieszkańców. „Można powiedzieć, że Biskupnica to starzejąca się wieś”, mówiła sołtys. Były tu szkoła, dwa sklepy i kościół. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) W 2001 roku urząd badał, czy ścieki z gorzelni szkodzą okolicy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616)
+W grudniu 2000 roku wieś miała 354 mieszkańców. „Można powiedzieć, że Biskupnica to starzejąca się wieś”, mówiła sołtys. Były tu szkoła, dwa sklepy i kościół. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59943) W 2001 roku urząd badał, czy ścieki z gorzelni szkodzą okolicy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67616) Najstarsza kobieta na Dniu Seniora w styczniu 2007 roku miała sto jeden lat. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82037)
 
 ### Na maturę rowerem
 

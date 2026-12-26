@@ -428,7 +428,7 @@ We wrześniu 1947 roku w Biskupnicy było już 95 rodzin polskich i 18 ukrai�
 
 ### Stolica gminy Łoża
 
-Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina [Łoża](https://adamzorib.github.io/loza/), ale jej urząd był w Biskupnicy. W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [54](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
+Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina [Łoża](https://adamzorib.github.io/loza/), ale jej urząd był w Biskupnicy. W marcu 1947 roku wydrukowano wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam piekarnia Karla „Hanzego” w miejscowości „Biskupnica gm. Loza”. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [54](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
 
 We wsi działała agencja pocztowa. [55](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) Wiosną 1948 roku szukano wykonawcy remontu gorzelni w państwowym majątku. [56](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) W 1949 roku istniała szkoła przysposobienia rolniczego. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) W spisie z 1954 roku Biskupnica ma własną centralę i siedem numerów telefonu. Jedynka należała do prezydium gminnej rady. [58](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) W tym samym roku gminy zlikwidowano.
 
@@ -1331,6 +1331,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 155. [Głos Pomorza, styczeń 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3898) · PL  
    Spór rolników z Krępska, Kołdowa i Stołczna z PGR-em Wyczechy o cenę ziemniaków dla gorzelni w Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+156. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 147, nr 3741: piekarnia, „Bischofswalde, Biskupnica gm. Loza”, Karl Hanze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

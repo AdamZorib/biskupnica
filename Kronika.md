@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Las, który dostał arcybiskup
 
-Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a [Człuchowem](https://adamzorib.github.io/czluchow/). Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](http://igrek.amzp.pl/TK25_2369)
+Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a Człuchowem. Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](http://igrek.amzp.pl/TK25_2369)
 
 ### Grobowiec z wielkich kamieni
 
@@ -142,7 +142,7 @@ Gospodarstwo Ottona Dunkera i jego żony, numery 65 i 66. Szacunek: 6858 tala
 
 W 1868 roku pod młotek szło gospodarstwo Friedricha Holtza. Miało 859 mórg, ponad dwieście hektarów, i było warte prawie dwadzieścia tysięcy talarów. [23](https://www.digitale-sammlungen.de/de/view/bsb10486506?page=584)
 
-Trzecie nazwisko należy do właściciela majątku. W 1874 roku Rohrbeck był naczelnikiem okręgu urzędowego Biskupnica. [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1890 roku urząd objął gospodarz Theodor Zander. [30](https://www.digitale-sammlungen.de/de/view/bsb11575916?page=397)
+Trzecie nazwisko należy do właściciela majątku. W 1874 roku Rohrbeck był naczelnikiem okręgu urzędowego Biskupnica. [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1890 roku urząd objął gospodarz Theodor Zander. [30](https://www.digitale-sammlungen.de/de/view/bsb11575916?page=397) Był wtedy także sołtysem. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_242_232283/page/n4)
 
 Rohrbeck był tu już kilka lat wcześniej. Zimą z 1869 na 1870 rok J. Rohrbeck, właściciel majątku w Biskupnicy, zapisał się na 200 talarów udziałów w kolei z Węgorzyna do Chojnic. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) To najpewniej ten sam człowiek. Czy zapłacił, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [108](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej jednak powstała. Od 15 września 1878 roku można było wsiąść do pociągu tuż za wsią. [26](https://www.digitale-sammlungen.de/de/view/bsb11364479?page=344)
 
@@ -227,6 +227,10 @@ W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i B
 Na początku kwietnia 1891 roku gazeta opisała zebranie rolników z powiatu. Hoffmann z Biskupnicy skarżył się, że młodzi, nieżonaci ludzie idą do pracy przy budowie kolei, a na polach brakuje rąk. Zebranie prowadził starosta Kersten. Odpowiedział, że trudno temu zaradzić, ale spróbuje napisać do dyrekcji kolei. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) O którą budowę chodziło, nie wiemy.
 
 Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+### Waga dla bydła
+
+Jesienią 1890 roku powiatowe towarzystwo rolnicze postanowiło kupić dla Biskupnicy wagę do ważenia bydła. Miała być gotowa na wiosnę. Drugą taką wagę chciano postawić przy rzeźni w [Człuchowie](https://adamzorib.github.io/czluchow/). [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Czy waga w Biskupnicy stanęła, nie wiemy.
 
 ### Diabeł z zapałki
 
@@ -521,6 +525,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 X 1886** — Reklama pigułek z listem z Biskupnicy. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R6NBA3KNMQVK3ZDOWIN65QLGY57PFFSR?issuepage=3)
 
 **18 VII 1889** — Nauczyciel i botanik Max Grütter zamieszkuje we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
+
+**jesień 1890** — Towarzystwo rolnicze chce kupić wagę dla bydła. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4)
 
 **1891** — Petycja Gustava Horsta w sprawie jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
 
@@ -1187,6 +1193,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 II 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) · DE  
    s. 18: wpis spółdzielni gorzelnianej Biskupnica–Chrząstowo. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+130. [„Der Gesellige”, Grudziądz, nr 242, 16 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_242_232283/page/n4) · DE  
+   Wiadomość z Człuchowa z 13 października: Zander, sołtys Biskupnicy, zostaje naczelnikiem okręgu — Odczyt ze skanu · XII 2026
+
+131. [„Der Gesellige”, Grudziądz, nr 247, 22 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) · DE  
+   Posiedzenie powiatowego towarzystwa rolniczego: maszyny do czyszczenia zboża, wagi do bydła, stacje knurów. Dnia posiedzenia gazeta nie podaje — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

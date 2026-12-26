@@ -220,6 +220,10 @@ Pięć lat później w reklamie tych samych pigułek był podobny list [nauczyc
 
 18 lipca 1889 roku zamieszkał we wsi Max Grütter, nauczyciel z Luschkowka. Pruskie Towarzystwo Botaniczne wysłało go w czasie ferii, żeby zbadał rośliny powiatu. Chodził stąd do lasów pod Lindenbergiem, do prywatnego lasu w Bińczu i do małego lasu biskupnickiego. Dwa razy wybrał się pod Debrzno. Zapisał też nazwę wielkiego torfowiska na zachód od wsi: Düster-Bruch. Pogody nie miał. Od połowy lipca prawie bez przerwy padało. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [32](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
 
+### Waga dla bydła
+
+Jesienią 1890 roku powiatowe towarzystwo rolnicze postanowiło kupić dla Biskupnicy wagę do ważenia bydła. Miała być gotowa na wiosnę. Drugą taką wagę chciano postawić przy rzeźni w [Człuchowie](https://adamzorib.github.io/czluchow/). [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Czy waga w Biskupnicy stanęła, nie wiemy.
+
 ### Petycja i wybory
 
 W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i Barkowa wysłał do Berlina petycję. Prosili o zniesienie ustawy, która wygnała z Niemiec jezuitów. [36](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369)
@@ -227,10 +231,6 @@ W 1891 roku Gustav Horst z Biskupnicy razem z mieszkańcami Chrząstowa i B
 Na początku kwietnia 1891 roku gazeta opisała zebranie rolników z powiatu. Hoffmann z Biskupnicy skarżył się, że młodzi, nieżonaci ludzie idą do pracy przy budowie kolei, a na polach brakuje rąk. Zebranie prowadził starosta Kersten. Odpowiedział, że trudno temu zaradzić, ale spróbuje napisać do dyrekcji kolei. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) O którą budowę chodziło, nie wiemy.
 
 Trzy lata później do sejmu pruskiego trafiła skarga na wybory. Biskupnicę połączono w jeden okręg z Chrząstowem. Autor skargi uważał to za bezprawne, bo Chrząstowo leży dużo bliżej Barkowa. Komisja odpowiedziała, że Chrząstowo jest za małe na własny okręg i podlega urzędowi w Biskupnicy. Skargę odrzuciła. [38](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
-
-### Waga dla bydła
-
-Jesienią 1890 roku powiatowe towarzystwo rolnicze postanowiło kupić dla Biskupnicy wagę do ważenia bydła. Miała być gotowa na wiosnę. Drugą taką wagę chciano postawić przy rzeźni w [Człuchowie](https://adamzorib.github.io/czluchow/). [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_247_232288/page/n4) Czy waga w Biskupnicy stanęła, nie wiemy.
 
 ### Diabeł z zapałki
 

@@ -262,11 +262,23 @@ W kwietniu 1907 roku spłonęły wszystkie budynki gospodarcze Maxa Ewalda, kt
 
 W czerwcu tego samego roku gazeta napisała o innym nieszczęściu. Na budowie na kark gospodarza Hoffmanna spadła belka. Zmarł po dwóch dniach. Zostawił żonę i czworo małych dzieci. [95](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599375/page/n1)
 
-W sierpniu 1912 roku gazeta podała, że majątek w Biskupnicy kupił Rosenhagen, dziedzic z Pomorza. Miał 600 mórg, czyli około 150 hektarów, i kosztował 133 000 marek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1) Kto go sprzedał, gazeta nie napisała.
+W sierpniu 1912 roku gazeta podała, że majątek w Biskupnicy kupił Rosenhagen, dziedzic z Pomorza. Miał 600 mórg, czyli około 150 hektarów, i kosztował 133 000 marek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1) Kto go sprzedał, gazeta nie napisała.
 
 ### Huzarzy pod wsią
 
 W piątek 13 września 1912 roku pod Biskupnicą ćwiczyło wojsko. Następca tronu Wilhelm wsiadł na konia w [Domisławiu](https://adamzorib.github.io/domislaw/) i przyprowadził tu swój pułk huzarów. Ćwiczebna bitwa przesuwała się coraz dalej, aż pod [Dębnicę](https://adamzorib.github.io/debnica/). [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
+
+### Dziedzic znika
+
+Rosenhagen nie cieszył się majątkiem długo. Najpewniej to jego dotyczą trzy wiadomości z 1913 roku o właścicielu majątku w Biskupnicy. Pod koniec lata jego świnie zachorowały na pomór. [105](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_205_168451/page/n6) Sąd w Człuchowie wyznaczył na 6 grudnia przymusową licytację jego 144 hektarów. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_276_168522/page/n10) Zanim do niej doszło, dziedzic zniknął. 27 listopada prokurator w Chojnicach podpisał list gończy. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
+
+List opisuje Ericha Rosenhagena dokładnie. Miał 29 lat i urodził się w Toruniu. Był szczupły, miał około 165 centymetrów wzrostu, ciemnoblond włosy, niebieskie oczy i ciemny, przystrzyżony wąs. Mówił dość szybko i się jąkał. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
+
+![„Steckbrief”](assets/u_gonczy1913.webp)
+
+List gończy za dziedzicem z Biskupnicy, po niemiecku Bischofswalde. W gazecie był to jeden wysoki słupek, tutaj podzieliliśmy go na dwie części. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
+
+Zarzucano mu „strafbarer Eigennutz”, czyli karalną chęć zysku. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3) Tak nazywał się cały rozdział kodeksu. Były w nim bardzo różne przestępstwa: hazard, kłusownictwo, a także ukrywanie majątku, żeby nie dostali go wierzyciele. [104](https://de.wikisource.org/wiki/Strafgesetzbuch_f%C3%BCr_das_Deutsche_Reich_(1871)) Licytacja była blisko, więc może chodziło właśnie o to ostatnie. List gończy tego nie wyjaśnia. Czy Rosenhagena znaleziono, nie wiemy.
 
 ## 1918–1945 · Wspólna szkoła i mur przy torach
 
@@ -455,6 +467,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1912** — Rosenhagen kupuje majątek. [101](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_182_166667/page/n1)
 
 **13 IX 1912** — Manewry. Huzarów prowadzi następca tronu. [102](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
+
+**27 XI 1913** — List gończy za właścicielem majątku. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3)
 
 **25 IX 1926** — Na torach ginie służąca z Dunkershofu. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337340/page/n5/mode/1up)
 
@@ -720,7 +734,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Potsdam 1843, s. 146. Praca wydana bez nazwiska, „von einem höhern Offizier der Preußischen Armee”. — Odczyt ze skanu · XII 2026
 
 15. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 16. [Amtsblatt der Regierung zu Marienwerder, 1844](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=570) · DE  
    Obwieszczenie z 29 VII 1844 roku o zniesieniu zamknięcia wsi z powodu świerzbu u owiec. — Odczyt ze skanu · XII 2026
@@ -810,7 +824,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Berlin 1912, powiat Schlochau, gmina nr 7. Obraz 61. — Odczyt ze skanu · XII 2026
 
 45. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · DE  
-   Pomiar z 1874 roku z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547. — Odczyt ze skanu · XII 2026
+   Pomiar z 1874 roku z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547. — Odczyt ze skanu · XII 2026
 
 46. [Die Presse, nr 193 z 18 VIII 1911 r.](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6) · DE  
    Toruń. „Waldbrand”, korespondencja z Człuchowa z 14 sierpnia. KPBC, obraz 6. — Sprawdzono na obrazie strony · XII 2026
@@ -982,6 +996,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [„Die Presse”, Toruń, nr 218, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1) · DE  
    Relacja z manewrów: następca tronu prowadzi huzarów pod Biskupnicę — Odczyt ze skanu · XII 2026
+
+103. [„Die Presse”, Toruń, nr 282, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_282_168528/page/n3) · DE  
+   List gończy za Erichem Rosenhagenem, Chojnice, 27 listopada 1913 roku — Odczyt ze skanu · XII 2026
+
+104. [Strafgesetzbuch für das Deutsche Reich, 1871](https://de.wikisource.org/wiki/Strafgesetzbuch_f%C3%BCr_das_Deutsche_Reich_(1871)) · DE  
+   Niemiecki kodeks karny, rozdział 25, paragrafy 284–302: między innymi hazard (284), ukrywanie majątku przed wierzycielami (288) i kłusownictwo (292) — Tekst · odczyt XII 2026
+
+105. [„Die Presse”, Toruń, nr 205, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_205_168451/page/n6) · DE  
+   Choroby zwierząt w rejencji kwidzyńskiej, przełom sierpnia i września 1913 — Odczyt ze skanu · XII 2026
+
+106. [„Die Presse”, Toruń, nr 276, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_276_168522/page/n10) · DE  
+   Terminy przymusowych licytacji, listopad 1913: E. Rosenhagen, Biskupnica — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

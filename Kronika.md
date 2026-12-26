@@ -136,6 +136,8 @@ W połowie wieku uczył tu nauczyciel Kaun. Jego nazwisko odlano na dwóch żel
 
 Po uwłaszczeniu ziemię można było kupić, obciążyć długiem i stracić. W 1852 roku sąd wystawił na sprzedaż gospodarstwo Ottona Dunkera i jego żony. Licytację wyznaczono na 22 grudnia, dwa dni przed Wigilią. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98) Nazwisko zostało w okolicy. Majątek na południowy zachód od stacji nazywał się do 1945 roku Dunkershof, czyli „dwór Dunkera”. Czy założył go właśnie Otto, nie wiemy.
 
+Trzy lata później oba gospodarstwa Dunkera, numer 65 i 66, należały do Adolpha Hugona von Zameckiego. Znów miały iść pod młotek, 14 lutego 1856 roku. Ziemię i dochód z bydła wyceniono na 15 350 talarów i 20 srebrnych groszy, a budynki na 2200 talarów. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZPH7SLUQKD4DLIV5HAMNM2OIYAOJLRKS?issuepage=6) W kwietniu 1858 roku Aron Meyer z Człuchowa wezwał przez gazetę dawnego właściciela, żeby podał swój adres. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WV5DMCSOKBZ5IPRZOTR6EMBLTRYDOXQF?issuepage=8) Czego od niego chciał, nie napisał.
+
 ![Gospodarstwo na licytacji](assets/licyt1852.webp)
 
 Gospodarstwo Ottona Dunkera i jego żony, numery 65 i 66. Szacunek: 6858 talarów i 25 srebrnych groszy. Termin: 22 grudnia o jedenastej. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
@@ -157,6 +159,10 @@ Niecałe pięć lat później Prusy biły się z Francją. 4 lutego 1871 roku,
 „Zabity. Udo zgruchotane, strzał przez szyję”. Gazeta rządowa z 16 lipca 1866 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=19)
 
 W grudniu 1867 roku wieś miała 824 mieszkańców, a cztery lata później 834. W 1871 roku stało tu 105 domów. Żyło w nich 643 ewangelików, 168 katolików i 23 Żydów. [80](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) Listy szły przez Barkowo. Dzieci miały szkołę na miejscu. [24](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) Była to szkoła ewangelicka, ale według spisu z 1866 roku chodziło do niej 41 dzieci katolickich. [25](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=116)
+
+### Pastwisko w lesie
+
+W 1867 roku urzędnik z Człuchowa prowadził sprawę o prawo wypasu w królewskim lesie. Miało je kilka wsi, także Biskupnica. Urząd chciał je ograniczyć i spłacić. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) Więcej pisze o tym [kronika Dębnicy](https://adamzorib.github.io/debnica/).
 
 ## 1871–1918 · Pociąg zatrzymuje się w Biskupnicy
 
@@ -525,6 +531,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 IV 1851** — Poświęcenie dwóch żeliwnych dzwonów z Berlina. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
 **22 XII 1852** — Termin licytacji gospodarstwa Dunkerów. [17](https://www.digitale-sammlungen.de/de/view/bsb10486464?page=98)
+
+**14 II 1856** — Termin licytacji gospodarstw von Zameckiego. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZPH7SLUQKD4DLIV5HAMNM2OIYAOJLRKS?issuepage=6)
 
 **VIII 1864** — Odznaczenie nauczyciela Kauna. [19](https://www.digitale-sammlungen.de/de/view/bsb10486486?page=517)
 
@@ -1257,6 +1265,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
    S. 2: wielkanocne śniadanie w hospicjum, przygotowane przez koła gospodyń. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Königlich Preußischer Staats-Anzeiger, 7 VIII 1855](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZPH7SLUQKD4DLIV5HAMNM2OIYAOJLRKS?issuepage=6) · DE  
+   licytacja gospodarstw nr 65 i 66 — Odczyt ze skanu · XII 2026
+
+143. [Berlinische Nachrichten, 22 IV 1858](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WV5DMCSOKBZ5IPRZOTR6EMBLTRYDOXQF?issuepage=8) · DE  
+   Aron Meyer szuka adresu dawnego właściciela — Odczyt ze skanu · XII 2026
+
+144. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
+   spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -224,6 +224,10 @@ Reklama szwajcarskich pigułek z listem J. Rahmela z Biskupnicy, 6 październi
 
 Pięć lat później w reklamie tych samych pigułek był podobny list [nauczyciela z Wierzchowa](https://adamzorib.github.io/wierzchowo/#pigulki1891). Czy Rahmel naprawdę tak napisał i czy coś za to dostał, nie wiemy.
 
+### Pukanie w okiennicę
+
+Wieczorem 13 kwietnia 1888 roku ktoś zapukał w okiennicę u gospodarza Schultego. Jego syn wyszedł zobaczyć, kto to. Rzuciło się na niego trzech mężczyzn. Pobili go tak, że zmarł na miejscu. [163](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_091_153598/page/n2) Kim byli i czy ich złapano, nie wiemy.
+
 ### Przyrodnik na kwaterze
 
 18 lipca 1889 roku zamieszkał we wsi Max Grütter, nauczyciel z Luschkowka. Pruskie Towarzystwo Botaniczne wysłało go w czasie ferii, żeby zbadał rośliny powiatu. Chodził stąd do lasów pod Lindenbergiem, do prywatnego lasu w Bińczu i do małego lasu biskupnickiego. Dwa razy wybrał się pod Debrzno. Zapisał też nazwę wielkiego torfowiska na zachód od wsi: Düster-Bruch. Pogody nie miał. Od połowy lipca prawie bez przerwy padało. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178) Wcześniej bywał tu botanik Robert Caspary. Znalazł pod Biskupnicą mech, który rośnie na torfowiskach. [32](https://www.digitale-sammlungen.de/de/view/bsb11882855?page=119)
@@ -591,6 +595,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1885** — Spis: 944 mieszkańców. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
 **20 IX 1886** — Telegraf przy agencji pocztowej. [28](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=489)
+
+**13 IV 1888** — Trzej mężczyźni zabijają syna gospodarza Schultego. [163](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_091_153598/page/n2)
 
 **18 VII 1889** — Nauczyciel i botanik Max Grütter zamieszkuje we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=178)
 
@@ -1370,6 +1376,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [Janusz Staszewski (wyd.), Źródła wojskowe do dziejów Pomorza w czasach Księstwa Warszawskiego, cz. 1, 1933](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6) · PL  
    S. 223–225 i 234–235: raporty generała Jana Łubieńskiego z Czarnego i z Biskupnicy, 2 i 3 II 1807. — Odczyt ze skanu · XII 2026
+
+163. [„Thorner Presse”, nr 91, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_091_153598/page/n2) · DE  
+   S. 3, wiadomość z Człuchowa z 14 kwietnia: zabójstwo syna gospodarza Schultego w Biskupnicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

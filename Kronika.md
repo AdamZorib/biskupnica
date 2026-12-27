@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1466 · Las, który dostał arcybiskup
 
-Biskupnica leży między [Bińczem](https://adamzorib.github.io/bincze/) a Człuchowem. Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](http://igrek.amzp.pl/TK25_2369)
+Biskupnica leży między Bińczem a Człuchowem. Przez wieś schodzą się drogi z kilku stron, a tuż za ostatnimi domami biegnie tor kolejowy. Do 1945 roku nazywała się Bischofswalde. Po niemiecku znaczy to „las biskupa”. [1](https://www.openstreetmap.org/#map=14/53.6583/17.2164) [2](http://igrek.amzp.pl/TK25_2369)
 
 ### Grobowiec z wielkich kamieni
 
@@ -114,11 +114,11 @@ Wycinek mapy Schroettera. Bischofswalde leży na skraju lasów. Clagsfelde to dz
 
 ### Szesnastu ze Szczecinka
 
-Zimą 1807 roku, w czasie wojny Napoleona z Prusami, polska jazda generała Łubieńskiego zajęła Szczecinek. Bronili go uzbrojeni mieszczanie i chłopi, a dowodził nimi szewc Schramm. Zginęło około trzydziestu obrońców. Przez noc żołnierze rabowali miasto. Szesnastu ludzi Polacy zabrali ze sobą. 4 lutego generał prowadził ich przez Biskupnicę do Chojnic. Po trzech dniach generał Kosiński puścił ich do domu. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) Znamy to z późniejszego opracowania. Zapisu z tamtych dni nie widzieliśmy.
+Zimą 1807 roku, w czasie wojny Napoleona z Prusami, polska jazda generała Łubieńskiego zajęła Szczecinek. Bronili go uzbrojeni mieszczanie i chłopi, a dowodził nimi szewc Schramm. Zginęło około trzydziestu obrońców. Przez noc żołnierze rabowali miasto. Szesnastu ludzi Polacy zabrali ze sobą. 3 lutego generał zatrzymał się w Biskupnicy i stąd napisał raport. 4 lutego prowadził jeńców dalej, do Chojnic. Po trzech dniach generał Kosiński puścił ich do domu. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385) O drodze do Chojnic i o Kosińskim wiemy tylko z późniejszego opracowania. Raport się zachował. Łubieński podał w nim te same liczby zabitych i jeńców. Przyznał też, że nie bronił żołnierzom rabunku. [162](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6) Więcej jest w [kronice Czarnego](https://adamzorib.github.io/czarne/miasto/#piki1807).
 
 ### Luty 1813 roku
 
-Zimą 1813 roku, po klęsce Napoleona w Rosji, przez wieś szło pruskie wojsko. Major von Gleißenberg prowadził z Grudziądza batalion i dwie baterie dział. 15 lutego żołnierze stanęli w Biskupnicy i Bińczu, następnego dnia odpoczywali, a 17 lutego ruszyli do Czarnego. Autor relacji pisze o silnym mrozie i o tyfusie, który szerzył się w okolicy Tucholi i Chojnic. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
+Zimą 1813 roku, po klęsce Napoleona w Rosji, przez wieś szło pruskie wojsko. Major von Gleißenberg prowadził z Grudziądza batalion i dwie baterie dział. 15 lutego żołnierze stanęli w Biskupnicy i [Bińczu](https://adamzorib.github.io/bincze/#wojsko07), następnego dnia odpoczywali, a 17 lutego ruszyli do Czarnego. Autor relacji pisze o silnym mrozie i o tyfusie, który szerzył się w okolicy Tucholi i Chojnic. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
 
 ### Książka z Królewca
 
@@ -258,7 +258,7 @@ Diabła nie było. Krause po cichu nabrał wcześniej do ust nafty. W paździer
 
 W nocy z 16 na 17 czerwca 1893 roku zapaliły się budynki gospodarza Rahmela. Ogień wybuchł w stajni i szybko przeszedł na dom. Spaliły się wszystkie owce, świnie i cielęta. Konie i krowy udało się wyprowadzić. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.143.10810340/page/n1)
 
-19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i Bińcza. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [46](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
+19 lutego 1896 roku wieczorem spłonęła wielka stodoła. Na pomoc przyjechały sikawki z Chrząstowa i [Bińcza](https://adamzorib.github.io/bincze/#wiadomosci89). [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_045_257527/page/n4/mode/1up) W sierpniu 1911 roku korespondent z Człuchowa widział w stronie Biskupnicy wielką łunę. Płonął najpewniej las. [46](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6)
 
 W marcu 1915 roku gazeta podała, że Biskupnica dostała 200 marek na nową sikawkę, czyli pompę do gaszenia pożarów. Dał je zakład ubezpieczeń od ognia z Gdańska. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_066_168944/page/n5) Czy sikawkę kupiono, nie wiemy.
 
@@ -442,7 +442,7 @@ We wrześniu 1947 roku w Biskupnicy było już 95 rodzin polskich i 18 ukrai�
 
 ### Stolica gminy Łoża
 
-Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina [Łoża](https://adamzorib.github.io/loza/), ale jej urząd był w Biskupnicy. W marcu 1947 roku wydrukowano wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam piekarnia Karla „Hanzego” w miejscowości „Biskupnica gm. Loza”. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [54](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
+Po wojnie Biskupnica na kilka lat stała się małą stolicą. Istniała wtedy gmina Łoża, ale jej urząd był w Biskupnicy. W marcu 1947 roku wydrukowano wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam piekarnia Karla „Hanzego” w miejscowości „Biskupnica gm. Loza”. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) W wykazie z 1948 roku podano nowe nazwy osad. Dunkershof nazwano Polnym Dworem, Hasselriege Leszczyną, a Rehhof Sarnidworem. [54](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) Przyjęło się tylko Gębarzewo, które zastąpiło Polny Dwór. [5](https://archive.org/details/nazwymiejscowepo00rymu)
 
 We wsi działała agencja pocztowa. [55](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) Wiosną 1948 roku szukano wykonawcy remontu gorzelni w państwowym majątku. [56](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-087718_253791/page/n4/mode/1up) W 1949 roku istniała szkoła przysposobienia rolniczego. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406145/page/n3/mode/1up) W spisie z 1954 roku Biskupnica ma własną centralę i siedem numerów telefonu. Jedynka należała do prezydium gminnej rady. [58](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) W tym samym roku gminy zlikwidowano.
 
@@ -454,7 +454,7 @@ Stary kościół stał odtąd pusty. 5 kwietnia 1960 roku wpisano go do rejestr
 
 ### Szkoła Tekli Zawrotiuk
 
-Ośmioklasową szkołę zorganizowała Tekla Zawrotiuk, która wcześniej urządzała szkołę w Łoży. W listopadzie 1967 roku dostała Krzyż Kawalerski Orderu Odrodzenia Polski. [59](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3) W tym czasie mieszkańcy zbierali materiały i pieniądze na nowe izby lekcyjne. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66938) W maju 1973 roku zuchy ze szkoły pojechały do Koszalina na festiwal śpiewających szóstek. Zespół „Słowiki” z Biskupnicy zajął pierwsze miejsce w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72613)
+Ośmioklasową szkołę zorganizowała Tekla Zawrotiuk, która wcześniej urządzała szkołę [w Łoży](https://adamzorib.github.io/loza/#powojnie). W listopadzie 1967 roku dostała Krzyż Kawalerski Orderu Odrodzenia Polski. [59](https://bibliotekacyfrowa.eu/Content/66994/PDF/72807.pdf#page=3) W tym czasie mieszkańcy zbierali materiały i pieniądze na nowe izby lekcyjne. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66938) W maju 1973 roku zuchy ze szkoły pojechały do Koszalina na festiwal śpiewających szóstek. Zespół „Słowiki” z Biskupnicy zajął pierwsze miejsce w województwie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72613)
 
 ### Sołtyska
 
@@ -562,7 +562,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1773** — Pruski kataster: 193 mieszkańców. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
-**4 II 1807** — Generał Łubieński prowadzi przez wieś jeńców ze Szczecinka. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385)
+**3–4 II 1807** — Generał Łubieński zatrzymuje się we wsi z jeńcami ze Szczecinka. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3385)
 
 **15–17 II 1813** — Postój oddziału majora von Gleißenberga. [14](https://archive.org/details/10013897bsb/page/n161/mode/1up)
 
@@ -1367,6 +1367,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Bischofswalde, 944 mieszkańców, 24 wyjeżdżających, 2,5 procent. — Odczyt ze skanu · XII 2026
+
+162. [Janusz Staszewski (wyd.), Źródła wojskowe do dziejów Pomorza w czasach Księstwa Warszawskiego, cz. 1, 1933](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6) · PL  
+   S. 223–225 i 234–235: raporty generała Jana Łubieńskiego z Czarnego i z Biskupnicy, 2 i 3 II 1807. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

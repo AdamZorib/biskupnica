@@ -244,6 +244,10 @@ Jesienią 1890 roku powiatowe towarzystwo rolnicze postanowiło kupić dla Bisk
 
 Na początku kwietnia 1891 roku gazeta opisała zebranie rolników z powiatu. Hoffmann z Biskupnicy skarżył się, że młodzi, nieżonaci ludzie idą do pracy przy budowie kolei, a na polach brakuje rąk. Zebranie prowadził starosta Kersten. Odpowiedział, że trudno temu zaradzić, ale spróbuje napisać do dyrekcji kolei. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_077_245521/page/n2) O którą budowę chodziło, nie wiemy.
 
+### Na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Biskupnicy jeździły 24 osoby na 944 mieszkańców. Ziemia była tu lepsza niż we wsiach z początku listy. [161](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Diabeł z zapałki
 
 Rolnik August Krause ogłosił w gospodzie w Biskupnicy, że potrafi sprawić, by diabeł zatańczył. Kowal Sawatzki i robotnik Brünn chcieli to zobaczyć. Brünn miał uroczyście zapalić zapałkę. Krause plunął na nią i w twarz robotnika buchnął wielki płomień. Ranił mu oko. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_245_245821/page/n1)
@@ -1360,6 +1364,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 160. [„Die Presse”, Toruń, nr 265, XI 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_265_170258/page/n7) · DE  
    Terminy przymusowych licytacji w Prusach Zachodnich w listopadzie 1917 roku. — Odczyt ze skanu · XII 2026
+
+161. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Bischofswalde, 944 mieszkańców, 24 wyjeżdżających, 2,5 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -18,6 +18,8 @@ Historia nazwy zaczyna się od sporu o pieniądze. Na Pomorzu Gdańskim, które
 
 Nazwa Gambarzow jest więc starsza niż Biskupnica. Wydawca dokumentów Paul Panske zauważył, że nową nazwę wieś dostała po zmianie właściciela. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Dziś Gębarzewo to osobna, mała osada w tym samym sołectwie. Nazwano tak po wojnie majątek Dunkershof, który z najstarszym Gambarzowem łączy tylko miejsce na mapie. [5](https://archive.org/details/nazwymiejscowepo00rymu) [4](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_II/539)
 
+W listopadzie 1910 roku „Dziennik Poznański” napisał, że Biskupnica nazywała się „dawniej Gębaszewem”. [167](https://polona.pl/preview/1c806592-8f25-4f05-b615-517c739a3ed6) Pięć lat wcześniej „Gazeta Grudziądzka” napisała „Gębarzewo (Bischofswalde)”. [166](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703) To najpewniej ta sama stara nazwa, tylko po polsku. „Dziennik” wyśmiał przy tym niemiecki kalendarz powiatowy. Według kalendarza król Fryderyk Wielki w 1772 roku „kupił” starostwo człuchowskie. Naprawdę Prusy zabrały je Polsce w pierwszym rozbiorze. Gazeta dodała, że po takim „kupnie” widać, „w jaki to sposób pisze się” historię. [167](https://polona.pl/preview/1c806592-8f25-4f05-b615-517c739a3ed6)
+
 ### Miasto, którego nie było
 
 7 czerwca 1349 roku arcybiskup wydał dokument dla „dziedzictwa Gambarzovo, inaczej Bissoffalth”. Osadę mieli urządzić dwaj rodzeni bracia, Bernard i Jan. Wśród dochodów wymieniono ławy szewskie, chlebowe i mięsne, czyli stragany rzemieślników. Takie ławy stały na miejskich rynkach. Panske uznał, że arcybiskup myślał o założeniu miasta. „Nie doszło jednak do tego”, dodał od razu. [3](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -1393,6 +1395,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 165. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 9416](https://www.deutsche-digitale-bibliothek.de/item/G474WGESX3PMMJCYTQPYJVKCHWLRUEGH) · DE  
    Pismo burmistrzów i rady Człuchowa, 20 XI 1447: trzej przeciwnicy Chojnic przysięgają, że nie będą szukać zemsty. Wśród nazwisk „Niclis Snelle, Hans Snelle zu Bischofswalde”. — Opis w katalogu archiwum · XII 2026
+
+166. [„Gazeta Grudziądzka”, 8 VI 1905](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703) · PL  
+   Obraz 2, „Wiadomości kościelne”: przywrócona parafia w Chrząstowie z kościołami w Barkowie i w „Gębarzewie (Bischofswalde)”. — Odczyt ze skanu · I 2027
+
+167. [„Dziennik Poznański”, 25 XI 1910](https://polona.pl/preview/1c806592-8f25-4f05-b615-517c739a3ed6) · PL  
+   Obraz 7: uwagi o niemieckim kalendarzu powiatowym na 1911 rok i o szkole w Biskupnicy, „zwanej dawniej Gębaszewem”. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 

@@ -118,7 +118,7 @@ W 1789 roku Goldbeck wymienił Biskupnicę wśród wsi urzędu człuchowskiego
 
 ![Najstarsza dokładna mapa](assets/schroetter.webp)
 
-Wycinek mapy Schroettera. Bischofswalde leży na skraju lasów. Clagsfelde to dzisiejsze Skórzewo, Christfelde to Chrząstowo. [15](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Wycinek mapy Schroettera. Bischofswalde leży na skraju lasów. Clagsfelde to dzisiejsze Skórzewo, Christfelde to Chrząstowo. Skan: David Rumsey Map Collection, [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/deed.pl). [15](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Szesnastu ze Szczecinka
 
@@ -216,7 +216,9 @@ Ostatni spis przed wojną, który podaje język: 809 osób, dwie mówią po pol
 
 ### Drugi kościół i jego niepewna data
 
-Ewangelicy zbudowali własny kościół z granitowych kostek i cegły. Tu źródła się różnią. Najczęściej podaje się rok 1885. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Ale Agathon Harnoch, który w 1890 roku opisał wszystkie parafie ewangelickie prowincji, zna w Biskupnicy tylko szkołę. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Druk z 1893 roku mówi, że nowa parafia złożona z Barkowa, Biskupnicy i sąsiednich wsi, razem około dwóch tysięcy osób, kościoła jeszcze nie ma. [35](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Gazeta z 2009 roku datuje oba dawne kościoły ewangelickie, w Barkowie i w Biskupnicy, na początek dwudziestego wieku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W sierpniu 1896 roku ewangelicy świętowali już w kościele w Biskupnicy. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4) Najpewniej więc zbudowano go między 1893 a 1896 rokiem. Rok 1885 jest naszym zdaniem za wczesny. Pewności nie mamy. W sierpniu 1894 roku zbierano tu już na nowe organy. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) Za to w maju 1900 roku ta sama gazeta pisała, że w czterech dużych wsiach parafii nigdzie nie ma „godnego” kościoła ewangelickiego. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1) Może uważała tutejszy za zbyt skromny, a może w 1896 roku stał jeszcze inny budynek niż dzisiejszy.
+Ewangelicy zbudowali własny kościół z granitowych kostek i cegły. Tu źródła się różnią. Najczęściej podaje się rok 1885. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html) Ale Agathon Harnoch, który w 1890 roku opisał wszystkie parafie ewangelickie prowincji, zna w Biskupnicy tylko szkołę. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Druk z 1893 roku mówi, że nowa parafia złożona z Barkowa, Biskupnicy i sąsiednich wsi, razem około dwóch tysięcy osób, kościoła jeszcze nie ma. [35](https://www.digitale-sammlungen.de/de/view/bsb11529007?page=159) Gazeta z 2009 roku datuje oba dawne kościoły ewangelickie, w Barkowie i w Biskupnicy, na początek dwudziestego wieku. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W sierpniu 1894 roku zbierano tu już na nowe organy. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_183_247435/page/n3) W sierpniu 1896 roku ewangelicy świętowali już w kościele w Biskupnicy. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4) Najpewniej więc zbudowano go między 1893 a 1896 rokiem. Rok 1885 jest naszym zdaniem za wczesny. Pewności nie mamy.
+
+Święto z 1896 roku opisała gazeta z Grudziądza. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_206_257769/page/n4) W maju 1900 roku ta sama gazeta pisała jednak, że w czterech dużych wsiach parafii nigdzie nie ma „godnego” kościoła ewangelickiego. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_119_260226/page/n1) Może uważała tutejszy za zbyt skromny, a może w 1896 roku stał jeszcze inny budynek niż dzisiejszy.
 
 ![Kościół Podwyższenia Krzyża Świętego](assets/kosciol07.webp)
 
@@ -544,6 +546,12 @@ W 2009 roku gmina wyróżniła miejscowy klub sportowy Pionier. [75](https://b
 
 W wykazie zabytków gminy są cztery stare domy. Najstarszy, spod numeru 30, ma drewniane belki wypełnione gliną i pochodzi z drugiej połowy XIX wieku. [85](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
+### Pożar szkoły
+
+14 marca 2022 roku około drugiej po południu zapalił się strych szkoły w Biskupnicy. W budynku było około pięćdziesięciu uczniów. Nauczycielki szybko ich wyprowadziły i nikomu nic się nie stało, ale strych spłonął prawie cały. [168](https://weekendfm.pl/?n=96195) Przez ponad dwa miesiące dzieci dojeżdżały do [Barkowa](https://adamzorib.github.io/barkowo/) i [Stołczna](https://adamzorib.github.io/stolczno/). Pod koniec maja wróciły, bo dach był już odbudowany. [169](https://weekendfm.pl/?n=101172)
+
+W 2024 roku urządzono w Biskupnicy klub seniora. [170](https://ugczluchow.pl/utworzenie-i-wyposazenie-placowki-klub-seniora-w-biskupnicy-w-ramach-programu-senior-na-lata-2021-2025-edycja-2024.html)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -715,6 +723,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 II 2021** — Kościół w rejestrze zabytków, nr 1986. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/biskupnica.html)
 
 **2021** — 308 mieszkańców. [76](https://www.polskawliczbach.pl/wies_Biskupnica)
+
+**14 III 2022** — Pożar strychu szkoły. [168](https://weekendfm.pl/?n=96195)
+
+**V 2022** — Dzieci wracają do szkoły w Biskupnicy. [169](https://weekendfm.pl/?n=101172)
 
 ## Liczby, nazwy, osoby
 
@@ -1401,6 +1413,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 167. [„Dziennik Poznański”, 25 XI 1910](https://polona.pl/preview/1c806592-8f25-4f05-b615-517c739a3ed6) · PL  
    Obraz 7: uwagi o niemieckim kalendarzu powiatowym na 1911 rok i o szkole w Biskupnicy, „zwanej dawniej Gębaszewem”. — Odczyt ze skanu · I 2027
+
+168. [„»Weszłam na schody i widzę ogień«. Doszczętnie spłonęło poddasze szkoły w Biskupnicy”, Weekend FM, 14 III 2022](https://weekendfm.pl/?n=96195) · PL  
+   Relacja z dnia pożaru. — Strona internetowa · I 2027
+
+169. [„Dzieci wróciły do szkoły w Biskupnicy w gminie Człuchów”, Weekend FM, 31 V 2022](https://weekendfm.pl/?n=101172) · PL  
+   Powrót po remoncie dachu i instalacji elektrycznej, plany dla części mieszkalnej. — Strona internetowa · I 2027
+
+170. [„Utworzenie i wyposażenie placówki Klub Seniora w Biskupnicy”, Urząd Gminy Człuchów](https://ugczluchow.pl/utworzenie-i-wyposazenie-placowki-klub-seniora-w-biskupnicy-w-ramach-programu-senior-na-lata-2021-2025-edycja-2024.html) · PL  
+   Prace i zakupy od maja do listopada 2024 roku. — Strona internetowa · I 2027
 
 ## O opracowaniu
 

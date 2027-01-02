@@ -388,7 +388,7 @@ Oto te nazwiska. Na listach z 1914 roku: August Teschke, Rob. Rahmel, Karl Kuc
 
 Albert Parduhn był ranny na listach z maja i z grudnia 1918 roku. W kwietniu 1919 roku, po wojnie, podano, że nie żyje. [108](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
-We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://jbc.bj.uj.edu.pl/)
+We wrześniu 1914 roku na liście strat pojawił się rezerwista Emil Schülke z Biskupnicy. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069246/page/n2)
 
 ### Dwa gospodarstwa na licytacji
 
@@ -1037,7 +1037,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 46. [Die Presse, nr 193 z 18 VIII 1911 r.](https://kpbc.umk.pl/Content/166291/PDF/KM_01427_1911_II_193.pdf#page=6) · DE  
    Toruń. „Waldbrand”, korespondencja z Człuchowa z 14 sierpnia. KPBC, obraz 6. — Sprawdzono na obrazie strony · XII 2026
 
-47. [Posener Tageblatt, nr 434 z 16 IX 1914 roku](https://jbc.bj.uj.edu.pl/) · DE  
+47. [Posener Tageblatt, nr 434 z 16 IX 1914 roku](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069246/page/n2) · DE  
    Lista strat, rezerwista Emil Schülke z Bischofswalde. Biblioteka Jagiellońska, numer 71069246 w Internet Archive. — Tekst rozpoznany maszynowo · XII 2026
 
 48. [Deutsche Rundschau in Polen, 18 VIII 1926](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74337251) · DE  
